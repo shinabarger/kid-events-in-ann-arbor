@@ -1,16 +1,22 @@
 """University of Michigan events (Happening @ Michigan).
 
-This one is easy: events.umich.edu publishes JSON. It covers the Museum of
-Natural History, UMMA, Matthaei, the planetarium, and the campus stuff that
-turns out to be family friendly. The feed is the whole university though, so
-the kid filter in classify.py does real work here.
+This one is easy: events.umich.edu publishes JSON. The feed is the whole
+university though, so only the museums are kept, and even the museums run far
+more lectures and symposiums than family programs. So:
+
+- Natural History, its planetarium, and anything a museum files under its
+  family programs are kept as they are. Those are built for kids.
+- Everything else from a museum has to pass kidfilter on its own words, which
+  is how "UMMA Family Day" gets in and a curator's lecture does not.
+- Exhibitions, lectures, symposiums and the like never make it, whoever runs
+  them. An exhibition is listed every day it is open, which is not an event.
 """
 
 from __future__ import annotations
 
 from datetime import datetime, timedelta
 
-from .. import http
+from .. import http, kidfilter
 from ..models import Event
 from ..tz import EASTERN, eastern_offset
 
@@ -20,7 +26,29 @@ SOURCE_NAME = "U-M Happening"
 
 DAYS_AHEAD = 60
 
-# Sponsors worth keeping even when the copy does not say "kids".
+# Programming built for children, kept without further questions.
+KID_PROGRAM_SPONSORS = (
+    "museum of natural history",
+    "planetarium",
+    "family programs",
+)
+
+# Formats that are for grown-ups, or not an outing at all, whoever runs them.
+ADULT_FORMATS = {
+    "Exhibition",
+    "Lecture / Discussion",
+    "Conference / Symposium",
+    "Livestream / Virtual",
+    "Presentation",
+    "Well-being",
+    "Workshop / Seminar",
+    "Meeting",
+}
+
+# Listings a museum posts that are shopping, not an outing.
+NOT_AN_OUTING = ("store sale", "museum store")
+
+# The museums whose other events are judged by kidfilter.
 FAMILY_SPONSORS = (
     "museum of natural history",
     "museum of art",
@@ -61,7 +89,7 @@ def parse_payload(payload) -> list:
         sponsors = row.get("sponsors") or []
         if isinstance(sponsors, dict):
             sponsors = list(sponsors.values())
-        sponsors = [str(s) for s in sponsors]
+        sponsors = [name for name in map(sponsor_name, sponsors) if name]
 
         tags = row.get("tags") or []
         if isinstance(tags, dict):
@@ -96,6 +124,13 @@ def parse_payload(payload) -> list:
     return events
 
 
+def sponsor_name(sponsor) -> str:
+    """The API sends {"group_id": ..., "group_name": ...}; keep only the name."""
+    if isinstance(sponsor, dict):
+        return str(sponsor.get("group_name") or "")
+    return str(sponsor)
+
+
 def is_family_sponsored(event) -> bool:
     blob = " ".join(event.categories).lower() + " " + event.venue.lower()
     return any(s in blob for s in FAMILY_SPONSORS)
@@ -111,4 +146,23 @@ def fetch(days: int = DAYS_AHEAD) -> list:
         except Exception:  # noqa: BLE001
             continue
         events.extend(parse_payload(payload))
-    return events
+    return [event for event in events if is_for_families(event)]
+
+
+def is_for_families(event) -> bool:
+    """A museum program a parent would take a child to. See the module notes."""
+    if ADULT_FORMATS.intersection(event.categories):
+        return False
+    if any(phrase in event.title.lower() for phrase in NOT_AN_OUTING):
+        return False
+    if is_kid_program(event):
+        return True
+    if is_family_sponsored(event):
+        keep, _ = kidfilter.verdict(event)
+        return keep
+    return False
+
+
+def is_kid_program(event) -> bool:
+    blob = " ".join(event.categories).lower()
+    return any(sponsor in blob for sponsor in KID_PROGRAM_SPONSORS)

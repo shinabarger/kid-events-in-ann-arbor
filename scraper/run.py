@@ -24,7 +24,7 @@ from . import classify, courtesy, geo, icsbuild, kidfilter, notevents, seo, venu
 from .dedupe import dedupe
 from .models import AGE_BANDS, AGE_BAND_LABELS, ZONE_LABELS
 from .sources import (aadl, annarborwithkids, bluesky, buhr, cityspark, generic,
-                      manual, observer, recurring)
+                      manual, observer, recurring, umich)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # The repo root is the published site. The scraper's own settings live in
@@ -98,6 +98,7 @@ def collect(only: str | None = None) -> tuple:
     run("cityspark_a2family", "Ann Arbor Family", cityspark.fetch)
     run("ypsi_library", "Ypsilanti District Library", bluesky.fetch)
     run(buhr.SOURCE, buhr.SOURCE_NAME, buhr.fetch)
+    run(umich.SOURCE, umich.SOURCE_NAME, umich.fetch)
 
     for site in load_sites():
         run(site["key"], site["name"], (lambda s: lambda: generic.fetch(s))(site))
@@ -326,6 +327,7 @@ SOURCE_HOMES = {
     "ypsi_library": "https://www.ypsilibrary.org/events/",
     "a2_parks_rec": "https://www.a2gov.org/Pages/Calendar.aspx",
     "a2_buhr_ice": "https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-arena-and-pool/",
+    "umich": "https://events.umich.edu/",
     "saline_library": "https://salinelibrary.org/events/",
 }
 

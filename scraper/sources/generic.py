@@ -507,6 +507,12 @@ def harvest_localhop(site: dict) -> list:
     return localhop.harvest(site)
 
 
+def harvest_communico(site: dict) -> list:
+    from . import communico
+
+    return communico.harvest(site)
+
+
 STRATEGIES = {
     "tribe": harvest_tribe,
     "jsonld": harvest_jsonld,
@@ -516,6 +522,7 @@ STRATEGIES = {
     "canva": harvest_canva,
     "washtenaw": harvest_washtenaw,
     "localhop": harvest_localhop,
+    "communico": harvest_communico,
 }
 
 

@@ -143,15 +143,15 @@ sites:
     max_details: 100
     enabled: true
 
+  # Moved its calendar to Communico in fall 2026; the old /events/ page is a 404.
   - key: chelsea_library
     audience: mixed
-    access: crawl       # schema.org markup on their own event pages
+    access: public-api  # the JSON endpoint their own calendar page calls
     name: Chelsea District Library
-    strategy: jsonld
-    listings:
-      - https://chelseadistrictlibrary.org/events/
-    detail_pattern: "chelseadistrictlibrary\\.org/event"
-    max_details: 80
+    strategy: communico
+    base: https://chelseadistrictlibrary.libnet.info
+    city: Chelsea
+    days: 60
     enabled: true
 
   - key: saline_library
