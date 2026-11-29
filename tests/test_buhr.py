@@ -52,18 +52,24 @@ def test_sticks_and_pucks_parsed_with_en_dash_times():
     assert saturday.end[11:16] == "14:30"
 
 
-def test_drop_in_hockey_keeps_its_session_label_in_the_title():
+def test_only_all_ages_drop_in_hockey_is_kept():
     events = load()
     titles = {e.title for e in events if e.title.startswith("Drop-in Hockey")}
-    assert "Drop-in Hockey (All Ages)" in titles
-    assert "Drop-in Hockey (Men's)" in titles
+    assert titles == {"Drop-in Hockey (All Ages)"}
 
 
-def test_starting_date_holds_a_session_until_its_first_day():
+def test_skipping_an_adult_session_keeps_the_next_one_on_the_line():
     events = load()
-    past_masters = [e for e in events if e.title == "Drop-in Hockey (Past Masters)"]
-    assert past_masters, "Past Masters session missing"
-    assert min(e.start[:10] for e in past_masters) == "2026-12-03"
+    thursdays = {e.start[11:16] for e in events
+                 if e.title == "Drop-in Hockey (All Ages)"
+                 and e.start[:10] == "2026-12-03"}
+    assert thursdays == {"22:15"}
+
+
+def test_starting_date_is_read_in_the_season_year():
+    season = buhr.Season(date(2026, 11, 29), date(2027, 3, 31), 2026)
+    assert buhr.starting_date("10:30-11:30 a.m. starting 12/3", season) == date(2026, 12, 3)
+    assert buhr.starting_date("9-10 p.m. starting 1/5", season) == date(2027, 1, 5)
 
 
 def test_themed_skates_are_dated_and_not_double_counted():

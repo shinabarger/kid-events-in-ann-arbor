@@ -131,6 +131,9 @@ TIME_RANGE = re.compile(_CLOCK + r"\s*(?:-|–|—|to)\s*" + _CLOCK, re.I)
 # The label a hockey session carries: "(All Ages)", "(Women's)".
 SESSION_LABEL = re.compile(r"\(([^)]+)\)")
 
+# Hockey sessions the page labels for grown-ups only. A kids calendar skips them.
+ADULT_SESSION_LABELS = ("past masters", "men's", "women's")
+
 # "starting 12/3" delays one session to a date partway through the season.
 STARTING_ON = re.compile(r"starting\s+(\d{1,2})/(\d{1,2})", re.I)
 
@@ -266,11 +269,18 @@ def sessions_from_line(line: str, kind: str, season: Season) -> list:
     events = []
     for index, (begin, finish) in enumerate(time_ranges(remainder)):
         label = labels[index].strip() if index < len(labels) else ""
+        if is_adult_session(label):
+            continue
         # Only the first session on a line carries a "starting" date.
         first_day = max(season.start, deferred) if index == 0 else season.start
         for day in weekly_occurrences(weekday, first_day, season.end):
             events.append(session_event(kind, label, day, begin, finish))
     return events
+
+
+def is_adult_session(label: str) -> bool:
+    """True for "(Men's)", "(Women’s)", "(Past Masters)", curly quotes and all."""
+    return label.lower().replace("’", "'") in ADULT_SESSION_LABELS
 
 
 def starting_date(text: str, season: Season) -> date:
