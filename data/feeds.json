@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:09:35+00:00",
+ "generated": "2026-12-08T16:45:47+00:00",
  "feeds": [
   {
    "file": "all.ics",
@@ -11,7 +11,7 @@
    "file": "free.ics",
    "name": "Kid Events in Ann Arbor: Free",
    "description": "Free events only",
-   "count": 640
+   "count": 637
   },
   {
    "file": "drop-in.ics",
@@ -23,25 +23,25 @@
    "file": "outdoor.ics",
    "name": "Kid Events in Ann Arbor: Outdoor",
    "description": "Outdoor events",
-   "count": 469
+   "count": 476
   },
   {
    "file": "indoor.ics",
    "name": "Kid Events in Ann Arbor: Indoor",
    "description": "Indoor events",
-   "count": 1026
+   "count": 1020
   },
   {
    "file": "ann-arbor-city.ics",
    "name": "Kid Events: Ann Arbor city limits",
    "description": "Inside the Ann Arbor city limits",
-   "count": 1010
+   "count": 999
   },
   {
    "file": "within-30-minutes.ics",
    "name": "Kid Events: within a 30 minute drive",
    "description": "About a 30 minute drive from downtown or less",
-   "count": 1448
+   "count": 1449
   },
   {
    "file": "bus-reachable.ics",
@@ -53,13 +53,13 @@
    "file": "washtenaw-county.ics",
    "name": "Kid Events: Washtenaw County",
    "description": "Anywhere in Washtenaw County",
-   "count": 1804
+   "count": 1801
   },
   {
    "file": "age-baby.ics",
    "name": "Kid Events: Babies (0-2)",
    "description": "Events suitable for babies (0-2)",
-   "count": 604
+   "count": 603
   },
   {
    "file": "age-toddler.ics",
@@ -71,25 +71,25 @@
    "file": "age-preschool.ics",
    "name": "Kid Events: Preschool (3-5)",
    "description": "Events suitable for preschool (3-5)",
-   "count": 635
+   "count": 634
   },
   {
    "file": "age-elementary.ics",
    "name": "Kid Events: Elementary (5-10)",
    "description": "Events suitable for elementary (5-10)",
-   "count": 572
+   "count": 575
   },
   {
    "file": "age-tween.ics",
    "name": "Kid Events: Tweens (10-13)",
    "description": "Events suitable for tweens (10-13)",
-   "count": 568
+   "count": 571
   },
   {
    "file": "age-teen.ics",
    "name": "Kid Events: Teens (13-18)",
    "description": "Events suitable for teens (13-18)",
-   "count": 532
+   "count": 529
   }
  ]
 }
