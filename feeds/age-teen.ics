@@ -9,222 +9,8 @@ X-WR-TIMEZONE:America/Detroit
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:5147c34b87c8809c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T050000Z
-DTEND:20261217T045900Z
-SUMMARY:Helping Hands Teen Supply Drive
-LOCATION:Chelsea District Library\, 221 S Main St\, Chelsea\, MI 48118
-GEO:42.3151;-84.0207
-DESCRIPTION:Help homeless teens in the area!\n\nWhere: 221 S Main St\, Che
- lsea\, MI 48118\nDrive: about 22 minutes from downtown Ann Arbor\nAges: A
- ll ages\nCost: Free\nSignup: Drop in\, no signup needed\nIndoors\nListed 
- by: Chelsea District Library\nDetails: https://chelseadistrictlibrary.lib
- net.info/event/17251882\nFound on: https://kideventsinannarbor.com/?event
- =5147c34b87c8809c\n\nDouble check the time with the organizer before you 
- go.
-URL:https://chelseadistrictlibrary.libnet.info/event/17251882
-CATEGORIES:Other
-END:VEVENT
-BEGIN:VEVENT
-UID:c081bc6c8a3ff240@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T150000Z
-DTEND:20261216T154500Z
-SUMMARY:Holiday Sing-Alongs
-LOCATION:Robinsongs for Kids Studio\, 1526 N Maple Rd\, Ann Arbor\, MI\, 4
- 8103
-GEO:42.29577;-83.780541
-DESCRIPTION:Come get in the holiday spirit with our Holiday Sing-Along cla
- sses! We will sing\, dance and play-instruments to your favorite Holiday 
- and Music Together songs. For kids 6 and under\, the whole family will en
- joy this festive and fun activity!\n\nWhere: 1526 N Maple Rd\, Ann Arbor\
- , MI\, 48103\nAges: Festive sing-along classes for kids 6 and under\, fea
- turing holiday songs\, dancing\, and instrument play. A joyful way for fa
- milies to celebrate the season together.\nCost: 5\nSignup: Drop in\, no s
- ignup needed\nIndoors\nListed by: Ann Arbor Family\nDetails: https://anna
- rborfamily.com/Calendar/#!/event/20658901\nFound on: https://kideventsina
- nnarbor.com/?event=c081bc6c8a3ff240\n\nDouble check the time with the org
- anizer before you go.
-URL:https://annarborfamily.com/Calendar/#!/event/20658901
-END:VEVENT
-BEGIN:VEVENT
-UID:dcc981caeced681e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T160000Z
-DTEND:20261216T200000Z
-SUMMARY:“Investigate Labs”: U-M Museum of Natural History
-LOCATION:1105 N University Ave\, Ann Arbor\, MI 48109
-GEO:42.2786;-83.7345
-DESCRIPTION:Every Tues.–Sun.\, except Dec. 24\, 25\, & 31. All age 6 & up 
- invited into the museum’s labs to use scientific tools and museum specime
- ns to answer questions and solve problems. The newest program examines ho
- w membranes can help solve water shortages.\n\nWhere: 1105 N University A
- ve\, Ann Arbor\, MI 48109\nCost: Free\nSignup: Drop in\, no signup needed
- \nIndoors\nListed by: Ann Arbor Observer Kids Calendar\nDetails: https://
- annarborobserver.com/event/investigate-labs-u-m-museum-of-natural-history
- -30/2026-12-16/\nFound on: https://kideventsinannarbor.com/?event=dcc981c
- aeced681e\n\nDouble check the time with the organizer before you go.
-URL:https://annarborobserver.com/event/investigate-labs-u-m-museum-of-natu
- ral-history-30/2026-12-16/
-CATEGORIES:Free\,Observer Editor
-END:VEVENT
-BEGIN:VEVENT
-UID:7a9539a2ab46f5a2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T170000Z
-DTEND:20261216T190000Z
-SUMMARY:Open Skate
-LOCATION:Buhr Park Ice Arena\, 2751 Packard St\, Ann Arbor\, MI 48108
-GEO:42.2529;-83.7178
-DESCRIPTION:Drop-in open skate at Buhr Park's covered outdoor rink. Skate 
- rentals are available first come\, first served.\n\nWhere: 2751 Packard S
- t\, Ann Arbor\, MI 48108\nAges: All ages\nCost: $5-$6\, skate rental $3\n
- Signup: Drop in\, no signup needed\nOutdoors\, dress for the weather\nLis
- ted by: Buhr Park Ice Arena\nDetails: https://www.a2gov.org/parks-and-rec
- reation/parks-and-places/buhr-ice-arena-and-pool/\nFound on: https://kide
- ventsinannarbor.com/?event=7a9539a2ab46f5a2\n\nDouble check the time with
-  the organizer before you go.
-URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
- rena-and-pool/
-CATEGORIES:Ice Skating
-END:VEVENT
-BEGIN:VEVENT
-UID:ec27167c76c69550@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T180000Z
-DTEND:20261217T003000Z
-SUMMARY:Ingenuity Engine Walk-In Hours
-LOCATION:Chelsea District Library\, 221 S Main St\, Chelsea\, MI 48118
-GEO:42.3151;-84.0207
-DESCRIPTION:Stop by the IE\, CDL's makerspace\, for a tour\, advice on a p
- roject\, and to ask all your maker-related questions! Learn about the las
- er cutter\, 3D printer\, heat press\, CNC Router\, and more!\n\nWhere: 22
- 1 S Main St\, Chelsea\, MI 48118\nDrive: about 22 minutes from downtown A
- nn Arbor\nAges: All ages\nCost: Free\nSignup: Drop in\, no signup needed\
- nIndoors\nListed by: Chelsea District Library\nDetails: https://chelseadi
- strictlibrary.libnet.info/event/17798799\nFound on: https://kideventsinan
- narbor.com/?event=ec27167c76c69550\n\nDouble check the time with the orga
- nizer before you go.
-URL:https://chelseadistrictlibrary.libnet.info/event/17798799
-CATEGORIES:Crafts and DIY\,Music\, Arts\, & History
-END:VEVENT
-BEGIN:VEVENT
-UID:ce1b807034ce522f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T190000Z
-DTEND:20261216T210000Z
-SUMMARY:“Come As You Are” Memory Café: Dementia Friendly Services
-LOCATION:Ann Arbor\, MI
-DESCRIPTION:Memory Cafés are comfortable social gatherings in dementia fri
- endly venues that allow people experiencing memory loss and a loved one t
- o connect\, socialize\, and build new support networks. Cafés are free an
- d all are welcome. Co-sponsored by AARP Michigan.\n\nAges: all ages\nCost
- : Free\nSignup: Drop in\, no signup needed\nListed by: Ann Arbor Observer
-  Kids Calendar\nDetails: https://annarborobserver.com/event/come-as-you-a
- re-memory-cafe-dementia-friendly-services-5/\nFound on: https://kidevents
- inannarbor.com/?event=ce1b807034ce522f\n\nDouble check the time with the 
- organizer before you go.
-URL:https://annarborobserver.com/event/come-as-you-are-memory-cafe-dementi
- a-friendly-services-5/
-CATEGORIES:Community Listing\,Free
-END:VEVENT
-BEGIN:VEVENT
-UID:b94a8e8f90fda9d2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T200000Z
-DTEND:20261216T210000Z
-SUMMARY:Open Art for Teens
-LOCATION:Saline District Library\, 555 N. Maple Rd.\, Saline\, MI\, 48176
-GEO:42.1778571;-83.7753767
-DESCRIPTION:Teens are welcome to come create\, color\, and craft at the li
- brary from 3-4 PM on Wednesdays! No registration required.\n\nWhere: 555 
- N. Maple Rd.\, Saline\, MI\, 48176\nDrive: about 18 minutes from downtown
-  Ann Arbor\nAges: Teen\nCost: Not listed\nSignup: Drop in\, no signup nee
- ded\nIndoors\nListed by: Saline District Library\nDetails: https://events
- .getlocalhop.com/open-art-for-teens/event/ghY3e9QJln/\nFound on: https://
- kideventsinannarbor.com/?event=b94a8e8f90fda9d2\n\nDouble check the time 
- with the organizer before you go.
-URL:https://events.getlocalhop.com/open-art-for-teens/event/ghY3e9QJln/
-CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
-END:VEVENT
-BEGIN:VEVENT
-UID:b44d646bfd4315ac@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T213000Z
-DTEND:20261216T223000Z
-SUMMARY:Teen Books and Bites
-LOCATION:Dexter District Library\, Dexter Michigan\, 3255 Alpine St\, Dext
- er\, MI 48130
-GEO:42.3387;-83.8878
-DESCRIPTION:Where: 3255 Alpine St\, Dexter\, MI 48130\nDrive: about 18 min
- utes from downtown Ann Arbor\nCost: Not listed\nSignup: Drop in\, no sign
- up needed\nIndoors\nListed by: Ann Arbor with Kids\nFound on: https://kid
- eventsinannarbor.com/?event=b44d646bfd4315ac\n\nDouble check the time wit
- h the organizer before you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:e2015546df8f356c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T220000Z
-DTEND:20261217T000000Z
-SUMMARY:Letterpress Open Lab
-LOCATION:Downtown Library: Secret Lab\, 343 S Fifth Ave\, Ann Arbor\, MI 4
- 8104
-GEO:42.2792;-83.7462
-DESCRIPTION:Letterpress is the traditional process of printing by hand usi
- ng moveable type. This lab will feature a short guided activity to get fa
- miliar with assembling & printing a letterpress project.\n\nWhere: 343 S 
- Fifth Ave\, Ann Arbor\, MI 48104\nCost: Free\nSignup: Drop in\, no signup
-  needed\nIndoors\nListed by: Ann Arbor District Library\nDetails: https:/
- /aadl.org/node/671230\nFound on: https://kideventsinannarbor.com/?event=e
- 2015546df8f356c\n\nDouble check the time with the organizer before you go
- .
-URL:https://aadl.org/node/671230
-CATEGORIES:Public Event\,Free\,Observer Editor
-END:VEVENT
-BEGIN:VEVENT
-UID:020e9e30d4ed3213@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T230000Z
-DTEND:20261217T010000Z
-SUMMARY:Aromatherapy Bracelets: with Friendship by Heather
-LOCATION:Chelsea District Library\, 221 S Main St\, Chelsea\, MI 48118
-GEO:42.3151;-84.0207
-DESCRIPTION:Learn about aromatherapy!\n\nWhere: 221 S Main St\, Chelsea\, 
- MI 48118\nDrive: about 22 minutes from downtown Ann Arbor\nAges: Ages 12-
- 18\nCost: Free\nSignup: Registration required\, book before you go\nIndoo
- rs\nListed by: Chelsea District Library\nDetails: https://chelseadistrict
- library.libnet.info/event/17251225\nFound on: https://kideventsinannarbor
- .com/?event=020e9e30d4ed3213\n\nDouble check the time with the organizer 
- before you go.
-URL:https://chelseadistrictlibrary.libnet.info/event/17251225
-CATEGORIES:Crafts and DIY\,Workshops & Presentations
-END:VEVENT
-BEGIN:VEVENT
-UID:b923aacc8488095a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20261216T230000Z
-DTEND:20261217T000000Z
-SUMMARY:Embroidered Paper Bookmarks
-LOCATION:Pittsfield Branch: Program Room\, 2359 Oak Valley Dr\, Ann Arbor\
- , MI 48103
-GEO:42.2451;-83.7877
-DESCRIPTION:With a little folding\, cutting\, and stitching\, we will make
-  small embroidered bookmarks. Add a little whimsy to your reading experie
- nce! With a little folding\, cutting\, and stitching\, we will make small
-  embroidered bookmarks. Add a little whimsy to your reading experience!\n
- \nWhere: 2359 Oak Valley Dr\, Ann Arbor\, MI 48103\nCost: Free\nSignup: D
- rop in\, no signup needed\nIndoors\nListed by: Ann Arbor District Library
- \nDetails: https://aadl.org/node/672951\nFound on: https://kideventsinann
- arbor.com/?event=b923aacc8488095a\n\nDouble check the time with the organ
- izer before you go.
-URL:https://aadl.org/node/672951
-CATEGORIES:Crafts\,Free\,Observer Editor
-END:VEVENT
-BEGIN:VEVENT
 UID:151ff1283ebb2c26@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:My Turn: Sensory Friendly Hours
@@ -243,7 +29,7 @@ DESCRIPTION:<p>A dedicated time for learners of all ages who benefit from
 END:VEVENT
 BEGIN:VEVENT
 UID:f877f0b4ef2448b0@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261217T050000Z
 DTEND:20261218T045900Z
 SUMMARY:Helping Hands Teen Supply Drive
@@ -261,7 +47,7 @@ CATEGORIES:Other
 END:VEVENT
 BEGIN:VEVENT
 UID:e0f02f83b0c4a994@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261217T150000Z
 DTEND:20261217T154500Z
 SUMMARY:Holiday Sing-Alongs
@@ -283,7 +69,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20658901
 END:VEVENT
 BEGIN:VEVENT
 UID:a49bedb5d5651130@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261217T160000Z
 DTEND:20261217T200000Z
 SUMMARY:“Investigate Labs”: U-M Museum of Natural History
@@ -304,7 +90,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:3ddb629683ed57ab@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261217T161500Z
 DTEND:20261217T171500Z
 SUMMARY:Docent Pop-up Cart
@@ -327,7 +113,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20201718
 END:VEVENT
 BEGIN:VEVENT
 UID:95d0969f4c8e17b2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
 SUMMARY:Open Skate
@@ -347,7 +133,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1c37cf751ceb5e18@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261217T203000Z
 DTEND:20261218T010000Z
 SUMMARY:Holiday Nights
@@ -368,7 +154,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20580484
 END:VEVENT
 BEGIN:VEVENT
 UID:c7fb637e876ab628@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261217T213000Z
 DTEND:20261217T230000Z
 SUMMARY:Cumming String Studio Recital
@@ -385,7 +171,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:a1366e423eb5db5d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261217T223000Z
 DTEND:20261218T003000Z
 SUMMARY:Open Lab: Sewing Machines\, Silhouette Cutters\, Heat Press
@@ -405,7 +191,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:4ff691d1d4019f75@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T000000Z
 DTEND:20261218T004500Z
 SUMMARY:That Thursday Thing: Puzzle Mosaics
@@ -424,7 +210,7 @@ CATEGORIES:Crafts and DIY
 END:VEVENT
 BEGIN:VEVENT
 UID:1221e74f7d78350d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T000000Z
 DTEND:20261218T020000Z
 SUMMARY:Words & Music Open Mic: Interfaith Center for Spiritual Growth
@@ -444,7 +230,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:6bb8b7f188e6ff64@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T031500Z
 DTEND:20261218T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -464,7 +250,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:cc37e234f6f1b84f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T050000Z
 DTEND:20261219T045900Z
 SUMMARY:Helping Hands Teen Supply Drive
@@ -482,7 +268,7 @@ CATEGORIES:Other
 END:VEVENT
 BEGIN:VEVENT
 UID:5d118fd0e10e7de6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T150000Z
 DTEND:20261218T154500Z
 SUMMARY:Holiday Sing-Alongs
@@ -504,7 +290,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20658901
 END:VEVENT
 BEGIN:VEVENT
 UID:42ae7ff67a3cc9bb@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T153000Z
 DTEND:20261218T170000Z
 SUMMARY:Tech Help By Request: Get help with basic computing and technology
@@ -525,7 +311,7 @@ CATEGORIES:Science\, Health\, or Technology
 END:VEVENT
 BEGIN:VEVENT
 UID:80e110767a9733c6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T160000Z
 DTEND:20261218T200000Z
 SUMMARY:“Investigate Labs”: U-M Museum of Natural History
@@ -546,7 +332,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:4514873f8512282a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T170000Z
 DTEND:20261218T190000Z
 SUMMARY:Open Skate
@@ -566,7 +352,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ccb0d00ce495c4fc@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T180000Z
 DTEND:20261218T210000Z
 SUMMARY:U-M Museum of Natural History Planetarium & Dome Theater
@@ -586,7 +372,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:155695b58acb705c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T200000Z
 DTEND:20261218T220000Z
 SUMMARY:Winter Dioramas: SCRAP Creative Reuse
@@ -606,7 +392,7 @@ CATEGORIES:Community Listing
 END:VEVENT
 BEGIN:VEVENT
 UID:f48a35b90ae3f933@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T203000Z
 DTEND:20261219T010000Z
 SUMMARY:Holiday Nights
@@ -627,7 +413,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20580484
 END:VEVENT
 BEGIN:VEVENT
 UID:b8c9b21c12a6d0d1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T220000Z
 DTEND:20261218T230000Z
 SUMMARY:Button Lab!
@@ -647,7 +433,7 @@ CATEGORIES:Crafts\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:b45582619a4851f9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T233000Z
 DTEND:20261219T010000Z
 SUMMARY:Candlelight Concert: Kalkaska String Quartet
@@ -667,7 +453,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:714cf8412bd83281@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261218T233000Z
 DTEND:20261219T013000Z
 SUMMARY:Teen Glow Party in Chelsea
@@ -689,7 +475,7 @@ CATEGORIES:Community Listing\,Family Fun\, One-Time Event
 END:VEVENT
 BEGIN:VEVENT
 UID:308cdcad10cc8fdc@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T000000Z
 DTEND:20261219T014500Z
 SUMMARY:Friday Night Themed Skate: Winter Wonderland
@@ -709,7 +495,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4514873f8512282a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T000000Z
 DTEND:20261219T014500Z
 SUMMARY:Open Skate
@@ -729,7 +515,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6262fb1aca194b93@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:The Nutcracker presented by The Studio Centre
@@ -751,7 +537,7 @@ CATEGORIES:Observer Editor\,Family Fun\, Theaters and Performing Arts\, Ho
 END:VEVENT
 BEGIN:VEVENT
 UID:ca32f264278f4693@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T003000Z
 DTEND:20261219T003000Z
 SUMMARY:Grumpelstiltskin: A Holiday Panto
@@ -771,7 +557,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20444501
 END:VEVENT
 BEGIN:VEVENT
 UID:101713acff8f0ecb@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -790,7 +576,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:b45582619a4851f9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T014500Z
 DTEND:20261219T031500Z
 SUMMARY:Candlelight Concert: Kalkaska String Quartet
@@ -810,7 +596,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:9bd0386de6ae568b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T050000Z
 DTEND:20261220T045900Z
 SUMMARY:Helping Hands Teen Supply Drive
@@ -828,7 +614,7 @@ CATEGORIES:Other
 END:VEVENT
 BEGIN:VEVENT
 UID:cba279bce41cebcc@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T140000Z
 DTEND:20261219T173000Z
 SUMMARY:Holiday Sing-Alongs
@@ -850,7 +636,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20658908
 END:VEVENT
 BEGIN:VEVENT
 UID:93bb6686c4ec4607@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T150000Z
 DTEND:20261219T210000Z
 SUMMARY:Ypsi Artisans Holiday Markets
@@ -872,7 +658,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:37e23cb5b414f397@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T151500Z
 DTEND:20261219T170000Z
 SUMMARY:Dungeons & Dragons Drop in for Teens
@@ -887,7 +673,7 @@ DESCRIPTION:Where: 5577 Whittaker Rd\, Ypsilanti\, MI 48197\nDrive: about
 END:VEVENT
 BEGIN:VEVENT
 UID:dcd599bfe3781e3a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T160000Z
 DTEND:20261219T170000Z
 SUMMARY:Drop-In Mini Wreath Ornament Craft for Children of All Ages
@@ -907,7 +693,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20422355
 END:VEVENT
 BEGIN:VEVENT
 UID:869a49c2a44706d6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T160000Z
 DTEND:20261220T010000Z
 SUMMARY:The Great Glass Art Escape
@@ -929,7 +715,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20201759
 END:VEVENT
 BEGIN:VEVENT
 UID:7422d52fa3498e57@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T160000Z
 DTEND:20261219T200000Z
 SUMMARY:“Investigate Labs”: U-M Museum of Natural History
@@ -950,7 +736,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:929da06a4e1411f0@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T173000Z
 DTEND:20261219T175000Z
 SUMMARY:“Marvelous Magnets”: U-M Museum of Natural History Discovery Demos
@@ -972,7 +758,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:a0c9774c7ff016b8@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Super Smash Bros. Ultimate Tournament
@@ -993,7 +779,7 @@ CATEGORIES:Public Event\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:5fc5154b450610df@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:U-M Museum of Natural History Planetarium & Dome Theater
@@ -1013,7 +799,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:929da06a4e1411f0@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T193000Z
 DTEND:20261219T195000Z
 SUMMARY:“Marvelous Magnets”: U-M Museum of Natural History Discovery Demos
@@ -1035,7 +821,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:feb67c67e5a5731c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T194500Z
 DTEND:20261219T213000Z
 SUMMARY:Open Skate
@@ -1055,7 +841,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0bd4890d8ee1c0ad@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T200000Z
 DTEND:20261219T200000Z
 SUMMARY:Grumpelstiltskin: A Holiday Panto
@@ -1075,7 +861,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20444501
 END:VEVENT
 BEGIN:VEVENT
 UID:52c80be0446021e1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -1094,7 +880,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:59b3bac6da1972a2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T203000Z
 DTEND:20261220T010000Z
 SUMMARY:Holiday Nights
@@ -1115,7 +901,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20580484
 END:VEVENT
 BEGIN:VEVENT
 UID:1d74b04d7042573f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T210000Z
 DTEND:20261219T230000Z
 SUMMARY:Family-Friendly Holiday Sing-along
@@ -1132,7 +918,7 @@ CATEGORIES:Observer pick
 END:VEVENT
 BEGIN:VEVENT
 UID:19e46807a1c32ba3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261219T230000Z
 DTEND:20261220T003000Z
 SUMMARY:Intro to Sewing Machines: Mini Pillows
@@ -1152,28 +938,30 @@ CATEGORIES:Crafts\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:dbd3f5966edd7d91@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Holiday Pops Concert: Ann Arbor Symphony Orchestra
-LOCATION:Hill Auditorium\, Ann Arbor Michigan\, Ann Arbor\, MI
+LOCATION:Hill Auditorium\, Ann Arbor Michigan\, 825 N University Ave\, Ann
+  Arbor\, MI\, 48109
+GEO:42.279076;-83.7390391
 DESCRIPTION:A2SO music director Earl Lee leads the orchestra in a program 
  of family-friendly carols\, holiday hits\, and sing-alongs\, including mu
  sic from Tchaikovsky’s The Nutcracker and works by Bizet\, Vivaldi\, Mark
   Hayes\, Kristen Anderson-Lopez\, Leroy Anderson\, and others.\n\nWhere: 
- Hill Auditorium\, Ann Arbor Michigan\nAges: all ages\nCost: $35\nSignup: 
- Drop in\, no signup needed\nIndoors\nListed by: Ann Arbor Observer Kids C
- alendar\nDetails: https://annarborobserver.com/event/holiday-pops-concert
- -ann-arbor-symphony-orchestra/\nFound on: https://kideventsinannarbor.com
- /?event=dbd3f5966edd7d91\n\nDouble check the time with the organizer befo
- re you go.
+ 825 N University Ave\, Ann Arbor\, MI\, 48109\nAges: all ages\nCost: $35\
+ nSignup: Drop in\, no signup needed\nIndoors\nListed by: Ann Arbor Observ
+ er Kids Calendar\nDetails: https://annarborobserver.com/event/holiday-pop
+ s-concert-ann-arbor-symphony-orchestra/\nFound on: https://kideventsinann
+ arbor.com/?event=dbd3f5966edd7d91\n\nDouble check the time with the organ
+ izer before you go.
 URL:https://annarborobserver.com/event/holiday-pops-concert-ann-arbor-symp
  hony-orchestra/
-CATEGORIES:Observer Editor
+CATEGORIES:Observer Editor\,Concerts & Music\, Holiday\, One-Time Event
 END:VEVENT
 BEGIN:VEVENT
 UID:a383be2132008572@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:The Nutcracker presented by The Studio Centre
@@ -1194,7 +982,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:52c80be0446021e1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -1213,7 +1001,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:00e6cfad24d7c051@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:“Sonus Borealis Holiday Concert”: The Accidentals & Kaboom Studio 
@@ -1233,7 +1021,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:feb67c67e5a5731c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T003000Z
 DTEND:20261220T014500Z
 SUMMARY:Open Skate
@@ -1253,7 +1041,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1bcc9be0742d37e9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T020000Z
 DTEND:20261220T043000Z
 SUMMARY:Friendship and Charlotte Cornfield.
@@ -1271,7 +1059,7 @@ CATEGORIES:Nightspots
 END:VEVENT
 BEGIN:VEVENT
 UID:f58ecfc300d4511f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T050000Z
 DTEND:20261221T045900Z
 SUMMARY:Helping Hands Teen Supply Drive
@@ -1288,8 +1076,29 @@ URL:https://chelseadistrictlibrary.libnet.info/event/17251886
 CATEGORIES:Other
 END:VEVENT
 BEGIN:VEVENT
+UID:e573e08f1ad7d240@kid-events-in-ann-arbor
+DTSTAMP:20261217T115557Z
+DTSTART:20261220T050000Z
+DTEND:20261220T050000Z
+SUMMARY:Holiday "Bead Bar" Earrings & Pendants!
+LOCATION:Ypsi Art Supply\, 42 N. Huron St.\, Ypsilanti\, MI\, 48197
+GEO:42.241722;-83.61297
+DESCRIPTION:Join Joelyn (she/her) of Ardent Designs to make fun beaded jew
+ elry! These earrings and pendants in the shapes of angels and evergreen t
+ rees make great holiday gifts!\n\nWhere: 42 N. Huron St.\, Ypsilanti\, MI
+ \, 48197\nDrive: about 22 minutes from downtown Ann Arbor\nAges: A beginn
+ er-friendly jewelry-making class where participants create beaded angel a
+ nd evergreen tree earrings or pendants\, perfect for holiday gifts or a f
+ un night out.\nCost: 30\nSignup: Registration required\, book before you 
+ go\nListed by: Ann Arbor Family\nDetails: https://annarborfamily.com/Cale
+ ndar/#!/event/20614800\nFound on: https://kideventsinannarbor.com/?event=
+ e573e08f1ad7d240\n\nDouble check the time with the organizer before you g
+ o.
+URL:https://annarborfamily.com/Calendar/#!/event/20614800
+END:VEVENT
+BEGIN:VEVENT
 UID:6abf2c97b69c25cb@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T140000Z
 DTEND:20261220T173000Z
 SUMMARY:Holiday Sing-Alongs
@@ -1310,8 +1119,28 @@ DESCRIPTION:Come get in the holiday spirit with our Holiday Sing-Along cla
 URL:https://annarborfamily.com/Calendar/#!/event/20658908
 END:VEVENT
 BEGIN:VEVENT
+UID:57eb271e6d7f4505@kid-events-in-ann-arbor
+DTSTAMP:20261217T115557Z
+DTSTART:20261220T150000Z
+DTEND:20261220T220000Z
+SUMMARY:Hillside Christmas Tree Farm
+LOCATION:Hillside Christmas Tree Farm\, Manchester Michigan\, Ann Arbor\, 
+ MI
+GEO:42.27087;-83.72633
+DESCRIPTION:Make choosing your Christmas tree part of your family's holida
+ y tradition at Hillside Christmas Tree Farm in Manchester\, Michigan.\n\n
+ Where: Ann Arbor\, MI\nAges: A cut-your-own Christmas tree farm with wago
+ n rides and a warm barn\, a family-friendly way to start a holiday tradit
+ ion.\nCost: Free\nSignup: Drop in\, no signup needed\nOutdoors\, dress fo
+ r the weather\nListed by: Ann Arbor Family\nDetails: https://annarborfami
+ ly.com/Calendar/#!/event/20507441\nFound on: https://kideventsinannarbor.
+ com/?event=57eb271e6d7f4505\n\nDouble check the time with the organizer b
+ efore you go.
+URL:https://annarborfamily.com/Calendar/#!/event/20507441
+END:VEVENT
+BEGIN:VEVENT
 UID:ca4944487d9adad1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T150000Z
 DTEND:20261220T210000Z
 SUMMARY:Ypsi Artisans Holiday Markets
@@ -1333,7 +1162,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:41b3ede8ebcc723f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T154500Z
 DTEND:20261220T180000Z
 SUMMARY:Elemental Ecstatic Dance
@@ -1352,7 +1181,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:3bf1f2da4a97dd98@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T160000Z
 DTEND:20261220T220000Z
 SUMMARY:The Great Glass Art Escape
@@ -1374,7 +1203,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20201759
 END:VEVENT
 BEGIN:VEVENT
 UID:765afdf1ce41f8dc@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T160000Z
 DTEND:20261220T200000Z
 SUMMARY:“Investigate Labs”: U-M Museum of Natural History
@@ -1395,7 +1224,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:8256fc4a7c648de5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T173000Z
 DTEND:20261220T175000Z
 SUMMARY:“Marvelous Magnets”: U-M Museum of Natural History Discovery Demos
@@ -1417,7 +1246,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:8e2cd1e0f551b6ff@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T180000Z
 DTEND:20261220T210000Z
 SUMMARY:All-Ages Mario Kart Tournament
@@ -1437,7 +1266,7 @@ CATEGORIES:Public Event\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:d9b97e80a5b56eb5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
 SUMMARY:Chesstastic
@@ -1457,7 +1286,7 @@ CATEGORIES:Public Event\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:db72fd7603e525eb@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T180000Z
 DTEND:20261220T210000Z
 SUMMARY:U-M Museum of Natural History Planetarium & Dome Theater
@@ -1477,7 +1306,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:3b289f948a31c796@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T190000Z
 DTEND:20261220T190000Z
 SUMMARY:Grumpelstiltskin: A Holiday Panto
@@ -1497,7 +1326,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20444501
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e1611234273c0b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Winter Solstice Celebration: Michigan Friends Center
@@ -1517,7 +1346,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:28aef24c78891c41@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -1536,7 +1365,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:1a9bc6a2c380cde2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:“River Raisin Ragtime Revue Holiday Show”: The Ark
@@ -1556,7 +1385,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:8256fc4a7c648de5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T193000Z
 DTEND:20261220T195000Z
 SUMMARY:“Marvelous Magnets”: U-M Museum of Natural History Discovery Demos
@@ -1578,7 +1407,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:505dd97bd016f821@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T200000Z
 DTEND:20261220T213000Z
 SUMMARY:Sew So Small: Pencil Case
@@ -1598,7 +1427,7 @@ CATEGORIES:Public Event\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:48bf06d069ee4ecd@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T201500Z
 DTEND:20261220T223000Z
 SUMMARY:Open Skate
@@ -1618,7 +1447,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:05e6e8cd91cbfb27@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261220T203000Z
 DTEND:20261221T010000Z
 SUMMARY:Holiday Nights
@@ -1639,7 +1468,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20580484
 END:VEVENT
 BEGIN:VEVENT
 UID:0bd4ed5bdefb9682@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261221T170000Z
 DTEND:20261221T190000Z
 SUMMARY:Open Skate
@@ -1659,7 +1488,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:5b52587f94606e11@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261221T183000Z
 DTEND:20261221T213000Z
 SUMMARY:Ingenuity Engine Walk-In Hours
@@ -1678,8 +1507,29 @@ URL:https://chelseadistrictlibrary.libnet.info/event/17798761
 CATEGORIES:Crafts and DIY\,Music\, Arts\, & History
 END:VEVENT
 BEGIN:VEVENT
+UID:09a6550181ca70c3@kid-events-in-ann-arbor
+DTSTAMP:20261217T115557Z
+DTSTART:20261221T203000Z
+DTEND:20261222T010000Z
+SUMMARY:Holiday Nights
+LOCATION:Greenfield Village\, 20900 Oakwood Blvd\, Dearborn\, Ann Arbor\, 
+ MI\, 20900
+GEO:42.27087;-83.72633
+DESCRIPTION:Holiday Nights is our family's favorite holiday tradition. We 
+ love visiting each year and seeing our favorite houses and finding a new 
+ place to explore.In 2021 my daughter attended with friends instead of wit
+ h us.\n\nWhere: 20900 Oakwood Blvd\, Dearborn\, Ann Arbor\, MI\, 20900\nA
+ ges: Explore Christmas across American history with artisan demonstration
+ s\, music\, an ice rink\, Model T rides\, and Santa on the balcony.\nCost
+ : 27\nSignup: Drop in\, no signup needed\nListed by: Ann Arbor Family\nDe
+ tails: https://annarborfamily.com/Calendar/#!/event/20580484\nFound on: h
+ ttps://kideventsinannarbor.com/?event=09a6550181ca70c3\n\nDouble check th
+ e time with the organizer before you go.
+URL:https://annarborfamily.com/Calendar/#!/event/20580484
+END:VEVENT
+BEGIN:VEVENT
 UID:0bd4ed5bdefb9682@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261221T203000Z
 DTEND:20261221T220000Z
 SUMMARY:Open Skate
@@ -1698,8 +1548,27 @@ URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
 CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
+UID:dc8f405c35c993c2@kid-events-in-ann-arbor
+DTSTAMP:20261217T115557Z
+DTSTART:20261221T220000Z
+DTEND:20261222T010000Z
+SUMMARY:John The Balloon Buffoon
+LOCATION:Jet's Pizza\, 506 N Main St\, Chelsea\, MI\, 48118
+GEO:42.321354;-84.020176
+DESCRIPTION:Bring your children in for Kids Movie Night and John The Ballo
+ on Buffoon will make them a character balloon! Every Monday - 5-8 pm Ball
+ oons are FREE!\n\nWhere: 506 N Main St\, Chelsea\, MI\, 48118\nDrive: abo
+ ut 29 minutes from downtown Ann Arbor\nAges: A weekly kids movie night wi
+ th a balloon artist making free character balloons\, offering simple ente
+ rtainment for families.\nCost: Free\nSignup: Drop in\, no signup needed\n
+ Listed by: Ann Arbor Family\nDetails: https://annarborfamily.com/Calendar
+ /#!/event/14681792\nFound on: https://kideventsinannarbor.com/?event=dc8f
+ 405c35c993c2\n\nDouble check the time with the organizer before you go.
+URL:https://annarborfamily.com/Calendar/#!/event/14681792
+END:VEVENT
+BEGIN:VEVENT
 UID:7ef3a9ad17387d43@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261221T223000Z
 DTEND:20261222T003000Z
 SUMMARY:Introductory Woodcarving | Evergreen Trees
@@ -1720,7 +1589,7 @@ CATEGORIES:Crafts\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:91b41ffe910ba1cf@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261221T230000Z
 DTEND:20261222T003000Z
 SUMMARY:Handmade Felt Food: Eggplant
@@ -1740,7 +1609,7 @@ CATEGORIES:Crafts\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:aaa36b36e6f68938@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T020000Z
 DTEND:20261222T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -1760,7 +1629,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:2e8da8ad2927b03b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T160000Z
 DTEND:20261222T170000Z
 SUMMARY:Drop-In Sugar Cone Candy Tree Craft
@@ -1780,7 +1649,7 @@ URL:https://dexter.lib.mi.us/events/drop-in-sugar-cone-candy-tree-craft/
 END:VEVENT
 BEGIN:VEVENT
 UID:95541c8d18f13e69@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T160000Z
 DTEND:20261222T180000Z
 SUMMARY:Open Lab: Soldering\, Electronics\, Circuits
@@ -1800,7 +1669,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:2ac61ca62fb4c3d6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T160000Z
 DTEND:20261222T200000Z
 SUMMARY:“Investigate Labs”: U-M Museum of Natural History
@@ -1821,7 +1690,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:425b0c58bc1e2086@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T170000Z
 DTEND:20261222T190000Z
 SUMMARY:Open Skate
@@ -1841,7 +1710,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:c5328183d7791cc6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T180000Z
 DTEND:20261222T233000Z
 SUMMARY:Ingenuity Engine Walk-In Hours
@@ -1861,7 +1730,7 @@ CATEGORIES:Crafts and DIY\,Music\, Arts\, & History
 END:VEVENT
 BEGIN:VEVENT
 UID:0ab954c57bc25db3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T200000Z
 DTEND:20261222T210000Z
 SUMMARY:Candy Cane Taste Test and Hot Cocoa
@@ -1881,7 +1750,7 @@ URL:https://dexter.lib.mi.us/events/candy-cane-taste-test-and-hot-cocoa/
 END:VEVENT
 BEGIN:VEVENT
 UID:b271abcf8984128a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T210000Z
 DTEND:20261222T220000Z
 SUMMARY:The Rookery Chess Clinics: Check and mate!
@@ -1899,7 +1768,7 @@ CATEGORIES:Workshops & Presentations
 END:VEVENT
 BEGIN:VEVENT
 UID:425b0c58bc1e2086@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T221500Z
 DTEND:20261222T231500Z
 SUMMARY:Open Skate
@@ -1919,7 +1788,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:bb92eabc1332c274@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T230000Z
 DTEND:20261223T000000Z
 SUMMARY:LEGO Letterpress
@@ -1939,7 +1808,7 @@ CATEGORIES:Public Event\,Observer pick
 END:VEVENT
 BEGIN:VEVENT
 UID:3a8227323d9da2fd@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261222T230000Z
 DTEND:20261223T000000Z
 SUMMARY:The Art of Math
@@ -1959,7 +1828,7 @@ CATEGORIES:Lectures & Panel Discussions\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:6826f6469137739d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261223T160000Z
 DTEND:20261223T200000Z
 SUMMARY:“Investigate Labs”: U-M Museum of Natural History
@@ -1980,7 +1849,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:70f0fbb172092f6a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261223T170000Z
 DTEND:20261223T190000Z
 SUMMARY:Open Skate
@@ -2000,7 +1869,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:bec6f2ec8eac690f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261223T180000Z
 DTEND:20261224T003000Z
 SUMMARY:Ingenuity Engine Walk-In Hours
@@ -2020,7 +1889,7 @@ CATEGORIES:Crafts and DIY\,Music\, Arts\, & History
 END:VEVENT
 BEGIN:VEVENT
 UID:97b6633f0360ae3a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261224T160000Z
 DTEND:20261224T200000Z
 SUMMARY:Hands-On Holidays
@@ -2038,7 +1907,7 @@ CATEGORIES:Observer pick
 END:VEVENT
 BEGIN:VEVENT
 UID:3b4808de7aac35c2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261224T170000Z
 DTEND:20261224T190000Z
 SUMMARY:Open Skate
@@ -2058,7 +1927,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:73440f490b21f06e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261224T203000Z
 DTEND:20261224T213000Z
 SUMMARY:Christmas Eve at FBCA2: The Nativity Service
@@ -2078,7 +1947,7 @@ CATEGORIES:Community Listing\,Free
 END:VEVENT
 BEGIN:VEVENT
 UID:8005210ebb0abfaa@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261224T230000Z
 DTEND:20261225T003000Z
 SUMMARY:Candlelight & Carols: First Unitarian Universalist Congregation
@@ -2098,7 +1967,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:8005210ebb0abfaa@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261225T010000Z
 DTEND:20261225T023000Z
 SUMMARY:Candlelight & Carols: First Unitarian Universalist Congregation
@@ -2118,7 +1987,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:e80d95c56ddab988@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261225T031500Z
 DTEND:20261225T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -2138,7 +2007,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:e322a97af16d2cc0@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261225T160000Z
 DTEND:20261225T200000Z
 SUMMARY:Hands-On Holidays
@@ -2156,7 +2025,7 @@ CATEGORIES:Observer pick
 END:VEVENT
 BEGIN:VEVENT
 UID:b8cb04a40e9d6e02@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261225T170000Z
 DTEND:20261225T190000Z
 SUMMARY:Open Skate
@@ -2176,7 +2045,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b8cb04a40e9d6e02@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261226T000000Z
 DTEND:20261226T014500Z
 SUMMARY:Open Skate
@@ -2196,7 +2065,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9708fd2683c244bf@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261226T050000Z
 DTEND:20261227T045900Z
 SUMMARY:Library Closed
@@ -2216,7 +2085,7 @@ CATEGORIES:Free\,Holiday\,Library
 END:VEVENT
 BEGIN:VEVENT
 UID:39862ff40dca6eba@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261226T160000Z
 DTEND:20261226T200000Z
 SUMMARY:“Investigate Labs”: U-M Museum of Natural History
@@ -2237,7 +2106,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:080ab9e3a71a42da@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261226T180000Z
 DTEND:20261226T190000Z
 SUMMARY:Looking Forward to 2027: A Mini-Zine of Aspirations
@@ -2257,7 +2126,7 @@ CATEGORIES:Crafts\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:cb2dc602ebcb8039@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261226T180000Z
 DTEND:20261226T210000Z
 SUMMARY:U-M Museum of Natural History Planetarium & Dome Theater
@@ -2277,7 +2146,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:2af7b69926c8edd3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261226T190000Z
 DTEND:20261226T200000Z
 SUMMARY:Owl Right\, Let's Fly!
@@ -2298,7 +2167,7 @@ CATEGORIES:Public Event\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:f8d6537193d44478@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261226T194500Z
 DTEND:20261226T213000Z
 SUMMARY:Open Skate
@@ -2318,7 +2187,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e5bf2c7d825f1b5d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261226T200000Z
 DTEND:20261226T220000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -2337,7 +2206,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:e5bf2c7d825f1b5d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -2356,7 +2225,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:f8d6537193d44478@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T003000Z
 DTEND:20261227T014500Z
 SUMMARY:Open Skate
@@ -2376,7 +2245,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:03d4b9cdd712c540@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T154500Z
 DTEND:20261227T180000Z
 SUMMARY:Elemental Ecstatic Dance
@@ -2395,7 +2264,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:696d59922d451023@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T160000Z
 DTEND:20261227T160000Z
 SUMMARY:Family-Friendly Film Series - The LEGO Movie
@@ -2410,7 +2279,7 @@ DESCRIPTION:Where: 603 E Liberty St\, Ann Arbor\, MI 48104\nAges: all ages
 END:VEVENT
 BEGIN:VEVENT
 UID:4c0e1c80a927c7bd@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T160000Z
 DTEND:20261227T200000Z
 SUMMARY:“Investigate Labs”: U-M Museum of Natural History
@@ -2431,7 +2300,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:076527a7c3279811@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T170000Z
 DTEND:20261227T180000Z
 SUMMARY:DIY Animal Tracks Field Guides
@@ -2451,7 +2320,7 @@ CATEGORIES:Crafts\,Observer pick
 END:VEVENT
 BEGIN:VEVENT
 UID:b784999e9038874c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T180000Z
 DTEND:20261227T190000Z
 SUMMARY:Drag Bingo
@@ -2472,7 +2341,7 @@ CATEGORIES:Performers\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:1f1d4b86b4e6f8f7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T180000Z
 DTEND:20261227T193000Z
 SUMMARY:Star Jars!
@@ -2492,7 +2361,7 @@ CATEGORIES:Crafts\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:299ea3c574d7a41d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T180000Z
 DTEND:20261227T210000Z
 SUMMARY:U-M Museum of Natural History Planetarium & Dome Theater
@@ -2512,7 +2381,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:aff950f19101e496@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T190000Z
 DTEND:20261227T210000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -2531,7 +2400,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:d032911c6898eff7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261227T201500Z
 DTEND:20261227T223000Z
 SUMMARY:Open Skate
@@ -2551,7 +2420,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e4a5f31670083500@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261228T170000Z
 DTEND:20261228T190000Z
 SUMMARY:Open Skate
@@ -2571,7 +2440,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:f2ac67ff25601c61@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261228T183000Z
 DTEND:20261228T213000Z
 SUMMARY:Ingenuity Engine Walk-In Hours
@@ -2591,7 +2460,7 @@ CATEGORIES:Crafts and DIY\,Music\, Arts\, & History
 END:VEVENT
 BEGIN:VEVENT
 UID:e4a5f31670083500@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261228T203000Z
 DTEND:20261228T220000Z
 SUMMARY:Open Skate
@@ -2611,7 +2480,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:50019d3c4101e47b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261228T230000Z
 DTEND:20261229T000000Z
 SUMMARY:Crochet Club
@@ -2629,7 +2498,7 @@ CATEGORIES:Crafts and DIY
 END:VEVENT
 BEGIN:VEVENT
 UID:17546366c7ca2a43@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261228T233000Z
 DTEND:20261229T003000Z
 SUMMARY:Dress to Impress IRL
@@ -2649,7 +2518,7 @@ CATEGORIES:Family Friendly\,Free\,Games\,Library
 END:VEVENT
 BEGIN:VEVENT
 UID:a95a9a15d17b6f64@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261229T020000Z
 DTEND:20261229T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -2669,7 +2538,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:b396b7a147cca4e9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261229T160000Z
 DTEND:20261229T200000Z
 SUMMARY:“Investigate Labs”: U-M Museum of Natural History
@@ -2690,7 +2559,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:149f5ecbf3145472@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261229T170000Z
 DTEND:20261229T190000Z
 SUMMARY:Open Skate
@@ -2710,7 +2579,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:dc0b49ee7f218015@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261229T180000Z
 DTEND:20261229T233000Z
 SUMMARY:Ingenuity Engine Walk-In Hours
@@ -2730,7 +2599,7 @@ CATEGORIES:Crafts and DIY\,Music\, Arts\, & History
 END:VEVENT
 BEGIN:VEVENT
 UID:7d5bdc91a598d7a9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261229T190000Z
 DTEND:20261229T210000Z
 SUMMARY:“Come As You Are” Memory Café: Dementia Friendly Services
@@ -2750,7 +2619,7 @@ CATEGORIES:Community Listing\,Free
 END:VEVENT
 BEGIN:VEVENT
 UID:91335839aa3b2135@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261229T210000Z
 DTEND:20261229T220000Z
 SUMMARY:The Rookery Chess Clinics: Check and mate!
@@ -2768,7 +2637,7 @@ CATEGORIES:Workshops & Presentations
 END:VEVENT
 BEGIN:VEVENT
 UID:149f5ecbf3145472@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261229T221500Z
 DTEND:20261229T231500Z
 SUMMARY:Open Skate
@@ -2788,7 +2657,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0a70b4fba6a0fb1f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261229T230000Z
 DTEND:20261230T003000Z
 SUMMARY:Board Game Night
@@ -2808,7 +2677,7 @@ CATEGORIES:Public Event\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:8b9f9ed98a002525@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261230T160000Z
 DTEND:20261230T170000Z
 SUMMARY:Drop-in New Year's Hat & Noisemaker Crafts
@@ -2826,7 +2695,7 @@ URL:https://dexter.lib.mi.us/events/drop-in-new-years-hat-noisemaker-craft
 END:VEVENT
 BEGIN:VEVENT
 UID:8f7962e533c0be29@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261230T160000Z
 DTEND:20261230T200000Z
 SUMMARY:“Investigate Labs”: U-M Museum of Natural History
@@ -2847,7 +2716,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:9ff771164c4438fa@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261230T170000Z
 DTEND:20261230T190000Z
 SUMMARY:Open Skate
@@ -2867,7 +2736,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:655770f13d75ae01@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261230T180000Z
 DTEND:20261231T003000Z
 SUMMARY:Ingenuity Engine Walk-In Hours
@@ -2887,7 +2756,7 @@ CATEGORIES:Crafts and DIY\,Music\, Arts\, & History
 END:VEVENT
 BEGIN:VEVENT
 UID:1db154e0258a8bca@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261230T190000Z
 DTEND:20261230T200000Z
 SUMMARY:Clothespin Dragonflies
@@ -2907,7 +2776,7 @@ CATEGORIES:Crafts\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:2d746e60ef20d5a2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261230T190000Z
 DTEND:20261230T203000Z
 SUMMARY:Games and Snacks
@@ -2927,7 +2796,7 @@ URL:https://dexter.lib.mi.us/events/games-and-snacks/
 END:VEVENT
 BEGIN:VEVENT
 UID:c337d74559186c7a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261230T230000Z
 DTEND:20261231T010000Z
 SUMMARY:Family Movie: Ratatouille (2007)
@@ -2949,7 +2818,7 @@ CATEGORIES:Family Friendly\,Free\,Library\,Movies/Film
 END:VEVENT
 BEGIN:VEVENT
 UID:735a3040099a59f5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261230T230000Z
 DTEND:20261231T000000Z
 SUMMARY:Gem Art Bookmarks
@@ -2969,7 +2838,7 @@ CATEGORIES:Crafts\,Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:98b4b45c5f9c0cb7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261231T150000Z
 DTEND:20261231T180000Z
 SUMMARY:Family Friendly New Years Eve Celebration
@@ -2983,7 +2852,7 @@ DESCRIPTION:Where: 3765 Plaza Dr\, Ann Arbor\, MI 48108\nAges: all ages\nC
 END:VEVENT
 BEGIN:VEVENT
 UID:64ab37f8b4cb4957@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20261231T170000Z
 DTEND:20261231T190000Z
 SUMMARY:Open Skate
@@ -3003,7 +2872,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:76f646763e470a53@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270101T031500Z
 DTEND:20270101T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -3023,7 +2892,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:33e02a5b8a8280c4@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270101T050000Z
 DTEND:20270102T045900Z
 SUMMARY:Library Closed
@@ -3043,7 +2912,7 @@ CATEGORIES:Free\,Holiday\,Library
 END:VEVENT
 BEGIN:VEVENT
 UID:557099f66eb08e8c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270101T170000Z
 DTEND:20270101T190000Z
 SUMMARY:Open Skate
@@ -3063,7 +2932,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:557099f66eb08e8c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270102T000000Z
 DTEND:20270102T014500Z
 SUMMARY:Open Skate
@@ -3083,7 +2952,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0540283321f4b3cd@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270102T003000Z
 DTEND:20270102T023000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -3102,7 +2971,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:4729c7576ef235b5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270102T160000Z
 DTEND:20270102T170000Z
 SUMMARY:Drop-In Sticker Swap
@@ -3118,7 +2987,7 @@ URL:https://dexter.lib.mi.us/events/drop-in-sticker-swap/
 END:VEVENT
 BEGIN:VEVENT
 UID:0af778567240798e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270102T193000Z
 DTEND:20270102T210000Z
 SUMMARY:Open Paint: Watercolor
@@ -3138,7 +3007,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:c6c0f1e696b8df6f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270102T194500Z
 DTEND:20270102T213000Z
 SUMMARY:Open Skate
@@ -3158,7 +3027,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e733cd56650d0208@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270102T200000Z
 DTEND:20270102T210000Z
 SUMMARY:Sticker Painting
@@ -3178,7 +3047,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:3c6889c713e52bf2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -3197,7 +3066,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:3c6889c713e52bf2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270103T000000Z
 DTEND:20270103T020000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -3216,7 +3085,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:c6c0f1e696b8df6f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270103T003000Z
 DTEND:20270103T014500Z
 SUMMARY:Open Skate
@@ -3236,7 +3105,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ff285b3ffc43ba23@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270103T170000Z
 DTEND:20270103T180000Z
 SUMMARY:Pony Bead Possum Keychains
@@ -3257,7 +3126,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:3ed6aa0750d48ab9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
 SUMMARY:Hands-On Filmmaking Workshop with Caitlin Reid
@@ -3278,7 +3147,7 @@ CATEGORIES:Film & Video Events
 END:VEVENT
 BEGIN:VEVENT
 UID:944628636b8c8b05@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270103T190000Z
 DTEND:20270103T210000Z
 SUMMARY:Sew on the Go! | Handheld Sewing Machine Workshop
@@ -3298,7 +3167,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:39ca827ef359e3f0@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270103T190000Z
 DTEND:20270103T210000Z
 SUMMARY:“Grumpelstiltskin”: Theatre Nova
@@ -3317,7 +3186,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:64c967cfb975885c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270103T201500Z
 DTEND:20270103T223000Z
 SUMMARY:Open Skate
@@ -3337,7 +3206,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:fdf86525c3f630b7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270104T050000Z
 DTEND:20270105T045900Z
 SUMMARY:Teen Subscription Boxes
@@ -3359,7 +3228,7 @@ CATEGORIES:Library\,Free
 END:VEVENT
 BEGIN:VEVENT
 UID:a94f7205e4946a19@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270104T050000Z
 DTEND:20270105T045900Z
 SUMMARY:Teen Treat Kits
@@ -3379,7 +3248,7 @@ CATEGORIES:Free\,Library\,Food & Beverage\,Family Friendly\,Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:b6456b04a778cef0@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270104T140000Z
 DTEND:20270129T220000Z
 SUMMARY:Puzzle Swap Drop-Off Begins
@@ -3401,7 +3270,7 @@ CATEGORIES:Community Content\,Library\,Free
 END:VEVENT
 BEGIN:VEVENT
 UID:2d83f3e799049abf@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270104T170000Z
 DTEND:20270104T190000Z
 SUMMARY:Open Skate
@@ -3421,7 +3290,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:2d83f3e799049abf@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270104T203000Z
 DTEND:20270104T220000Z
 SUMMARY:Open Skate
@@ -3440,25 +3309,8 @@ URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
 CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
-UID:48bd536f6f0080f1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20270104T213000Z
-DTEND:20270104T223000Z
-SUMMARY:Lego Club
-LOCATION:Ann Arbor\, MI
-DESCRIPTION:Lego Club Monday\, January 4 4:30 pm – 5:30 pm Grades K – 8 Dr
- op-In Program Kids in grades K through 8 are invited to spend an afternoo
- n making their own Lego creations while visiting with old friends and mak
- ing new ones.\n\nCost: Not listed\nSignup: Drop in\, no signup needed\nIn
- doors\nListed by: Dexter District Library\nDetails: https://dexter.lib.mi
- .us/events/lego-club-36/\nFound on: https://kideventsinannarbor.com/?even
- t=48bd536f6f0080f1\n\nDouble check the time with the organizer before you
-  go.
-URL:https://dexter.lib.mi.us/events/lego-club-36/
-END:VEVENT
-BEGIN:VEVENT
 UID:965120adb0065513@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270104T230000Z
 DTEND:20270105T003000Z
 SUMMARY:Sewing Lab | Sewing Basics
@@ -3478,7 +3330,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:37041e6b8c016d0d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270104T233000Z
 DTEND:20270105T003000Z
 SUMMARY:Tween & Teen DIY Frames
@@ -3498,7 +3350,7 @@ CATEGORIES:Library\,Free\,Crafts\,Classes
 END:VEVENT
 BEGIN:VEVENT
 UID:db28d59fd41d8218@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270105T020000Z
 DTEND:20270105T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -3518,7 +3370,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:dff465f7ed730b93@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270105T170000Z
 DTEND:20270105T190000Z
 SUMMARY:Open Skate
@@ -3538,7 +3390,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:85c74e2d87091940@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270105T190000Z
 DTEND:20270105T230000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -3557,7 +3409,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:e6579439f86a7ac5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270105T210000Z
 DTEND:20270105T220000Z
 SUMMARY:The Rookery Chess Clinics: Check and mate!
@@ -3575,7 +3427,7 @@ CATEGORIES:Workshops & Presentations
 END:VEVENT
 BEGIN:VEVENT
 UID:cf5a706c836dd336@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270105T220000Z
 DTEND:20270106T000000Z
 SUMMARY:Letterpress Open Lab
@@ -3595,7 +3447,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:dff465f7ed730b93@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270105T221500Z
 DTEND:20270105T231500Z
 SUMMARY:Open Skate
@@ -3615,7 +3467,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:37b92d68b7a911a2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270105T230000Z
 DTEND:20270106T000000Z
 SUMMARY:Bookbinding: Petal Fold Book
@@ -3635,7 +3487,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:018e37efe8aefbab@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270105T230000Z
 DTEND:20270106T003000Z
 SUMMARY:Folk Song Jam Along
@@ -3656,7 +3508,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:217cd7c0d3eb22f5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270106T160000Z
 DTEND:20270106T180000Z
 SUMMARY:Open Lab: Button Makers\, Silhouette Cutting Machines\, Die Cutter
@@ -3677,7 +3529,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:e4ba95b22f16c973@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270106T170000Z
 DTEND:20270106T200000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -3696,7 +3548,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:1afb2cabe7e4db4f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270106T170000Z
 DTEND:20270106T190000Z
 SUMMARY:Open Skate
@@ -3716,7 +3568,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:bc9463e05c6cba1d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270106T200000Z
 DTEND:20270106T210000Z
 SUMMARY:Open Art for Teens
@@ -3735,7 +3587,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:7d9a99d2df146261@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270106T223000Z
 DTEND:20270107T003000Z
 SUMMARY:Regency Ball
@@ -3754,7 +3606,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:16327163ffcaec02@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270106T230000Z
 DTEND:20270107T003000Z
 SUMMARY:Be Ingenious Workshop: Create a Sci-Fi inspired LED Lamp
@@ -3774,7 +3626,7 @@ CATEGORIES:Crafts and DIY\,Science\, Health\, or Technology\,Workshops & P
 END:VEVENT
 BEGIN:VEVENT
 UID:fcf60f0328d0d52d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270106T230000Z
 DTEND:20270107T000000Z
 SUMMARY:From Ann Arbor to Antarctica
@@ -3793,7 +3645,7 @@ CATEGORIES:Lectures & Panel Discussions
 END:VEVENT
 BEGIN:VEVENT
 UID:bd724cf1884bee0c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270106T230000Z
 DTEND:20270107T003000Z
 SUMMARY:Home Alone Cooking with The Lakehouse Bakery
@@ -3811,7 +3663,7 @@ CATEGORIES:Food & Cooking
 END:VEVENT
 BEGIN:VEVENT
 UID:b7ab4dedcc6f523f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270106T233000Z
 DTEND:20270107T003000Z
 SUMMARY:Chess Club
@@ -3828,7 +3680,7 @@ URL:https://dexter.lib.mi.us/events/chess-club-45/
 END:VEVENT
 BEGIN:VEVENT
 UID:0961996c43e6b01a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270107T170000Z
 DTEND:20270107T190000Z
 SUMMARY:Open Skate
@@ -3848,7 +3700,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a8bcecb766fb7722@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270107T200000Z
 DTEND:20270107T220000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -3867,7 +3719,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:bf006f493b5aad88@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270108T000000Z
 DTEND:20270108T004500Z
 SUMMARY:That Thursday Thing: Pop Art Pet Portraits
@@ -3886,7 +3738,7 @@ CATEGORIES:Crafts and DIY
 END:VEVENT
 BEGIN:VEVENT
 UID:ca2e128f6e652e5c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270108T031500Z
 DTEND:20270108T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -3906,7 +3758,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:e95571ae250834f8@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270108T153000Z
 DTEND:20270108T170000Z
 SUMMARY:Tech Help By Request: Get help with basic computing and technology
@@ -3927,7 +3779,7 @@ CATEGORIES:Science\, Health\, or Technology
 END:VEVENT
 BEGIN:VEVENT
 UID:6755c7959d987eef@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270108T170000Z
 DTEND:20270108T190000Z
 SUMMARY:Open Skate
@@ -3947,7 +3799,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0bab3c4db48b7726@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270108T190000Z
 DTEND:20270108T210000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -3966,7 +3818,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:688d07ba194e8ba1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270108T223000Z
 DTEND:20270109T003000Z
 SUMMARY:A Hygge Evening at the Library
@@ -3985,7 +3837,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:255124de1e077256@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270108T223000Z
 DTEND:20270108T233000Z
 SUMMARY:“Up We Soar”: Falun Dafa Association of Michigan
@@ -4005,7 +3857,7 @@ CATEGORIES:Community Listing\,Free
 END:VEVENT
 BEGIN:VEVENT
 UID:afa1a9ecdbe7aebf@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270109T000000Z
 DTEND:20270109T014500Z
 SUMMARY:Friday Night Themed Skate: Broadway (musicals like Wicked\, Hairsp
@@ -4026,7 +3878,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6755c7959d987eef@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270109T000000Z
 DTEND:20270109T014500Z
 SUMMARY:Open Skate
@@ -4046,7 +3898,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:067901cac14e31ad@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270109T140000Z
 DTEND:20270109T170000Z
 SUMMARY:Time Travel Half-Marathon/5K/10K – Ann Arbor
@@ -4065,7 +3917,7 @@ CATEGORIES:Community Listing
 END:VEVENT
 BEGIN:VEVENT
 UID:17db1dcf697a588e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270109T150000Z
 DTEND:20270109T180000Z
 SUMMARY:Friends Fill a Bag $5 Book Sale
@@ -4083,7 +3935,7 @@ CATEGORIES:Other
 END:VEVENT
 BEGIN:VEVENT
 UID:64b06ba31905992c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270109T160000Z
 DTEND:20270109T170000Z
 SUMMARY:Drop-in Winter Crafts
@@ -4099,7 +3951,7 @@ URL:https://dexter.lib.mi.us/events/drop-in-winter-crafts-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:62d888523f711534@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270109T163000Z
 DTEND:20270109T183000Z
 SUMMARY:Be Ingenious Workshop: Create a Sci-Fi inspired LED Lamp
@@ -4119,7 +3971,7 @@ CATEGORIES:Crafts and DIY\,Science\, Health\, or Technology\,Workshops & P
 END:VEVENT
 BEGIN:VEVENT
 UID:ad8b8ec47e9dac42@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270109T190000Z
 DTEND:20270109T203000Z
 SUMMARY:DJ Workshop
@@ -4138,7 +3990,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:6e449a2b16e691be@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270109T190000Z
 DTEND:20270109T210000Z
 SUMMARY:Letterpress Open Lab
@@ -4158,7 +4010,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:1585ab396d4cbb50@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270109T194500Z
 DTEND:20270109T213000Z
 SUMMARY:Open Skate
@@ -4178,7 +4030,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e582cf4bc50bb7b4@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270109T220000Z
 DTEND:20270109T230000Z
 SUMMARY:AADL Welcomes | First Aid Skills Workshop
@@ -4198,7 +4050,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:1585ab396d4cbb50@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270110T003000Z
 DTEND:20270110T014500Z
 SUMMARY:Open Skate
@@ -4218,7 +4070,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e571c4b398eee89b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270110T200000Z
 DTEND:20270110T210000Z
 SUMMARY:Concert with Out Loud Chorus
@@ -4238,7 +4090,7 @@ CATEGORIES:Performers
 END:VEVENT
 BEGIN:VEVENT
 UID:0cda347c1311663b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270110T200000Z
 DTEND:20270110T210000Z
 SUMMARY:Perler Bead Party
@@ -4259,7 +4111,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:bd8053eede175f79@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270110T200000Z
 DTEND:20270110T213000Z
 SUMMARY:Tiny Fairy Cottages
@@ -4279,7 +4131,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:0b092f7c724c8f24@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270110T201500Z
 DTEND:20270110T223000Z
 SUMMARY:Open Skate
@@ -4299,7 +4151,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0ce98ac79752f58f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270111T170000Z
 DTEND:20270111T190000Z
 SUMMARY:Open Skate
@@ -4319,7 +4171,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:fe1fe4ac8f06fd2c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270111T200000Z
 DTEND:20270111T210000Z
 SUMMARY:Bubble Tea for Teens
@@ -4338,7 +4190,7 @@ CATEGORIES:Crafts\,Classes
 END:VEVENT
 BEGIN:VEVENT
 UID:0ce98ac79752f58f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270111T203000Z
 DTEND:20270111T220000Z
 SUMMARY:Open Skate
@@ -4358,7 +4210,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1055cd007ec69194@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270111T230000Z
 DTEND:20270112T000000Z
 SUMMARY:Crochet Club
@@ -4376,7 +4228,7 @@ CATEGORIES:Crafts and DIY
 END:VEVENT
 BEGIN:VEVENT
 UID:4d1c6cefa4a7f079@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270111T230000Z
 DTEND:20270112T003000Z
 SUMMARY:Introductory Home Plumbing | Toilets
@@ -4395,7 +4247,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:ebfae64d92c7ebd7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270111T233000Z
 DTEND:20270112T003000Z
 SUMMARY:A Sew Helpful Place!: Sewing Help in the IE!
@@ -4415,7 +4267,7 @@ CATEGORIES:Crafts and DIY\,Parenting & Homeschool\,Workshops & Presentatio
 END:VEVENT
 BEGIN:VEVENT
 UID:24622e0262bafe2d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -4435,7 +4287,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:e6bf9757d634d996@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270112T170000Z
 DTEND:20270112T190000Z
 SUMMARY:Open Skate
@@ -4455,7 +4307,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:919874843119716f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270112T180000Z
 DTEND:20270112T200000Z
 SUMMARY:Introductory Woodcarving | Snow People
@@ -4476,7 +4328,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:19db26df19a6df6a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270112T190000Z
 DTEND:20270112T201500Z
 SUMMARY:Art History in the Afternoon: Theodore Gericault
@@ -4496,7 +4348,7 @@ CATEGORIES:Lectures & Panel Discussions
 END:VEVENT
 BEGIN:VEVENT
 UID:59cdf9b5deeefe93@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270112T190000Z
 DTEND:20270112T230000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -4515,7 +4367,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:8ecccd189814d1fd@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270112T210000Z
 DTEND:20270112T220000Z
 SUMMARY:The Rookery Chess Clinics: Check and mate!
@@ -4533,7 +4385,7 @@ CATEGORIES:Workshops & Presentations
 END:VEVENT
 BEGIN:VEVENT
 UID:e6bf9757d634d996@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270112T221500Z
 DTEND:20270112T231500Z
 SUMMARY:Open Skate
@@ -4553,7 +4405,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9757af640a3a508c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270112T230000Z
 DTEND:20270113T000000Z
 SUMMARY:Hand Lettering the Blackletter Alphabet
@@ -4574,7 +4426,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:34004f064af6f225@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270112T230000Z
 DTEND:20270113T003000Z
 SUMMARY:Handmade Felt Food: Pears
@@ -4595,7 +4447,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:1eaee7a3c32cc8e7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270113T170000Z
 DTEND:20270113T200000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -4614,7 +4466,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:aa213aafd8715127@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270113T170000Z
 DTEND:20270113T190000Z
 SUMMARY:Open Skate
@@ -4634,7 +4486,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:493639d4d1ff9c4e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270113T200000Z
 DTEND:20270113T210000Z
 SUMMARY:Open Art for Teens
@@ -4653,7 +4505,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:c57fe733a784bab6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270113T203000Z
 DTEND:20270113T223000Z
 SUMMARY:Vision Board Zines
@@ -4671,7 +4523,7 @@ CATEGORIES:Crafts and DIY
 END:VEVENT
 BEGIN:VEVENT
 UID:4433ace50fdf78ba@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270114T170000Z
 DTEND:20270114T190000Z
 SUMMARY:Open Skate
@@ -4691,7 +4543,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:706b6c9f0d4d50e2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270114T190000Z
 DTEND:20270114T210000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -4710,7 +4562,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:02b5b8fef6286522@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270114T223000Z
 DTEND:20270115T003000Z
 SUMMARY:Open Lab: 3D Printers\, Laser Engraver\, 3D Pens\, Soldering Irons
@@ -4730,7 +4582,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:106687be7f67993a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270114T230000Z
 DTEND:20270115T000000Z
 SUMMARY:Needlework Variety
@@ -4751,7 +4603,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:ea03eab2c254fa8f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270115T031500Z
 DTEND:20270115T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -4771,7 +4623,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:57879a5ee380c77b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270115T050000Z
 DTEND:20270115T050000Z
 SUMMARY:End of Winter Reading Challenge
@@ -4788,7 +4640,7 @@ URL:https://dexter.lib.mi.us/events/end-of-winter-reading-challenge/
 END:VEVENT
 BEGIN:VEVENT
 UID:73c92c2632c10746@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270115T153000Z
 DTEND:20270115T170000Z
 SUMMARY:Tech Help By Request: Get help with basic computing and technology
@@ -4809,7 +4661,7 @@ CATEGORIES:Science\, Health\, or Technology
 END:VEVENT
 BEGIN:VEVENT
 UID:8aa149d47dea374b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270115T170000Z
 DTEND:20270115T190000Z
 SUMMARY:Open Skate
@@ -4829,7 +4681,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:47113aedaeddc5d1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270115T190000Z
 DTEND:20270115T210000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -4848,7 +4700,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:13a9f194ad5f9aa3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270115T223000Z
 DTEND:20270116T000000Z
 SUMMARY:Film Screening | Mock Trial
@@ -4869,7 +4721,7 @@ CATEGORIES:Film & Video Events
 END:VEVENT
 BEGIN:VEVENT
 UID:8aa149d47dea374b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270116T000000Z
 DTEND:20270116T014500Z
 SUMMARY:Open Skate
@@ -4889,7 +4741,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:cdc3a0c71e5ea6bd@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270116T180000Z
 DTEND:20270116T200000Z
 SUMMARY:Bookbinding for Beginners
@@ -4909,7 +4761,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:63f55aafa2bba8e8@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270116T194500Z
 DTEND:20270116T213000Z
 SUMMARY:Open Skate
@@ -4929,7 +4781,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6f061779e980ecf3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270116T210000Z
 DTEND:20270116T223000Z
 SUMMARY:K-Pop Party!
@@ -4950,7 +4802,7 @@ CATEGORIES:Performers
 END:VEVENT
 BEGIN:VEVENT
 UID:63f55aafa2bba8e8@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270117T003000Z
 DTEND:20270117T014500Z
 SUMMARY:Open Skate
@@ -4970,7 +4822,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:bb03810d3ae0c065@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270117T170000Z
 DTEND:20270117T183000Z
 SUMMARY:Clay Chinese Dragon With Lyla Wang
@@ -4990,7 +4842,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:fef4b3dec33d0e2f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270117T170000Z
 DTEND:20270117T190000Z
 SUMMARY:Letterpress Open Lab
@@ -5010,7 +4862,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:4e93a9dfeeeb1269@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270117T201500Z
 DTEND:20270117T223000Z
 SUMMARY:Open Skate
@@ -5030,7 +4882,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:34f7c90534763e75@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270118T170000Z
 DTEND:20270118T190000Z
 SUMMARY:Open Skate
@@ -5050,7 +4902,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:20b6854db2169b7a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270118T180000Z
 DTEND:20270118T190000Z
 SUMMARY:Plastic Canvas Needlepoint Magnets
@@ -5071,7 +4923,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:1d18f437fcf6626d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270118T190000Z
 DTEND:20270118T203000Z
 SUMMARY:Book Bedazzling
@@ -5089,7 +4941,7 @@ URL:https://dexter.lib.mi.us/events/book-bedazzling/
 END:VEVENT
 BEGIN:VEVENT
 UID:34f7c90534763e75@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270118T203000Z
 DTEND:20270118T220000Z
 SUMMARY:Open Skate
@@ -5109,7 +4961,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a033944d6c22b18e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270118T230000Z
 DTEND:20270119T003000Z
 SUMMARY:Sewing Lab | Bias Binding in Garments
@@ -5129,7 +4981,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:682ad749b6b31bb0@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270119T020000Z
 DTEND:20270119T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -5149,7 +5001,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:62043f1dd9579009@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270119T170000Z
 DTEND:20270119T190000Z
 SUMMARY:Open Skate
@@ -5169,7 +5021,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:8b820f732e9e79a6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270119T210000Z
 DTEND:20270119T220000Z
 SUMMARY:The Rookery Chess Clinics: Check and mate!
@@ -5187,7 +5039,7 @@ CATEGORIES:Workshops & Presentations
 END:VEVENT
 BEGIN:VEVENT
 UID:a2a394f4d2af3926@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270119T220000Z
 DTEND:20270120T000000Z
 SUMMARY:Intro to 3D Printing
@@ -5207,7 +5059,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:62043f1dd9579009@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270119T221500Z
 DTEND:20270119T231500Z
 SUMMARY:Open Skate
@@ -5227,7 +5079,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:425739d475d5223e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270119T223000Z
 DTEND:20270120T003000Z
 SUMMARY:Crochet Coasters: Mug of Cocoa
@@ -5248,7 +5100,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:0e12e51bc687e9b6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270119T230000Z
 DTEND:20270120T003000Z
 SUMMARY:80s Karaoke Night!
@@ -5268,7 +5120,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:84e4150082d09c97@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270120T170000Z
 DTEND:20270120T190000Z
 SUMMARY:Open Skate
@@ -5288,7 +5140,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:2f27a42241a6aa03@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270120T200000Z
 DTEND:20270120T210000Z
 SUMMARY:Open Art for Teens
@@ -5307,7 +5159,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:b74732e428c1ad24@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270120T223000Z
 DTEND:20270121T003000Z
 SUMMARY:A Hygge Evening at the Library
@@ -5326,7 +5178,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:cd7b1fea2f6cf27d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270120T223000Z
 DTEND:20270121T003000Z
 SUMMARY:Riso Lab
@@ -5346,7 +5198,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:0d5d7cb89cbe78c5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270121T170000Z
 DTEND:20270121T190000Z
 SUMMARY:Open Skate
@@ -5366,7 +5218,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:7b39fb676d576491@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270121T190000Z
 DTEND:20270121T220000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -5385,7 +5237,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:774bc5496a6cfb56@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270121T223000Z
 DTEND:20270122T003000Z
 SUMMARY:Open Lab: Sewing Machines\, Silhouette Cutters\, Heat Press
@@ -5405,7 +5257,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:b5439e599c89c979@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270121T230000Z
 DTEND:20270122T000000Z
 SUMMARY:Vintage Fridge Magnets: Detroit
@@ -5425,7 +5277,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:1cf2a1f6835cfb7c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270122T000000Z
 DTEND:20270122T004500Z
 SUMMARY:That Thursday Thing: Edible Sand Art
@@ -5444,7 +5296,7 @@ CATEGORIES:Crafts and DIY\,Food & Cooking
 END:VEVENT
 BEGIN:VEVENT
 UID:7fbe6547665e46ed@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270122T031500Z
 DTEND:20270122T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -5464,7 +5316,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:4a60a5dac353d9ca@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270122T153000Z
 DTEND:20270122T170000Z
 SUMMARY:Tech Help By Request: Get help with basic computing and technology
@@ -5485,7 +5337,7 @@ CATEGORIES:Science\, Health\, or Technology
 END:VEVENT
 BEGIN:VEVENT
 UID:99c7141a84e8b896@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270122T170000Z
 DTEND:20270122T190000Z
 SUMMARY:Open Skate
@@ -5505,7 +5357,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:38f225c0c8717959@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270122T190000Z
 DTEND:20270122T210000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -5524,7 +5376,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:99c7141a84e8b896@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270123T000000Z
 DTEND:20270123T014500Z
 SUMMARY:Open Skate
@@ -5544,7 +5396,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4e89bb24bc023ae3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270123T153000Z
 DTEND:20270123T161500Z
 SUMMARY:Word Puzzlepalooza | Keynote with Tracy Bennett
@@ -5564,7 +5416,7 @@ CATEGORIES:Lectures & Panel Discussions\,Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:0310e532fc182a8b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270123T163000Z
 DTEND:20270123T173000Z
 SUMMARY:Word Puzzlepalooza | Crossword Construction 101
@@ -5584,7 +5436,7 @@ CATEGORIES:Lectures & Panel Discussions
 END:VEVENT
 BEGIN:VEVENT
 UID:cb7e4a6c0e7d45cb@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270123T163000Z
 DTEND:20270123T180000Z
 SUMMARY:Word Puzzlepalooza | Film Screening: The Palindromists
@@ -5603,7 +5455,7 @@ CATEGORIES:Film & Video Events
 END:VEVENT
 BEGIN:VEVENT
 UID:d016dc80c1b42f35@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270123T163000Z
 DTEND:20270123T173000Z
 SUMMARY:Word Puzzlepalooza | How to Make a Super Search
@@ -5622,7 +5474,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:ad9ce2217d853910@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270123T170000Z
 DTEND:20270123T213000Z
 SUMMARY:Word Puzzlepalooza | Puzzletorium
@@ -5642,30 +5494,8 @@ URL:https://aadl.org/node/675913
 CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
-UID:b0a45a78cffd2d2e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20270123T181500Z
-DTEND:20270123T191500Z
-SUMMARY:Word Puzzlepalooza | It's not JUST the Crossword: Other Word Puzzl
- es Worthy of Play
-LOCATION:Downtown Library: 4th Floor Program Room\, 343 S Fifth Ave\, Ann 
- Arbor\, MI 48104
-GEO:42.2792;-83.7462
-DESCRIPTION:Join Puzzlelopolis creator Gaurav Kulkarni as he highlights wo
- rd puzzles that go beyond the gridded crossword\, such as spiral crosswor
- ds\, word ladders\, and ciphers. Learn tips for creating and solving\, an
- d find another puzzle type to add to your daily solve list!\n\nWhere: 343
-  S Fifth Ave\, Ann Arbor\, MI 48104\nCost: Free\nSignup: Drop in\, no sig
- nup needed\nIndoors\nListed by: Ann Arbor District Library\nDetails: http
- s://aadl.org/node/675921\nFound on: https://kideventsinannarbor.com/?even
- t=b0a45a78cffd2d2e\n\nDouble check the time with the organizer before you
-  go.
-URL:https://aadl.org/node/675921
-CATEGORIES:Public Event
-END:VEVENT
-BEGIN:VEVENT
 UID:87527bbcd56c1c71@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270123T190000Z
 DTEND:20270123T203000Z
 SUMMARY:Animals in Winter at Rolling Hills
@@ -5684,7 +5514,7 @@ DESCRIPTION:Learn how animals thrive in the winter as we explore forest an
 END:VEVENT
 BEGIN:VEVENT
 UID:2263eb373d3b8be6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270123T193000Z
 DTEND:20270123T203000Z
 SUMMARY:Word Puzzlepalooza | Crossword History with Natan Last
@@ -5705,7 +5535,7 @@ CATEGORIES:Lectures & Panel Discussions
 END:VEVENT
 BEGIN:VEVENT
 UID:8e51a2dd4696a71e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270123T194500Z
 DTEND:20270123T213000Z
 SUMMARY:Open Skate
@@ -5725,7 +5555,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9800ad5f4b6e197b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270123T200000Z
 DTEND:20270123T210000Z
 SUMMARY:Collage Making
@@ -5745,7 +5575,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:8e51a2dd4696a71e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270124T003000Z
 DTEND:20270124T014500Z
 SUMMARY:Open Skate
@@ -5765,7 +5595,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:7e8cd4d22dbe86f9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270124T160000Z
 DTEND:20270124T170000Z
 SUMMARY:Mini Clay Food
@@ -5786,7 +5616,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:de8ab34ac01ac1a2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270124T190000Z
 DTEND:20270124T213000Z
 SUMMARY:Hand Painting Fabric with Botanical Dyes
@@ -5805,7 +5635,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:90001cca8466db85@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270124T201500Z
 DTEND:20270124T223000Z
 SUMMARY:Open Skate
@@ -5825,7 +5655,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:c765f4daadfa3a0a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270124T210000Z
 DTEND:20270124T220000Z
 SUMMARY:Black-Out Poetry
@@ -5845,7 +5675,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:a3b3e4bd3fb0fca6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270125T170000Z
 DTEND:20270125T190000Z
 SUMMARY:Open Skate
@@ -5865,7 +5695,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a3b3e4bd3fb0fca6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270125T203000Z
 DTEND:20270125T220000Z
 SUMMARY:Open Skate
@@ -5885,7 +5715,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:7d4a1644e53211c6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270125T230000Z
 DTEND:20270126T000000Z
 SUMMARY:Crochet Club
@@ -5903,7 +5733,7 @@ CATEGORIES:Crafts and DIY
 END:VEVENT
 BEGIN:VEVENT
 UID:e7fc763e47b4f701@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270125T233000Z
 DTEND:20270126T003000Z
 SUMMARY:One Year Time Capsule
@@ -5923,7 +5753,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:a932d27df6d8ba81@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270126T020000Z
 DTEND:20270126T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -5943,7 +5773,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:b42c0e836d141faa@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270126T170000Z
 DTEND:20270126T190000Z
 SUMMARY:Open Skate
@@ -5963,7 +5793,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:7271e224fb94c57e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270126T190000Z
 DTEND:20270126T230000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -5982,7 +5812,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:fa31001c4464cd65@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270126T210000Z
 DTEND:20270126T220000Z
 SUMMARY:The Rookery Chess Clinics: Check and mate!
@@ -6000,7 +5830,7 @@ CATEGORIES:Workshops & Presentations
 END:VEVENT
 BEGIN:VEVENT
 UID:b42c0e836d141faa@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270126T221500Z
 DTEND:20270126T231500Z
 SUMMARY:Open Skate
@@ -6020,7 +5850,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b14ea725bcc9275e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270126T223000Z
 DTEND:20270127T003000Z
 SUMMARY:Introductory Woodcarving | Snow People
@@ -6041,7 +5871,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe9698a30ebaa2c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270127T170000Z
 DTEND:20270127T190000Z
 SUMMARY:Open Skate
@@ -6061,7 +5891,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:7b5552fb58b97d71@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270127T200000Z
 DTEND:20270127T210000Z
 SUMMARY:Open Art for Teens
@@ -6080,7 +5910,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:32a7e38e249cd1d8@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270127T223000Z
 DTEND:20270128T000000Z
 SUMMARY:Painted Playing Cards
@@ -6100,7 +5930,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:002eec96d858d9d9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270127T230000Z
 DTEND:20270128T004500Z
 SUMMARY:AADL Welcomes | The Sierra Club
@@ -6120,7 +5950,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:c593e67d631fc831@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270127T230000Z
 DTEND:20270128T000000Z
 SUMMARY:Seasonal PLAY List with Rachael Renae
@@ -6139,7 +5969,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:0fd2ed248037901b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270127T233000Z
 DTEND:20270128T010000Z
 SUMMARY:Crow Party
@@ -6158,7 +5988,7 @@ CATEGORIES:Crafts and DIY\,Food & Cooking\,Science\, Health\, or Technolog
 END:VEVENT
 BEGIN:VEVENT
 UID:9cee779b5e0e3952@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270128T170000Z
 DTEND:20270128T190000Z
 SUMMARY:Open Skate
@@ -6178,7 +6008,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6ffe266616dd51e7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270128T190000Z
 DTEND:20270128T220000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -6197,7 +6027,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:f6d561c6f58007bc@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270128T220000Z
 DTEND:20270129T000000Z
 SUMMARY:Letterpress Open Lab
@@ -6217,7 +6047,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:80692d77e6917d0f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270129T031500Z
 DTEND:20270129T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -6237,7 +6067,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:4843418212aebd81@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270129T153000Z
 DTEND:20270129T170000Z
 SUMMARY:Tech Help By Request: Get help with basic computing and technology
@@ -6258,7 +6088,7 @@ CATEGORIES:Science\, Health\, or Technology
 END:VEVENT
 BEGIN:VEVENT
 UID:e73b0cebf8169083@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270129T170000Z
 DTEND:20270129T190000Z
 SUMMARY:Open Skate
@@ -6278,7 +6108,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9ddce469b35aced4@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270129T190000Z
 DTEND:20270129T210000Z
 SUMMARY:Community Social Worker: Walk In Hours with Emilee Fetters
@@ -6297,7 +6127,7 @@ CATEGORIES:Non-Library Program
 END:VEVENT
 BEGIN:VEVENT
 UID:d1496b403efc8915@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270129T203000Z
 DTEND:20270129T220000Z
 SUMMARY:Mangafternoon: Teen Taste Test!
@@ -6315,7 +6145,7 @@ CATEGORIES:Crafts and DIY\,Food & Cooking\,Music\, Arts\, & History
 END:VEVENT
 BEGIN:VEVENT
 UID:3997a90dbc1b4c80@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270129T223000Z
 DTEND:20270130T003000Z
 SUMMARY:Let's Make Webcomics!
@@ -6335,7 +6165,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:010e47ad909d0d8e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270130T000000Z
 DTEND:20270130T014500Z
 SUMMARY:Friday Night Themed Skate: 80s night
@@ -6355,7 +6185,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e73b0cebf8169083@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270130T000000Z
 DTEND:20270130T014500Z
 SUMMARY:Open Skate
@@ -6375,7 +6205,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:694271bfc92c3a1d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270130T160000Z
 DTEND:20270130T180000Z
 SUMMARY:Groundhog Party
@@ -6396,7 +6226,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:45d25d5b5ea19715@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270130T180000Z
 DTEND:20270130T200000Z
 SUMMARY:90s Party!
@@ -6417,7 +6247,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:baf7e3d00e094930@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270130T180000Z
 DTEND:20270130T190000Z
 SUMMARY:Craft Stick Fairy Doors
@@ -6437,7 +6267,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:cf1bf552648c6e03@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270130T194500Z
 DTEND:20270130T213000Z
 SUMMARY:Open Skate
@@ -6457,7 +6287,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:cf1bf552648c6e03@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270131T003000Z
 DTEND:20270131T014500Z
 SUMMARY:Open Skate
@@ -6477,7 +6307,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:43c6abe0cdd40080@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270131T180000Z
 DTEND:20270131T190000Z
 SUMMARY:Iris Folded Valentines
@@ -6497,28 +6327,8 @@ URL:https://aadl.org/node/676551
 CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
-UID:b42c1e614b3a5fad@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20270131T180000Z
-DTEND:20270131T200000Z
-SUMMARY:Learn to Play: Magic The Gathering
-LOCATION:Westgate Branch: West Side Room\, 2503 Jackson Ave\, Ann Arbor\, 
- MI 48103
-GEO:42.2833;-83.7842
-DESCRIPTION:Have you ever wanted to learn to play the tabletop card game M
- agic The Gathering? Join us and an instructor from local game store Sylva
- n Factory to learn the basics of the game. Have you ever wanted to learn 
- to play the tabletop card game Magic The Gathering?\n\nWhere: 2503 Jackso
- n Ave\, Ann Arbor\, MI 48103\nCost: Free\nSignup: Drop in\, no signup nee
- ded\nIndoors\nListed by: Ann Arbor District Library\nDetails: https://aad
- l.org/node/675479\nFound on: https://kideventsinannarbor.com/?event=b42c1
- e614b3a5fad\n\nDouble check the time with the organizer before you go.
-URL:https://aadl.org/node/675479
-CATEGORIES:Public Event
-END:VEVENT
-BEGIN:VEVENT
 UID:5e1bb5649c736a34@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270131T190000Z
 DTEND:20270131T220000Z
 SUMMARY:AADL Welcomes | Chinese New Year Celebration with Ann-Hua Chinese 
@@ -6539,7 +6349,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:84195938876d8c95@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270131T201500Z
 DTEND:20270131T223000Z
 SUMMARY:Open Skate
@@ -6559,7 +6369,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a99d14933c8355b4@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270201T050000Z
 DTEND:20270202T045900Z
 SUMMARY:Teen Subscription Boxes
@@ -6581,7 +6391,7 @@ CATEGORIES:Library\,Free
 END:VEVENT
 BEGIN:VEVENT
 UID:b856f56c52700288@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270201T170000Z
 DTEND:20270201T190000Z
 SUMMARY:Open Skate
@@ -6601,7 +6411,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b856f56c52700288@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270201T203000Z
 DTEND:20270201T220000Z
 SUMMARY:Open Skate
@@ -6620,25 +6430,8 @@ URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
 CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
-UID:08fc4171571b28c0@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
-DTSTART:20270201T213000Z
-DTEND:20270201T223000Z
-SUMMARY:Lego Club
-LOCATION:Ann Arbor\, MI
-DESCRIPTION:Lego Club Monday\, February 1 4:30 pm – 5:30 pm Grades K – 8 D
- rop-In Program Kids in grades K through 8 are invited to spend an afterno
- on making their own Lego creations while visiting with old friends and ma
- king new ones.\n\nCost: Not listed\nSignup: Drop in\, no signup needed\nI
- ndoors\nListed by: Dexter District Library\nDetails: https://dexter.lib.m
- i.us/events/lego-club-37/\nFound on: https://kideventsinannarbor.com/?eve
- nt=08fc4171571b28c0\n\nDouble check the time with the organizer before yo
- u go.
-URL:https://dexter.lib.mi.us/events/lego-club-37/
-END:VEVENT
-BEGIN:VEVENT
 UID:2cd61a464907f62f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270201T230000Z
 DTEND:20270202T000000Z
 SUMMARY:Beginner Crochet
@@ -6659,7 +6452,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:2804e74fd466a7bb@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270201T230000Z
 DTEND:20270202T003000Z
 SUMMARY:Sewing Lab | Apparel Fabrics
@@ -6679,7 +6472,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:1fccdf5486b87cdc@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270201T230000Z
 DTEND:20270202T003000Z
 SUMMARY:The Anishinaabek: Indigenous People of the Great Lakes
@@ -6699,7 +6492,7 @@ CATEGORIES:Lectures & Panel Discussions
 END:VEVENT
 BEGIN:VEVENT
 UID:9b371901b661f19d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270201T233000Z
 DTEND:20270202T004500Z
 SUMMARY:Emerging Writers Workshop | Level Up Your Fiction
@@ -6718,7 +6511,7 @@ CATEGORIES:Writing & Publishing
 END:VEVENT
 BEGIN:VEVENT
 UID:e308935681cfbd83@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270201T233000Z
 DTEND:20270202T003000Z
 SUMMARY:Teen & Tween Lunar New Year 3D Scene
@@ -6741,7 +6534,7 @@ CATEGORIES:Library\,Free\,Crafts\,Classes
 END:VEVENT
 BEGIN:VEVENT
 UID:390c11dd957639c8@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -6761,7 +6554,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:ee64a163a403f081@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270202T170000Z
 DTEND:20270202T190000Z
 SUMMARY:Open Skate
@@ -6781,7 +6574,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9214320c0898c2fb@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270202T210000Z
 DTEND:20270202T220000Z
 SUMMARY:The Rookery Chess Clinics: Check and mate!
@@ -6799,7 +6592,7 @@ CATEGORIES:Workshops & Presentations
 END:VEVENT
 BEGIN:VEVENT
 UID:ee64a163a403f081@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270202T221500Z
 DTEND:20270202T231500Z
 SUMMARY:Open Skate
@@ -6819,7 +6612,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b0931b78f5380dbb@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270202T230000Z
 DTEND:20270203T003000Z
 SUMMARY:Handmade Felt Food: Garlic
@@ -6840,7 +6633,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:38dfe366c4933ae2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270202T230000Z
 DTEND:20270203T003000Z
 SUMMARY:Sew So Small: Fleece Mittens
@@ -6860,7 +6653,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:286065b9fe3a8bdf@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270203T170000Z
 DTEND:20270203T190000Z
 SUMMARY:Open Skate
@@ -6880,7 +6673,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:38d6b7913a6c7905@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270203T190000Z
 DTEND:20270203T201500Z
 SUMMARY:Significant Burials of Forest Hill Cemetery with Dale Carlson
@@ -6901,7 +6694,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:dacf419df148428a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270203T200000Z
 DTEND:20270203T210000Z
 SUMMARY:Open Art for Teens
@@ -6920,7 +6713,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:8f5584310f6f0c09@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270203T230000Z
 DTEND:20270204T003000Z
 SUMMARY:Be Ingenious Workshop: Create a Custom Clock
@@ -6940,7 +6733,7 @@ CATEGORIES:Crafts and DIY\,Science\, Health\, or Technology\,Workshops & P
 END:VEVENT
 BEGIN:VEVENT
 UID:49895476b496057d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270203T230000Z
 DTEND:20270204T003000Z
 SUMMARY:Folk Song Jam Along
@@ -6961,7 +6754,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:0a0bfb76484459f4@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270203T233000Z
 DTEND:20270204T003000Z
 SUMMARY:Chess Club
@@ -6978,7 +6771,7 @@ URL:https://dexter.lib.mi.us/events/chess-club-46/
 END:VEVENT
 BEGIN:VEVENT
 UID:9ed4f092c5634889@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270204T170000Z
 DTEND:20270204T190000Z
 SUMMARY:Open Skate
@@ -6998,7 +6791,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:59901ad00cda8659@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270204T223000Z
 DTEND:20270205T003000Z
 SUMMARY:Open Lab: Button Makers\, Silhouette Cutting Machines\, Die Cutter
@@ -7019,7 +6812,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:50b68caa86dcc228@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270204T233000Z
 DTEND:20270205T003000Z
 SUMMARY:Vintage Valentines: Victorian Puzzle Purse
@@ -7039,7 +6832,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:ad1f7eeca72fe020@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270205T000000Z
 DTEND:20270205T004500Z
 SUMMARY:That Thursday Thing: Bottle Bonsai
@@ -7058,7 +6851,7 @@ CATEGORIES:Crafts and DIY
 END:VEVENT
 BEGIN:VEVENT
 UID:d6dbd320d4eafbae@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270205T031500Z
 DTEND:20270205T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -7078,7 +6871,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:c7aaef51109d63e3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270205T153000Z
 DTEND:20270205T170000Z
 SUMMARY:Tech Help By Request: Get help with basic computing and technology
@@ -7099,7 +6892,7 @@ CATEGORIES:Science\, Health\, or Technology
 END:VEVENT
 BEGIN:VEVENT
 UID:1dbc8c9aac26fd2f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270205T170000Z
 DTEND:20270205T190000Z
 SUMMARY:Open Skate
@@ -7119,7 +6912,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:53540c402cd63ae9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270205T230000Z
 DTEND:20270206T003000Z
 SUMMARY:DJ Workshop
@@ -7138,7 +6931,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:59845ba4573d65e6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270206T000000Z
 DTEND:20270206T014500Z
 SUMMARY:Friday Night Themed Skate: Rave in the Rink (EDM\, upbeat pop)
@@ -7158,7 +6951,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1dbc8c9aac26fd2f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270206T000000Z
 DTEND:20270206T014500Z
 SUMMARY:Open Skate
@@ -7178,7 +6971,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:5e4cc8b9e69ad15b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270206T153000Z
 DTEND:20270206T173000Z
 SUMMARY:Purple Rose Theatre Play Reading: Online Only
@@ -7196,7 +6989,7 @@ CATEGORIES:Music\, Arts\, & History
 END:VEVENT
 BEGIN:VEVENT
 UID:2241e74d0bd02976@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270206T163000Z
 DTEND:20270206T183000Z
 SUMMARY:Be Ingenious Workshop: Create a Custom Clock
@@ -7216,7 +7009,7 @@ CATEGORIES:Crafts and DIY\,Science\, Health\, or Technology\,Workshops & P
 END:VEVENT
 BEGIN:VEVENT
 UID:9c146c32f88ab038@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270206T190000Z
 DTEND:20270206T200000Z
 SUMMARY:Hands-on Craft Inspired by Indigenous Dream-Catchers
@@ -7236,7 +7029,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:cfa75569f1fbeaf7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270206T190000Z
 DTEND:20270206T210000Z
 SUMMARY:Letterpress Open Lab
@@ -7256,7 +7049,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:0ffafdda5e6ac4b5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270206T194500Z
 DTEND:20270206T213000Z
 SUMMARY:Open Skate
@@ -7276,7 +7069,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0ffafdda5e6ac4b5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270207T003000Z
 DTEND:20270207T014500Z
 SUMMARY:Open Skate
@@ -7296,7 +7089,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6500faa96a3f6eef@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270207T170000Z
 DTEND:20270207T190000Z
 SUMMARY:A Court of Thorns and Roses Party
@@ -7316,7 +7109,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:ac7aafaa2b8aede2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270207T170000Z
 DTEND:20270207T183000Z
 SUMMARY:Coloring Tips & Tricks
@@ -7336,7 +7129,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:4f02a835e508b7e5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270207T180000Z
 DTEND:20270207T200000Z
 SUMMARY:Puppet Karaoke Detroit
@@ -7357,7 +7150,7 @@ CATEGORIES:Performers
 END:VEVENT
 BEGIN:VEVENT
 UID:472cc1ee3eb24ad1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270207T201500Z
 DTEND:20270207T223000Z
 SUMMARY:Open Skate
@@ -7377,7 +7170,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:794ff616a38e7df3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270208T170000Z
 DTEND:20270208T190000Z
 SUMMARY:Open Skate
@@ -7397,7 +7190,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:794ff616a38e7df3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270208T203000Z
 DTEND:20270208T220000Z
 SUMMARY:Open Skate
@@ -7417,7 +7210,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:aa67a3530b40ffe1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270208T223000Z
 DTEND:20270209T003000Z
 SUMMARY:A Hygge Evening at the Library
@@ -7436,7 +7229,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:571db67685e4aeef@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270208T223000Z
 DTEND:20270209T003000Z
 SUMMARY:Introductory Woodcarving | Penguins
@@ -7457,7 +7250,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:1df09e7310117851@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270208T230000Z
 DTEND:20270209T000000Z
 SUMMARY:Crochet Club
@@ -7475,7 +7268,7 @@ CATEGORIES:Crafts and DIY
 END:VEVENT
 BEGIN:VEVENT
 UID:f1e05a7f5ba390e9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270208T230000Z
 DTEND:20270209T003000Z
 SUMMARY:Intro to Home Recording
@@ -7495,7 +7288,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:7a29ee814df7b948@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270208T233000Z
 DTEND:20270209T003000Z
 SUMMARY:A Sew Helpful Place!: Sewing Help in the IE!
@@ -7515,7 +7308,7 @@ CATEGORIES:Crafts and DIY\,Parenting & Homeschool\,Workshops & Presentatio
 END:VEVENT
 BEGIN:VEVENT
 UID:8ddc987dcae68bee@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270209T020000Z
 DTEND:20270209T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -7535,7 +7328,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:37ecb4250b73e24d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270209T170000Z
 DTEND:20270209T190000Z
 SUMMARY:Open Skate
@@ -7555,7 +7348,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9a9fde8fe30081ff@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270209T210000Z
 DTEND:20270209T220000Z
 SUMMARY:The Rookery Chess Clinics: Check and mate!
@@ -7573,7 +7366,7 @@ CATEGORIES:Workshops & Presentations
 END:VEVENT
 BEGIN:VEVENT
 UID:37ecb4250b73e24d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270209T221500Z
 DTEND:20270209T231500Z
 SUMMARY:Open Skate
@@ -7593,7 +7386,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b137284ebba93e4c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270209T223000Z
 DTEND:20270210T003000Z
 SUMMARY:Leather Card Holders
@@ -7613,7 +7406,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:488bb317204e2759@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270210T160000Z
 DTEND:20270210T180000Z
 SUMMARY:Open Lab: 3D Printers\, Laser Engraver\, 3D Pens\, Soldering Irons
@@ -7633,7 +7426,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:735b04b0c8955ad9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270210T170000Z
 DTEND:20270210T190000Z
 SUMMARY:Open Skate
@@ -7653,7 +7446,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:43af1a5e3b00c2ea@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270210T200000Z
 DTEND:20270210T210000Z
 SUMMARY:Open Art for Teens
@@ -7672,7 +7465,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:6a6122bc40b5e79d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270210T223000Z
 DTEND:20270211T003000Z
 SUMMARY:Riso Lab
@@ -7692,7 +7485,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:8dc052c76b1727ce@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270210T230000Z
 DTEND:20270211T003000Z
 SUMMARY:Coaster Weaving
@@ -7713,7 +7506,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:0eb8ee79a3e28281@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270211T170000Z
 DTEND:20270211T190000Z
 SUMMARY:Open Skate
@@ -7733,7 +7526,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1ca037b068e5f774@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270211T220000Z
 DTEND:20270212T000000Z
 SUMMARY:Letterpress Open Lab
@@ -7753,7 +7546,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:b451b3d077335872@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270211T230000Z
 DTEND:20270212T000000Z
 SUMMARY:Drawn On The Way: The Story of Now Sketching Workshop
@@ -7772,7 +7565,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:b6207721009b6896@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270211T233000Z
 DTEND:20270212T003000Z
 SUMMARY:Seated Stretch Afrobeats
@@ -7792,7 +7585,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:b48ed8263feff380@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270212T031500Z
 DTEND:20270212T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -7812,7 +7605,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:9f6cbd2d57759297@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270212T153000Z
 DTEND:20270212T170000Z
 SUMMARY:Tech Help By Request: Get help with basic computing and technology
@@ -7833,7 +7626,7 @@ CATEGORIES:Science\, Health\, or Technology
 END:VEVENT
 BEGIN:VEVENT
 UID:515322a214fbcb95@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270212T162000Z
 DTEND:20270212T173000Z
 SUMMARY:1/2 Day Pizza Cafe for Teens
@@ -7854,7 +7647,7 @@ CATEGORIES:Food & Beverage
 END:VEVENT
 BEGIN:VEVENT
 UID:d9174ae91aff96c3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270212T170000Z
 DTEND:20270212T190000Z
 SUMMARY:Open Skate
@@ -7874,7 +7667,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:594f05afb98a60f5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270212T203000Z
 DTEND:20270212T213000Z
 SUMMARY:Read It! Reading Challenge Pizza Party: Grades 6–8
@@ -7892,7 +7685,7 @@ CATEGORIES:Other
 END:VEVENT
 BEGIN:VEVENT
 UID:e025a1aa931cc402@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270212T230000Z
 DTEND:20270213T000000Z
 SUMMARY:The History of Soul Food and Taste Test
@@ -7911,7 +7704,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:51038da7781c875c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270212T233000Z
 DTEND:20270213T003000Z
 SUMMARY:Film Screening | Threads
@@ -7931,7 +7724,7 @@ CATEGORIES:Film & Video Events
 END:VEVENT
 BEGIN:VEVENT
 UID:be5496be4083a719@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T000000Z
 DTEND:20270213T014500Z
 SUMMARY:Friday Night Themed Skate: Pop Divas Night
@@ -7951,7 +7744,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:d9174ae91aff96c3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T000000Z
 DTEND:20270213T014500Z
 SUMMARY:Open Skate
@@ -7971,7 +7764,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:2433588e84d0a355@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T150000Z
 DTEND:20270213T180000Z
 SUMMARY:Friends Fill a Bag $5 Book Sale
@@ -7989,7 +7782,7 @@ CATEGORIES:Other
 END:VEVENT
 BEGIN:VEVENT
 UID:090bb58bb5ecad29@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T160000Z
 DTEND:20270213T170000Z
 SUMMARY:Drop-in Valentine's Day Crafts
@@ -8005,7 +7798,7 @@ URL:https://dexter.lib.mi.us/events/drop-in-valentines-day-crafts-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:af371cb0a35f9af8@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T160000Z
 DTEND:20270213T200000Z
 SUMMARY:Ice Carving Demo | Top Shelf Ice
@@ -8026,7 +7819,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:edbeccfa2873af1d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T160000Z
 DTEND:20270213T210000Z
 SUMMARY:Rom Con | Card Crafting
@@ -8046,7 +7839,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:51c813431b2d9c38@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T160000Z
 DTEND:20270213T173000Z
 SUMMARY:Rom Con | How Love Stories Can Save Us All with Katherine Center
@@ -8065,7 +7858,7 @@ CATEGORIES:Lectures & Panel Discussions
 END:VEVENT
 BEGIN:VEVENT
 UID:0b57be43285b96b2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T160000Z
 DTEND:20270213T210000Z
 SUMMARY:Rom Con | Vendor Fair
@@ -8085,7 +7878,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:81def474f6680c26@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T173000Z
 DTEND:20270213T183000Z
 SUMMARY:Rom Con | Author Signing: Katherine Center
@@ -8106,7 +7899,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:91c5b3044392803c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T173000Z
 DTEND:20270213T193000Z
 SUMMARY:Rom Con | Screening: Crazy Rich Asians
@@ -8125,7 +7918,7 @@ CATEGORIES:Film & Video Events
 END:VEVENT
 BEGIN:VEVENT
 UID:54dfea48de792c2b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T180000Z
 DTEND:20270213T190000Z
 SUMMARY:Explore Your Parks with City of Ann Arbor Parks & Recreation
@@ -8145,7 +7938,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:6213fcea7206b377@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T190000Z
 DTEND:20270213T200000Z
 SUMMARY:Rom Con | Author Panel with TJ Alexander\, Gabriella Gamez\, Kimbe
@@ -8167,7 +7960,7 @@ CATEGORIES:Lectures & Panel Discussions
 END:VEVENT
 BEGIN:VEVENT
 UID:bbc9d4c6ff6fad49@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T194500Z
 DTEND:20270213T213000Z
 SUMMARY:Open Skate
@@ -8187,7 +7980,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:dc4a4c0d658c1b0b@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T200000Z
 DTEND:20270213T210000Z
 SUMMARY:Rom Con | Author Signing: TJ Alexander\, Gabriella Gamez\, Kimberl
@@ -8208,7 +8001,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:cf720825c9912d45@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270213T233000Z
 DTEND:20270214T013000Z
 SUMMARY:Glowball Dance at Meri Lou Recreation Center
@@ -8224,7 +8017,7 @@ DESCRIPTION:Wear your neon for a night of music\, dancing\, games\, and cr
 END:VEVENT
 BEGIN:VEVENT
 UID:bbc9d4c6ff6fad49@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270214T003000Z
 DTEND:20270214T014500Z
 SUMMARY:Open Skate
@@ -8244,7 +8037,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1530453d6b6b5cd0@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270214T150000Z
 DTEND:20270214T210000Z
 SUMMARY:AAFAX | Ann Arbor Fiber Arts Expo
@@ -8265,7 +8058,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:30197040b58bb6c5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270214T153000Z
 DTEND:20270214T170000Z
 SUMMARY:AAFAX | Textiles of America
@@ -8285,7 +8078,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:aa4bc3f0f39b76f9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270214T170000Z
 DTEND:20270214T200000Z
 SUMMARY:AAFAX | Drop-In Open Crafting
@@ -8305,7 +8098,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:ded05d09281aa900@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270214T170000Z
 DTEND:20270214T200000Z
 SUMMARY:AAFAX | Hands-On Demos
@@ -8326,7 +8119,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:60351bbb1166f27c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270214T173000Z
 DTEND:20270214T181500Z
 SUMMARY:AAFAX | All About Looms: Stone Age to Digital Age
@@ -8346,7 +8139,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:718c7db4073e52e9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270214T184500Z
 DTEND:20270214T193000Z
 SUMMARY:AAFAX | Ways to Upcycle and Make Textiles Part of Your Everyday Li
@@ -8367,7 +8160,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:5bf54d41292fbe78@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270214T200000Z
 DTEND:20270214T210000Z
 SUMMARY:AAFAX | Reimagine with Gary Tyler
@@ -8387,7 +8180,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:c6715899e0c1aff9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270214T201500Z
 DTEND:20270214T223000Z
 SUMMARY:Open Skate
@@ -8407,7 +8200,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b8810ce07d4ea1a5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270215T170000Z
 DTEND:20270215T190000Z
 SUMMARY:Open Skate
@@ -8427,7 +8220,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b8810ce07d4ea1a5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270215T203000Z
 DTEND:20270215T220000Z
 SUMMARY:Open Skate
@@ -8447,7 +8240,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:3a86159ee2316f27@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270215T230000Z
 DTEND:20270216T003000Z
 SUMMARY:Beginner Needle Felting: Penguins
@@ -8466,7 +8259,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:72cee43dae754e9d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270215T230000Z
 DTEND:20270216T003000Z
 SUMMARY:Sewing Lab | Machine Hemming
@@ -8486,7 +8279,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:480f6f3cc5d9078a@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270216T020000Z
 DTEND:20270216T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -8506,7 +8299,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:5899344ef1219fc9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270216T170000Z
 DTEND:20270216T190000Z
 SUMMARY:Open Skate
@@ -8526,7 +8319,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:5899344ef1219fc9@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270216T221500Z
 DTEND:20270216T231500Z
 SUMMARY:Open Skate
@@ -8546,7 +8339,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:fa61d8d1c7dbe549@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270216T223000Z
 DTEND:20270217T000000Z
 SUMMARY:Block Printing Print Jam
@@ -8566,7 +8359,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:fa4ba0e7339eb761@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270217T170000Z
 DTEND:20270217T190000Z
 SUMMARY:Open Skate
@@ -8586,7 +8379,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4f6fd2dec1b3da1e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270217T200000Z
 DTEND:20270217T210000Z
 SUMMARY:Open Art for Teens
@@ -8605,7 +8398,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:1ec8be15b7f909a7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270217T223000Z
 DTEND:20270218T003000Z
 SUMMARY:A Hygge Evening at the Library
@@ -8624,7 +8417,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:28d72ca72c49bf4c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270217T230000Z
 DTEND:20270218T000000Z
 SUMMARY:Maple Sugaring in Michigan
@@ -8643,7 +8436,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:cd6619202791e19c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270218T170000Z
 DTEND:20270218T190000Z
 SUMMARY:Open Skate
@@ -8662,8 +8455,49 @@ URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
 CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
+UID:e279375bcc2981b3@kid-events-in-ann-arbor
+DTSTAMP:20261217T115557Z
+DTSTART:20270218T223000Z
+DTEND:20270219T003000Z
+SUMMARY:Open Lab: Sewing Machines\, Silhouette Cutters\, Heat Press
+LOCATION:Downtown Library: Secret Lab\, 343 S Fifth Ave\, Ann Arbor\, MI 4
+ 8104
+GEO:42.2792;-83.7462
+DESCRIPTION:Join Library staff for open access to select tools in the secr
+ et lab. Tools available include sewing machines\, Silhouette vinyl cutter
+ s\, heat press\, and more. Don’t have a project to bring? We'll have some
+  basic materials to practice with the equipment.\n\nWhere: 343 S Fifth Av
+ e\, Ann Arbor\, MI 48104\nCost: Free\nSignup: Drop in\, no signup needed\
+ nIndoors\nListed by: Ann Arbor District Library\nDetails: https://aadl.or
+ g/node/675301\nFound on: https://kideventsinannarbor.com/?event=e279375bc
+ c2981b3\n\nDouble check the time with the organizer before you go.
+URL:https://aadl.org/node/675301
+CATEGORIES:Public Event
+END:VEVENT
+BEGIN:VEVENT
+UID:bfb3cb62ef1b2e9f@kid-events-in-ann-arbor
+DTSTAMP:20261217T115557Z
+DTSTART:20270218T230000Z
+DTEND:20270219T003000Z
+SUMMARY:Cable Knitting
+LOCATION:Malletts Creek Branch: Program Room\, 3090 E Eisenhower Pkwy\, An
+ n Arbor\, MI 48108
+GEO:42.2436;-83.7156
+DESCRIPTION:Get started with cable knitting by learning a basic 4-stitch c
+ able and leave with a knitted swatch. This program is suitable for beginn
+ ers who know how to cast-on\, knit\, and purl. Get started with cable kni
+ tting by learning a basic 4-stitch cable and leave with a knitted swatch.
+ \n\nWhere: 3090 E Eisenhower Pkwy\, Ann Arbor\, MI 48108\nAges: Teen–Adul
+ t\nCost: Free\nSignup: Drop in\, no signup needed\nIndoors\nListed by: An
+ n Arbor District Library\nDetails: https://aadl.org/node/676787\nFound on
+ : https://kideventsinannarbor.com/?event=bfb3cb62ef1b2e9f\n\nDouble check
+  the time with the organizer before you go.
+URL:https://aadl.org/node/676787
+CATEGORIES:Crafts
+END:VEVENT
+BEGIN:VEVENT
 UID:718f4d0636922bea@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270219T031500Z
 DTEND:20270219T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -8683,7 +8517,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:9f1d57565aba8d07@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270219T170000Z
 DTEND:20270219T190000Z
 SUMMARY:Open Skate
@@ -8703,7 +8537,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:f24f7ffbaff07fdc@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270220T000000Z
 DTEND:20270220T014500Z
 SUMMARY:Friday Night Themed Skate: Latin Night
@@ -8723,7 +8557,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9f1d57565aba8d07@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270220T000000Z
 DTEND:20270220T014500Z
 SUMMARY:Open Skate
@@ -8743,7 +8577,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4745f28d8fde8258@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270220T180000Z
 DTEND:20270220T190000Z
 SUMMARY:Fabric\, Yarn\, and Notions Swap
@@ -8764,7 +8598,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:07ce76126aa54488@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270220T194500Z
 DTEND:20270220T213000Z
 SUMMARY:Open Skate
@@ -8784,7 +8618,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:07ce76126aa54488@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270221T003000Z
 DTEND:20270221T014500Z
 SUMMARY:Open Skate
@@ -8804,7 +8638,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a645b41ab547e8b5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270221T200000Z
 DTEND:20270221T210000Z
 SUMMARY:DIY Wreck This Journal
@@ -8824,7 +8658,7 @@ CATEGORIES:Crafts
 END:VEVENT
 BEGIN:VEVENT
 UID:4da6c525d5c59016@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270221T201500Z
 DTEND:20270221T223000Z
 SUMMARY:Open Skate
@@ -8844,7 +8678,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e0dcfc1a01b9fbc7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270222T170000Z
 DTEND:20270222T190000Z
 SUMMARY:Open Skate
@@ -8864,7 +8698,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e0dcfc1a01b9fbc7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270222T203000Z
 DTEND:20270222T220000Z
 SUMMARY:Open Skate
@@ -8884,7 +8718,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:fe06e3edc487070d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270223T020000Z
 DTEND:20270223T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -8904,7 +8738,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:4a433db2a75fa15d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270223T170000Z
 DTEND:20270223T190000Z
 SUMMARY:Open Skate
@@ -8924,7 +8758,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4a433db2a75fa15d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270223T221500Z
 DTEND:20270223T231500Z
 SUMMARY:Open Skate
@@ -8944,7 +8778,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:374395902b336716@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270224T170000Z
 DTEND:20270224T190000Z
 SUMMARY:Open Skate
@@ -8964,7 +8798,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:fcbd6e75981c7a87@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270224T200000Z
 DTEND:20270224T210000Z
 SUMMARY:Open Art for Teens
@@ -8983,7 +8817,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:66b8d4af0c432670@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270224T233000Z
 DTEND:20270225T003000Z
 SUMMARY:Science Club: Crash Landing
@@ -9005,7 +8839,7 @@ CATEGORIES:Educational\,STEAM\,Free\,Performer
 END:VEVENT
 BEGIN:VEVENT
 UID:908097daa9cb02ea@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270225T170000Z
 DTEND:20270225T190000Z
 SUMMARY:Open Skate
@@ -9025,7 +8859,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:5b465d0da2f8b44e@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270225T233000Z
 DTEND:20270226T003000Z
 SUMMARY:Printmaking and Social Change Posters
@@ -9046,7 +8880,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:ad428aa9e0f04c14@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270226T031500Z
 DTEND:20270226T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -9066,7 +8900,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:ede1d1a33d6db845@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270226T170000Z
 DTEND:20270226T190000Z
 SUMMARY:Open Skate
@@ -9086,7 +8920,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:42af2464e1879d1f@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270227T000000Z
 DTEND:20270227T014500Z
 SUMMARY:Friday Night Themed Skate: Movie Soundtrack Night
@@ -9106,7 +8940,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ede1d1a33d6db845@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270227T000000Z
 DTEND:20270227T014500Z
 SUMMARY:Open Skate
@@ -9126,7 +8960,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:02f01e4348b85619@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270227T194500Z
 DTEND:20270227T213000Z
 SUMMARY:Open Skate
@@ -9146,7 +8980,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:02f01e4348b85619@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270228T003000Z
 DTEND:20270228T014500Z
 SUMMARY:Open Skate
@@ -9166,7 +9000,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:459379bc311946e1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270228T201500Z
 DTEND:20270228T223000Z
 SUMMARY:Open Skate
@@ -9186,7 +9020,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:49c297aa2e948bfb@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270301T170000Z
 DTEND:20270301T190000Z
 SUMMARY:Open Skate
@@ -9206,7 +9040,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:49c297aa2e948bfb@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270301T203000Z
 DTEND:20270301T220000Z
 SUMMARY:Open Skate
@@ -9226,7 +9060,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:77f20da999f95de3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270302T020000Z
 DTEND:20270302T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -9246,7 +9080,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:96653f5a1ad055f2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270302T170000Z
 DTEND:20270302T190000Z
 SUMMARY:Open Skate
@@ -9266,7 +9100,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:96653f5a1ad055f2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270302T221500Z
 DTEND:20270302T231500Z
 SUMMARY:Open Skate
@@ -9286,7 +9120,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ea2ff9c2713d65ca@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270302T230000Z
 DTEND:20270303T003000Z
 SUMMARY:Folk Song Jam Along
@@ -9307,7 +9141,7 @@ CATEGORIES:Public Event
 END:VEVENT
 BEGIN:VEVENT
 UID:7309d051046675f2@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270303T170000Z
 DTEND:20270303T190000Z
 SUMMARY:Open Skate
@@ -9327,7 +9161,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ecb25b291129e6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270303T200000Z
 DTEND:20270303T210000Z
 SUMMARY:Open Art for Teens
@@ -9346,7 +9180,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:6c3c5af431c4f5b7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270303T233000Z
 DTEND:20270304T003000Z
 SUMMARY:Chess Club
@@ -9363,7 +9197,7 @@ URL:https://dexter.lib.mi.us/events/chess-club-47/
 END:VEVENT
 BEGIN:VEVENT
 UID:fc3fece3b3a0035c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270304T170000Z
 DTEND:20270304T190000Z
 SUMMARY:Open Skate
@@ -9383,7 +9217,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0369546192b1ecd7@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270305T031500Z
 DTEND:20270305T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -9403,7 +9237,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:0538e09e149c93d3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270305T170000Z
 DTEND:20270305T190000Z
 SUMMARY:Open Skate
@@ -9423,7 +9257,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0538e09e149c93d3@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270306T000000Z
 DTEND:20270306T014500Z
 SUMMARY:Open Skate
@@ -9443,7 +9277,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:8bb24adf6fa84a10@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270306T194500Z
 DTEND:20270306T213000Z
 SUMMARY:Open Skate
@@ -9463,7 +9297,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:8bb24adf6fa84a10@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270307T003000Z
 DTEND:20270307T014500Z
 SUMMARY:Open Skate
@@ -9483,7 +9317,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:2eddfa1528bfb246@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270307T201500Z
 DTEND:20270307T223000Z
 SUMMARY:Open Skate
@@ -9503,7 +9337,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1580679aa964aae8@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270308T170000Z
 DTEND:20270308T190000Z
 SUMMARY:Open Skate
@@ -9523,7 +9357,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1580679aa964aae8@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270308T203000Z
 DTEND:20270308T220000Z
 SUMMARY:Open Skate
@@ -9543,7 +9377,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:03aef8147c0a1cc6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270309T020000Z
 DTEND:20270309T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -9563,7 +9397,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:29790dba48cae344@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270309T170000Z
 DTEND:20270309T190000Z
 SUMMARY:Open Skate
@@ -9583,7 +9417,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:29790dba48cae344@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270309T221500Z
 DTEND:20270309T231500Z
 SUMMARY:Open Skate
@@ -9603,7 +9437,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:374f7fb240ef11d1@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270310T170000Z
 DTEND:20270310T190000Z
 SUMMARY:Open Skate
@@ -9623,7 +9457,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:3609aee08a830623@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270310T200000Z
 DTEND:20270310T210000Z
 SUMMARY:Open Art for Teens
@@ -9642,7 +9476,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:22799cc76c115a71@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270311T162000Z
 DTEND:20270311T171500Z
 SUMMARY:1/2 Day Pizza Cafe for Teens
@@ -9663,7 +9497,7 @@ CATEGORIES:Food & Beverage
 END:VEVENT
 BEGIN:VEVENT
 UID:f18e56622e1f24f0@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270311T170000Z
 DTEND:20270311T190000Z
 SUMMARY:Open Skate
@@ -9683,7 +9517,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:79908ced2a5a85c6@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270312T031500Z
 DTEND:20270312T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -9703,7 +9537,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:f7c62e614ed4f02d@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270312T162000Z
 DTEND:20270312T173000Z
 SUMMARY:1/2 Day Pizza Cafe for Teens
@@ -9724,7 +9558,7 @@ CATEGORIES:Food & Beverage
 END:VEVENT
 BEGIN:VEVENT
 UID:349a17ad632bece5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270312T170000Z
 DTEND:20270312T190000Z
 SUMMARY:Open Skate
@@ -9744,7 +9578,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:73c44265c7c424fe@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270313T000000Z
 DTEND:20270313T014500Z
 SUMMARY:Friday Night Themed Skate: Rock the rink (classic rock)
@@ -9764,7 +9598,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:349a17ad632bece5@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270313T000000Z
 DTEND:20270313T014500Z
 SUMMARY:Open Skate
@@ -9784,7 +9618,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:74ccf905523a8bb4@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270317T190000Z
 DTEND:20270317T200000Z
 SUMMARY:Open Art for Teens
@@ -9803,7 +9637,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:67c93590d06d3d25@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270324T190000Z
 DTEND:20270324T200000Z
 SUMMARY:Open Art for Teens
@@ -9822,7 +9656,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:030632e0689c5393@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270324T223000Z
 DTEND:20270324T233000Z
 SUMMARY:Science Club: Planting for Pollinators
@@ -9844,7 +9678,7 @@ CATEGORIES:Animals\,Educational\,STEAM\,Free\,Performer
 END:VEVENT
 BEGIN:VEVENT
 UID:5ec1a5d699c54852@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270331T190000Z
 DTEND:20270331T200000Z
 SUMMARY:Open Art for Teens
@@ -9863,7 +9697,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:6dd3cc362e065927@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270407T190000Z
 DTEND:20270407T200000Z
 SUMMARY:Open Art for Teens
@@ -9882,7 +9716,7 @@ CATEGORIES:Outdoor\,Library\,Free\,Crafts\,Arts & Culture
 END:VEVENT
 BEGIN:VEVENT
 UID:6c186859fb26ec3c@kid-events-in-ann-arbor
-DTSTAMP:20261216T161703Z
+DTSTAMP:20261217T115557Z
 DTSTART:20270414T190000Z
 DTEND:20270414T200000Z
 SUMMARY:Open Art for Teens
