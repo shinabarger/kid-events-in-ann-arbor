@@ -9,150 +9,27 @@ X-WR-TIMEZONE:America/Detroit
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:58fb8e508eb67b7e@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20261217T153000Z
-DTEND:20261217T163000Z
-SUMMARY:Little Paws Storytime
-LOCATION:Humane Society of Huron Valley\, 3100 Cherry Hill Rd\, Ann Arbor\
- , MI
-GEO:42.30605;-83.65491
-DESCRIPTION:Designed for children ages 2 to 5\, HSHV Little Paws story tim
- e programs include animal-themed stories\, craft\, tour through cat area 
- and a dog meet & greet! Advance registration is required. Events from Our
-  Sponsors Hillside Christmas Tree Farm Open Through December 20\n\nWhere:
-  3100 Cherry Hill Rd\, Ann Arbor\, MI\nDrive: about 17 minutes from downt
- own Ann Arbor\nAges: An animal-themed storytime for ages 2-5\, featuring 
- stories\, a craft\, a tour of the cat area\, and a meet-and-greet with a 
- dog.\nCost: 5\nSignup: Registration required\, book before you go\nListed
-  by: Ann Arbor Family\nDetails: https://annarborfamily.com/Calendar/#!/ev
- ent/20580483\nFound on: https://kideventsinannarbor.com/?event=58fb8e508e
- b67b7e\n\nDouble check the time with the organizer before you go.
-URL:https://annarborfamily.com/Calendar/#!/event/20580483
-CATEGORIES:Observer pick
-END:VEVENT
-BEGIN:VEVENT
-UID:190f61aa4684189a@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20261217T160000Z
-DTEND:20261217T173000Z
-SUMMARY:Preschool/Toddler Swim
-LOCATION:Beach Middle School\, Chelsea Michigan\, Chelsea\, MI
-DESCRIPTION:Where: Beach Middle School\, Chelsea Michigan\nCost: Not liste
- d\nSignup: Drop in\, no signup needed\nOutdoors\, dress for the weather\n
- Listed by: Ann Arbor with Kids\nFound on: https://kideventsinannarbor.com
- /?event=190f61aa4684189a\n\nDouble check the time with the organizer befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:72652202f63cd408@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20261217T160000Z
-DTEND:20261217T170000Z
-SUMMARY:Tot Time
-LOCATION:PAX Gymnastics\, Chelsea Michigan\, Ann Arbor\, MI
-GEO:42.27087;-83.72633
-DESCRIPTION:Join Chelsea's PAX Gymanstics for Tot Time - non-instructional
-  playtime in the gym. Tot Time gives parents a place to play indoors with
-  their preschool-aged toddlers in a safe\, clean environment.\n\nWhere: A
- nn Arbor\, MI\nAges: A non-instructional gym playtime for parents and pre
- school-aged toddlers\, with mats and apparatus. No pre-registration requi
- red\, just drop in.\nCost: 5\nSignup: Drop in\, no signup needed\nListed 
- by: Ann Arbor Family\nDetails: https://annarborfamily.com/Calendar/#!/eve
- nt/20020698\nFound on: https://kideventsinannarbor.com/?event=72652202f63
- cd408\n\nDouble check the time with the organizer before you go.
-URL:https://annarborfamily.com/Calendar/#!/event/20020698
-END:VEVENT
-BEGIN:VEVENT
-UID:95d0969f4c8e17b2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20261217T170000Z
-DTEND:20261217T190000Z
-SUMMARY:Open Skate
-LOCATION:Buhr Park Ice Arena\, 2751 Packard St\, Ann Arbor\, MI 48108
-GEO:42.2529;-83.7178
-DESCRIPTION:Drop-in open skate at Buhr Park's covered outdoor rink. Skate 
- rentals are available first come\, first served.\n\nWhere: 2751 Packard S
- t\, Ann Arbor\, MI 48108\nAges: All ages\nCost: $5-$6\, skate rental $3\n
- Signup: Drop in\, no signup needed\nOutdoors\, dress for the weather\nLis
- ted by: Buhr Park Ice Arena\nDetails: https://www.a2gov.org/parks-and-rec
- reation/parks-and-places/buhr-ice-arena-and-pool/\nFound on: https://kide
- ventsinannarbor.com/?event=95d0969f4c8e17b2\n\nDouble check the time with
-  the organizer before you go.
-URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
- rena-and-pool/
-CATEGORIES:Ice Skating
-END:VEVENT
-BEGIN:VEVENT
-UID:3c7cdb7b2fc56eff@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20261217T173000Z
-DTEND:20261217T210000Z
-SUMMARY:Open Swim
-LOCATION:Mack Pool\, Ann Arbor Michigan\, Ann Arbor\, MI
-DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
- p: Drop in\, no signup needed\nOutdoors\, dress for the weather\nListed b
- y: Ann Arbor with Kids\nFound on: https://kideventsinannarbor.com/?event=
- 3c7cdb7b2fc56eff\n\nDouble check the time with the organizer before you g
- o.
-END:VEVENT
-BEGIN:VEVENT
-UID:1c37cf751ceb5e18@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20261217T203000Z
-DTEND:20261218T010000Z
-SUMMARY:Holiday Nights
-LOCATION:Greenfield Village\, 20900 Oakwood Blvd\, Dearborn\, Ann Arbor\, 
- MI\, 20900
-GEO:42.27087;-83.72633
-DESCRIPTION:Holiday Nights is our family's favorite holiday tradition. We 
- love visiting each year and seeing our favorite houses and finding a new 
- place to explore.In 2021 my daughter attended with friends instead of wit
- h us.\n\nWhere: 20900 Oakwood Blvd\, Dearborn\, Ann Arbor\, MI\, 20900\nA
- ges: Explore Christmas across American history with artisan demonstration
- s\, music\, an ice rink\, Model T rides\, and Santa on the balcony.\nCost
- : 27\nSignup: Drop in\, no signup needed\nListed by: Ann Arbor Family\nDe
- tails: https://annarborfamily.com/Calendar/#!/event/20580484\nFound on: h
- ttps://kideventsinannarbor.com/?event=1c37cf751ceb5e18\n\nDouble check th
- e time with the organizer before you go.
-URL:https://annarborfamily.com/Calendar/#!/event/20580484
-END:VEVENT
-BEGIN:VEVENT
-UID:9ca16172e2bad5bc@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20261217T233000Z
-DTEND:20261218T030000Z
-SUMMARY:Holiday Nights
-LOCATION:Greenfield Village\, Dearborn Michigan
-DESCRIPTION:Where: Greenfield Village\, Dearborn Michigan\nCost: Not liste
- d\nSignup: Drop in\, no signup needed\nOutdoors\, dress for the weather\n
- Listed by: Ann Arbor with Kids\nFound on: https://kideventsinannarbor.com
- /?event=9ca16172e2bad5bc\n\nDouble check the time with the organizer befo
- re you go.
-END:VEVENT
-BEGIN:VEVENT
-UID:6bb8b7f188e6ff64@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20261218T031500Z
-DTEND:20261218T041500Z
-SUMMARY:Drop-in Hockey (All Ages)
-LOCATION:Buhr Park Ice Arena\, 2751 Packard St\, Ann Arbor\, MI 48108
-GEO:42.2529;-83.7178
-DESCRIPTION:Drop-in hockey at Buhr Park. Full equipment is required. Sign 
- in at the front desk 30 minutes before\; no booking ahead.\n\nWhere: 2751
-  Packard St\, Ann Arbor\, MI 48108\nAges: All Ages\nCost: $7-$8\, goalies
-  free\nSignup: Drop in\, no signup needed\nOutdoors\, dress for the weath
- er\nListed by: Buhr Park Ice Arena\nDetails: https://www.a2gov.org/parks-
- and-recreation/parks-and-places/buhr-ice-arena-and-pool/\nFound on: https
- ://kideventsinannarbor.com/?event=6bb8b7f188e6ff64\n\nDouble check the ti
- me with the organizer before you go.
-URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
- rena-and-pool/
-CATEGORIES:Hockey
+UID:75df8c763b25fc77@kid-events-in-ann-arbor
+DTSTAMP:20261218T112330Z
+DTSTART:20261218T050000Z
+DTEND:20261218T050000Z
+SUMMARY:Ypsilanti Half Day
+LOCATION:We Rock The Spectrum - Ann Arbor\, 4370 Varsity Dr suite a\, Ann 
+ Arbor\, MI\, 48108
+GEO:42.222992268415126;-83.72459545276105
+DESCRIPTION:A half-day play session at an indoor playground\, designed for
+  children and families.\n\nWhere: 4370 Varsity Dr suite a\, Ann Arbor\, M
+ I\, 48108\nDrive: about 14 minutes from downtown Ann Arbor\nAges: A half-
+ day play session at an indoor playground\, designed for children and fami
+ lies.\nCost: Not listed\nSignup: Drop in\, no signup needed\nListed by: A
+ nn Arbor Family\nDetails: https://annarborfamily.com/Calendar/#!/event/19
+ 901482\nFound on: https://kideventsinannarbor.com/?event=75df8c763b25fc77
+ \n\nDouble check the time with the organizer before you go.
+URL:https://annarborfamily.com/Calendar/#!/event/19901482
 END:VEVENT
 BEGIN:VEVENT
 UID:1c9f3892d1515e61@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T150000Z
 DTEND:20261218T170000Z
 SUMMARY:Indoor Nature Play Pop Up
@@ -167,7 +44,7 @@ DESCRIPTION:Where: 1800 N Dixboro Rd\, Ann Arbor\, MI 48105\nDrive: about
 END:VEVENT
 BEGIN:VEVENT
 UID:83b0a013fc2e836f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T160000Z
 DTEND:20261218T173000Z
 SUMMARY:Preschool/Toddler Swim
@@ -180,7 +57,7 @@ DESCRIPTION:Where: Beach Middle School\, Chelsea Michigan\nCost: Not liste
 END:VEVENT
 BEGIN:VEVENT
 UID:b346a3ed1097f1e2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T170000Z
 DTEND:20261218T173000Z
 SUMMARY:Chime Concert: Kerrytown Market & Shops
@@ -202,7 +79,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:4514873f8512282a@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T170000Z
 DTEND:20261218T190000Z
 SUMMARY:Open Skate
@@ -222,7 +99,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:d3fd649809068458@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T173000Z
 DTEND:20261218T210000Z
 SUMMARY:Open Swim
@@ -235,7 +112,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:44ad1a8628068474@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T180000Z
 DTEND:20261218T193000Z
 SUMMARY:Paws & Pages
@@ -248,7 +125,7 @@ DESCRIPTION:Where: Northfield Township Area Library\, Whitmore Lake Michig
 END:VEVENT
 BEGIN:VEVENT
 UID:5481a12374153b6f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T203000Z
 DTEND:20261218T220000Z
 SUMMARY:Drop-in Hockey
@@ -268,7 +145,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:f48a35b90ae3f933@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T203000Z
 DTEND:20261219T010000Z
 SUMMARY:Holiday Nights
@@ -289,7 +166,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20580484
 END:VEVENT
 BEGIN:VEVENT
 UID:725f7911becc2733@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T223000Z
 DTEND:20261218T233000Z
 SUMMARY:Candlelight Yoga in The Glass House
@@ -302,7 +179,7 @@ DESCRIPTION:Where: Robin Hills Farm\, Chelsea Michigan\nCost: Not listed\n
 END:VEVENT
 BEGIN:VEVENT
 UID:ba789cd8b9a51e8b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T230000Z
 DTEND:20261219T020000Z
 SUMMARY:Friday Night Holiday Fun
@@ -315,7 +192,7 @@ DESCRIPTION:Where: Lake Erie Metropark\, Brownstown Michigan\nCost: Not li
 END:VEVENT
 BEGIN:VEVENT
 UID:ecd1222479452ded@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T230000Z
 DTEND:20261219T010000Z
 SUMMARY:Parents' Night Out
@@ -335,7 +212,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20513677
 END:VEVENT
 BEGIN:VEVENT
 UID:f887d32674c7b7c6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261218T233000Z
 DTEND:20261219T030000Z
 SUMMARY:Holiday Nights
@@ -348,7 +225,7 @@ DESCRIPTION:Where: Greenfield Village\, Dearborn Michigan\nCost: Not liste
 END:VEVENT
 BEGIN:VEVENT
 UID:308cdcad10cc8fdc@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T000000Z
 DTEND:20261219T014500Z
 SUMMARY:Friday Night Themed Skate: Winter Wonderland
@@ -368,7 +245,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4514873f8512282a@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T000000Z
 DTEND:20261219T014500Z
 SUMMARY:Open Skate
@@ -388,7 +265,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:d3fd649809068458@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T003000Z
 DTEND:20261219T020000Z
 SUMMARY:Open Swim
@@ -401,7 +278,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:6374c5146459c570@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T140000Z
 DTEND:20261219T153000Z
 SUMMARY:Lillie parkrun
@@ -413,7 +290,7 @@ DESCRIPTION:Where: Lillie Park\, Ann Arbor MI\nCost: Not listed\nSignup: D
 END:VEVENT
 BEGIN:VEVENT
 UID:fadf4926e505e360@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
 SUMMARY:Hillside Christmas Tree Farm
@@ -427,7 +304,7 @@ DESCRIPTION:Where: Hillside Christmas Tree Farm\, Manchester Michigan\nCos
 END:VEVENT
 BEGIN:VEVENT
 UID:bd5a84a3332e6062@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T150000Z
 DTEND:20261219T150000Z
 SUMMARY:Santa at the Farm
@@ -447,7 +324,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20380103
 END:VEVENT
 BEGIN:VEVENT
 UID:15d931e18301c1e6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
 SUMMARY:Snowstorm Science
@@ -460,7 +337,7 @@ DESCRIPTION:Where: Lake Erie Metropark\, Brownstown Michigan\nCost: Not li
 END:VEVENT
 BEGIN:VEVENT
 UID:c6b534fa688aa5e1@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T150000Z
 DTEND:20261219T163000Z
 SUMMARY:What's it Like to Be
@@ -481,7 +358,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20615069
 END:VEVENT
 BEGIN:VEVENT
 UID:ba90ff99aa5e5cde@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
 SUMMARY:Winter Tree I.D.
@@ -496,7 +373,7 @@ DESCRIPTION:Where: 17845 Savage Rd\, Belleville\, MI 48111\nDrive: about 2
 END:VEVENT
 BEGIN:VEVENT
 UID:3041ceeb42274c79@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T153000Z
 DTEND:20261219T160000Z
 SUMMARY:Chime Concert: Kerrytown Market & Shops
@@ -518,7 +395,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:50ed1377f56de205@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T153000Z
 DTEND:20261219T193000Z
 SUMMARY:Library Legends: Crypt of the Death Giants
@@ -531,7 +408,7 @@ DESCRIPTION:Where: Northfield Township Area Library\, Whitmore Lake Michig
 END:VEVENT
 BEGIN:VEVENT
 UID:25c96fb3bbab5ced@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T153000Z
 DTEND:20261219T200000Z
 SUMMARY:Snacks with Santa - Kensington
@@ -552,7 +429,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20615050
 END:VEVENT
 BEGIN:VEVENT
 UID:3068a4a331d32425@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T160000Z
 DTEND:20261219T200000Z
 SUMMARY:Santa at the Farm
@@ -569,7 +446,7 @@ CATEGORIES:Observer pick
 END:VEVENT
 BEGIN:VEVENT
 UID:16c326cc3e7b4fa1@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T161500Z
 DTEND:20261219T161500Z
 SUMMARY:Wreaths Across America 2026
@@ -591,7 +468,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20602375
 END:VEVENT
 BEGIN:VEVENT
 UID:2a35c3e333fb5aec@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T183000Z
 DTEND:20261219T193000Z
 SUMMARY:Drop-in Hockey
@@ -611,7 +488,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:6bfd1cf9ee015f05@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T190000Z
 DTEND:20261219T230000Z
 SUMMARY:Open Swim
@@ -624,7 +501,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:feb67c67e5a5731c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T194500Z
 DTEND:20261219T213000Z
 SUMMARY:Open Skate
@@ -644,7 +521,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:59b3bac6da1972a2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T203000Z
 DTEND:20261220T010000Z
 SUMMARY:Holiday Nights
@@ -665,7 +542,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20580484
 END:VEVENT
 BEGIN:VEVENT
 UID:2358884b99874c23@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261219T233000Z
 DTEND:20261220T030000Z
 SUMMARY:Holiday Nights
@@ -678,7 +555,7 @@ DESCRIPTION:Where: Greenfield Village\, Dearborn Michigan\nCost: Not liste
 END:VEVENT
 BEGIN:VEVENT
 UID:feb67c67e5a5731c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T003000Z
 DTEND:20261220T014500Z
 SUMMARY:Open Skate
@@ -698,7 +575,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:694c4ffa16a64b69@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T010000Z
 DTEND:20261220T040000Z
 SUMMARY:Social Meteor.
@@ -716,7 +593,7 @@ CATEGORIES:Nightspots
 END:VEVENT
 BEGIN:VEVENT
 UID:1bcc9be0742d37e9@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T020000Z
 DTEND:20261220T043000Z
 SUMMARY:Friendship and Charlotte Cornfield.
@@ -734,7 +611,7 @@ CATEGORIES:Nightspots
 END:VEVENT
 BEGIN:VEVENT
 UID:c010bf4eb8ed940e@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T140000Z
 DTEND:20261220T150000Z
 SUMMARY:Drop-in Hockey
@@ -754,7 +631,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:2f341a7c03deda22@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T143000Z
 DTEND:20261220T193000Z
 SUMMARY:Santa Brunch
@@ -767,7 +644,7 @@ DESCRIPTION:Where: Polo Fields Country Club\, Ann Arbor Michigan\nCost: No
 END:VEVENT
 BEGIN:VEVENT
 UID:57eb271e6d7f4505@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T150000Z
 DTEND:20261220T220000Z
 SUMMARY:Hillside Christmas Tree Farm
@@ -787,7 +664,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20507441
 END:VEVENT
 BEGIN:VEVENT
 UID:a47d6a35d37ed7f9@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T153000Z
 DTEND:20261220T200000Z
 SUMMARY:Snacks with Santa - Kensington
@@ -808,7 +685,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20615050
 END:VEVENT
 BEGIN:VEVENT
 UID:14b995b15dea2036@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T160000Z
 DTEND:20261220T210000Z
 SUMMARY:Sunday Artisan Market
@@ -825,7 +702,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:416e9252e24026ae@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T190000Z
 DTEND:20261220T230000Z
 SUMMARY:Open Swim
@@ -838,7 +715,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:48bf06d069ee4ecd@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T201500Z
 DTEND:20261220T223000Z
 SUMMARY:Open Skate
@@ -858,7 +735,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:05e6e8cd91cbfb27@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T203000Z
 DTEND:20261221T010000Z
 SUMMARY:Holiday Nights
@@ -879,7 +756,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20580484
 END:VEVENT
 BEGIN:VEVENT
 UID:db0179464cb2de00@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261220T233000Z
 DTEND:20261221T030000Z
 SUMMARY:Holiday Nights
@@ -891,24 +768,8 @@ DESCRIPTION:Where: Greenfield Village\, Dearborn Michigan\nCost: Not liste
  re you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:8e64472b5fdc9fe5@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20261221T050000Z
-DTEND:20261221T050000Z
-SUMMARY:Self-Guided Lantern Lit Trail Hikes
-LOCATION:Independence Lake County Park\, 3200 Jennings Rd\, Whitmore Lake\
- , MI 48189
-GEO:42.3846;-83.8355
-DESCRIPTION:Where: 3200 Jennings Rd\, Whitmore Lake\, MI 48189\, Washtenaw
-  County\nDrive: about 20 minutes from downtown Ann Arbor\nCost: Not liste
- d\nSignup: Drop in\, no signup needed\nOutdoors\, dress for the weather\n
- Listed by: Washtenaw County Parks\nFound on: https://kideventsinannarbor.
- com/?event=8e64472b5fdc9fe5\n\nDouble check the time with the organizer b
- efore you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:4d0a07f2c3e0e0e0@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261221T140000Z
 DTEND:20261221T160000Z
 SUMMARY:Winter Break Nerf Wars
@@ -921,7 +782,7 @@ DESCRIPTION:Where: A2 Fieldhouse\, Ann Arbor Michigan\nCost: Not listed\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:0bd4ed5bdefb9682@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261221T170000Z
 DTEND:20261221T190000Z
 SUMMARY:Open Skate
@@ -941,7 +802,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:40826d433fdcad46@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261221T173000Z
 DTEND:20261221T210000Z
 SUMMARY:Open Swim
@@ -954,7 +815,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:4d0a07f2c3e0e0e0@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261221T180000Z
 DTEND:20261221T200000Z
 SUMMARY:Winter Break Nerf Wars
@@ -967,7 +828,7 @@ DESCRIPTION:Where: A2 Fieldhouse\, Ann Arbor Michigan\nCost: Not listed\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:728a9c3755465d33@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261221T191500Z
 DTEND:20261221T201500Z
 SUMMARY:Drop-in Hockey
@@ -987,7 +848,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:09a6550181ca70c3@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261221T203000Z
 DTEND:20261222T010000Z
 SUMMARY:Holiday Nights
@@ -1008,7 +869,7 @@ URL:https://annarborfamily.com/Calendar/#!/event/20580484
 END:VEVENT
 BEGIN:VEVENT
 UID:0bd4ed5bdefb9682@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261221T203000Z
 DTEND:20261221T220000Z
 SUMMARY:Open Skate
@@ -1027,8 +888,23 @@ URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
 CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
+UID:ef3dac2f14f7f27d@kid-events-in-ann-arbor
+DTSTAMP:20261218T112330Z
+DTSTART:20261221T205000Z
+DTEND:20261221T205000Z
+SUMMARY:Solstice Bells
+LOCATION:Kerrytown Market & Shops\, Ann Arbor Michigan\, 315 Detroit St\, 
+ Ann Arbor\, MI 48104
+GEO:42.2852;-83.7442
+DESCRIPTION:Where: 315 Detroit St\, Ann Arbor\, MI 48104\nCost: Not listed
+ \nSignup: Drop in\, no signup needed\nOutdoors\, dress for the weather\nL
+ isted by: Ann Arbor with Kids\nFound on: https://kideventsinannarbor.com/
+ ?event=ef3dac2f14f7f27d\n\nDouble check the time with the organizer befor
+ e you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:4d0a07f2c3e0e0e0@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261221T220000Z
 DTEND:20261222T000000Z
 SUMMARY:Winter Break Nerf Wars
@@ -1041,7 +917,7 @@ DESCRIPTION:Where: A2 Fieldhouse\, Ann Arbor Michigan\nCost: Not listed\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:8d5b0d6046e21973@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261221T230000Z
 DTEND:20261222T013000Z
 SUMMARY:Lantern Lit Trail - Celebrate Solstice
@@ -1056,7 +932,7 @@ DESCRIPTION:Where: 3200 Jennings Rd\, Whitmore Lake\, MI 48189\nDrive: abo
 END:VEVENT
 BEGIN:VEVENT
 UID:f5c9b1f0befb32cd@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261221T233000Z
 DTEND:20261222T030000Z
 SUMMARY:Holiday Nights
@@ -1069,7 +945,7 @@ DESCRIPTION:Where: Greenfield Village\, Dearborn Michigan\nCost: Not liste
 END:VEVENT
 BEGIN:VEVENT
 UID:40826d433fdcad46@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261222T003000Z
 DTEND:20261222T020000Z
 SUMMARY:Open Swim
@@ -1082,7 +958,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:aaa36b36e6f68938@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261222T020000Z
 DTEND:20261222T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -1102,7 +978,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:6edc42cd47d8cc27@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261222T150000Z
 DTEND:20261222T170000Z
 SUMMARY:Indoor Nature Play Pop Up
@@ -1116,30 +992,32 @@ DESCRIPTION:Where: 1800 N Dixboro Rd\, Ann Arbor\, MI 48105\nDrive: about
  27\n\nDouble check the time with the organizer before you go.
 END:VEVENT
 BEGIN:VEVENT
-UID:8406ae21890d98ac@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+UID:40cab0eddc117937@kid-events-in-ann-arbor
+DTSTAMP:20261218T112330Z
 DTSTART:20261222T150000Z
 DTEND:20261222T163000Z
 SUMMARY:Toddler Time at Veterans Memorial Park
-LOCATION:Veterans Memorial Park\, Veterans Memorial Park-Meeting room\, 21
- 50 Jackson Ave.\, Ann Arbor\, MI
-GEO:42.2853;-83.7811
-DESCRIPTION:Room/Space: Veterans Memorial Park-Meeting room Preregister to
- day: Toddler Time at Veterans Memorial Park Looking for a fun way to keep
-  your little ones busy? Join us for Toddler Time every Tuesday beginning 
- Dec. 1\, from 10-11:30 a.m.\n\nWhere: 2150 Jackson Ave.\, Ann Arbor\, MI\
- nCost: $5\nSignup: Registration required\, book before you go\nOutdoors\,
-  dress for the weather\nListed by: Ann Arbor Parks & Rec\nDetails: https:
- //www.a2gov.org/Pages/Calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D
- 214763741\nFound on: https://kideventsinannarbor.com/?event=8406ae21890d9
- 8ac\n\nDouble check the time with the organizer before you go.
-URL:https://www.a2gov.org/Pages/Calendar.aspx?trumbaEmbed=view%3Devent%26e
- ventid%3D214763741
+LOCATION:Veterans Memorial Park\, 2150 Jackson Ave.\, Ann Arbor\, MI\, 481
+ 04
+GEO:42.282594;-83.77803
+DESCRIPTION:Location: Veterans Memorial Park Address: 2150 Jackson Ave. Ro
+ om/Space: Veterans Memorial Park-Meeting room Link: https://secure.rec1.c
+ om/MI/city-of-ann-arbor/catalog/index/a38855869f041e4da909eacf6ebaf4eb?fi
+ lter=c2VhcmNoPXRvZGRsZXI= Preregister today: Toddler Time at Veterans...\
+ n\nWhere: 2150 Jackson Ave.\, Ann Arbor\, MI\, 48104\nAges: A drop-in pla
+ y program for toddlers and preschoolers\, with toys\, art activities\, an
+ d social time for caregivers. Coffee is available for the adults.\nCost: 
+ $5\nSignup: Registration required\, book before you go\nOutdoors\, dress 
+ for the weather\nListed by: Ann Arbor Family\nDetails: https://annarborfa
+ mily.com/Calendar/#!/event/20560686\nFound on: https://kideventsinannarbo
+ r.com/?event=40cab0eddc117937\n\nDouble check the time with the organizer
+  before you go.
+URL:https://annarborfamily.com/Calendar/#!/event/20560686
 CATEGORIES:Parks and Recreation
 END:VEVENT
 BEGIN:VEVENT
 UID:425b0c58bc1e2086@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261222T170000Z
 DTEND:20261222T190000Z
 SUMMARY:Open Skate
@@ -1159,7 +1037,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:40d5d28e77ba45c4@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261222T173000Z
 DTEND:20261222T210000Z
 SUMMARY:Open Swim
@@ -1172,7 +1050,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbc4f309306448d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261222T190000Z
 DTEND:20261222T210000Z
 SUMMARY:“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company
@@ -1192,7 +1070,7 @@ CATEGORIES:Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:0ab954c57bc25db3@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261222T200000Z
 DTEND:20261222T210000Z
 SUMMARY:Candy Cane Taste Test and Hot Cocoa
@@ -1211,8 +1089,29 @@ DESCRIPTION:Grades 5 through 12 - Registration required\, see below. Pleas
 URL:https://dexter.lib.mi.us/events/candy-cane-taste-test-and-hot-cocoa/
 END:VEVENT
 BEGIN:VEVENT
+UID:9653120eb59dca98@kid-events-in-ann-arbor
+DTSTAMP:20261218T112330Z
+DTSTART:20261222T203000Z
+DTEND:20261223T010000Z
+SUMMARY:Holiday Nights
+LOCATION:Greenfield Village\, 20900 Oakwood Blvd\, Dearborn\, Ann Arbor\, 
+ MI\, 20900
+GEO:42.27087;-83.72633
+DESCRIPTION:Holiday Nights is our family's favorite holiday tradition. We 
+ love visiting each year and seeing our favorite houses and finding a new 
+ place to explore.In 2021 my daughter attended with friends instead of wit
+ h us.\n\nWhere: 20900 Oakwood Blvd\, Dearborn\, Ann Arbor\, MI\, 20900\nA
+ ges: Explore Christmas across American history with artisan demonstration
+ s\, music\, an ice rink\, Model T rides\, and Santa on the balcony.\nCost
+ : 27\nSignup: Drop in\, no signup needed\nListed by: Ann Arbor Family\nDe
+ tails: https://annarborfamily.com/Calendar/#!/event/20580484\nFound on: h
+ ttps://kideventsinannarbor.com/?event=9653120eb59dca98\n\nDouble check th
+ e time with the organizer before you go.
+URL:https://annarborfamily.com/Calendar/#!/event/20580484
+END:VEVENT
+BEGIN:VEVENT
 UID:425b0c58bc1e2086@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261222T221500Z
 DTEND:20261222T231500Z
 SUMMARY:Open Skate
@@ -1232,7 +1131,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:719d48e8e6fcaf28@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261222T233000Z
 DTEND:20261223T030000Z
 SUMMARY:Holiday Nights
@@ -1245,7 +1144,7 @@ DESCRIPTION:Where: Greenfield Village\, Dearborn Michigan\nCost: Not liste
 END:VEVENT
 BEGIN:VEVENT
 UID:e21af52c074c26f8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261223T140000Z
 DTEND:20261223T200000Z
 SUMMARY:Larcher Bakery
@@ -1257,7 +1156,7 @@ DESCRIPTION:Where: the Farmer's Market\nCost: Not listed\nSignup: Drop in\
 END:VEVENT
 BEGIN:VEVENT
 UID:ad023a347f645708@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261223T160000Z
 DTEND:20261223T163000Z
 SUMMARY:Storytime
@@ -1270,7 +1169,7 @@ DESCRIPTION:Where: Northfield Township Area Library\, Whitmore Lake Michig
 END:VEVENT
 BEGIN:VEVENT
 UID:8580d593b83336a8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261223T170000Z
 DTEND:20261223T173000Z
 SUMMARY:Chime Concert: Kerrytown Market & Shops
@@ -1292,7 +1191,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:70f0fbb172092f6a@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261223T170000Z
 DTEND:20261223T190000Z
 SUMMARY:Open Skate
@@ -1312,7 +1211,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:16fbb0d497e63368@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261223T173000Z
 DTEND:20261223T210000Z
 SUMMARY:Open Swim
@@ -1325,7 +1224,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:94df363b86c77ab3@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261223T210000Z
 DTEND:20261223T223000Z
 SUMMARY:Indoor Nature Play Pop Up
@@ -1340,7 +1239,7 @@ DESCRIPTION:Where: 1800 N Dixboro Rd\, Ann Arbor\, MI 48105\nDrive: about
 END:VEVENT
 BEGIN:VEVENT
 UID:4c06eb2b6f3c1398@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261223T233000Z
 DTEND:20261224T030000Z
 SUMMARY:Holiday Nights
@@ -1353,7 +1252,7 @@ DESCRIPTION:Where: Greenfield Village\, Dearborn Michigan\nCost: Not liste
 END:VEVENT
 BEGIN:VEVENT
 UID:16fbb0d497e63368@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261224T003000Z
 DTEND:20261224T020000Z
 SUMMARY:Open Swim
@@ -1366,7 +1265,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:3b4808de7aac35c2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261224T170000Z
 DTEND:20261224T190000Z
 SUMMARY:Open Skate
@@ -1386,7 +1285,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:db240b0e17fa655b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261224T173000Z
 DTEND:20261224T210000Z
 SUMMARY:Open Swim
@@ -1399,7 +1298,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:e80d95c56ddab988@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261225T031500Z
 DTEND:20261225T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -1419,7 +1318,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:b8cb04a40e9d6e02@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261225T170000Z
 DTEND:20261225T190000Z
 SUMMARY:Open Skate
@@ -1439,7 +1338,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:acb9ea015b8354a6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261225T173000Z
 DTEND:20261225T210000Z
 SUMMARY:Open Swim
@@ -1452,7 +1351,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:0bf06b8cbe162942@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261225T203000Z
 DTEND:20261225T220000Z
 SUMMARY:Drop-in Hockey
@@ -1472,7 +1371,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:b8cb04a40e9d6e02@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261226T000000Z
 DTEND:20261226T014500Z
 SUMMARY:Open Skate
@@ -1492,7 +1391,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:acb9ea015b8354a6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261226T003000Z
 DTEND:20261226T020000Z
 SUMMARY:Open Swim
@@ -1505,7 +1404,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:1f0e6b2926334dde@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261226T140000Z
 DTEND:20261226T153000Z
 SUMMARY:Lillie parkrun
@@ -1517,7 +1416,7 @@ DESCRIPTION:Where: Lillie Park\, Ann Arbor MI\nCost: Not listed\nSignup: D
 END:VEVENT
 BEGIN:VEVENT
 UID:d17725592f9a6ccc@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261226T150000Z
 DTEND:20261226T170000Z
 SUMMARY:Field Sketching
@@ -1532,7 +1431,7 @@ DESCRIPTION:Where: 17845 Savage Rd\, Belleville\, MI 48111\nDrive: about 2
 END:VEVENT
 BEGIN:VEVENT
 UID:f373c78b6b1fb2b2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261226T150000Z
 DTEND:20261226T160000Z
 SUMMARY:Winter Bird Discovery Hike
@@ -1547,7 +1446,7 @@ DESCRIPTION:Where: 4570 Huron River Pkwy\, Milford\, MI 48380\nDrive: abou
 END:VEVENT
 BEGIN:VEVENT
 UID:8ce7df4f5d05781d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261226T153000Z
 DTEND:20261226T160000Z
 SUMMARY:Chime Concert: Kerrytown Market & Shops
@@ -1569,7 +1468,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:892a2b08ac79a969@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261226T183000Z
 DTEND:20261226T193000Z
 SUMMARY:Drop-in Hockey
@@ -1589,7 +1488,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:c6151ed57637de89@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261226T190000Z
 DTEND:20261226T230000Z
 SUMMARY:Open Swim
@@ -1602,7 +1501,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:f8d6537193d44478@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261226T194500Z
 DTEND:20261226T213000Z
 SUMMARY:Open Skate
@@ -1622,7 +1521,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:f0af17507b8f9110@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261226T233000Z
 DTEND:20261227T030000Z
 SUMMARY:Holiday Nights
@@ -1635,7 +1534,7 @@ DESCRIPTION:Where: Greenfield Village\, Dearborn Michigan\nCost: Not liste
 END:VEVENT
 BEGIN:VEVENT
 UID:f8d6537193d44478@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261227T003000Z
 DTEND:20261227T014500Z
 SUMMARY:Open Skate
@@ -1655,7 +1554,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ef45444388fb1cc6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261227T140000Z
 DTEND:20261227T150000Z
 SUMMARY:Drop-in Hockey
@@ -1675,7 +1574,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:8e8eaca42484b5ff@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261227T150000Z
 DTEND:20261227T160000Z
 SUMMARY:Winter Bird Discovery Hike
@@ -1690,7 +1589,7 @@ DESCRIPTION:Where: 4570 Huron River Pkwy\, Milford\, MI 48380\nDrive: abou
 END:VEVENT
 BEGIN:VEVENT
 UID:9ac0b2fb712dab14@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261227T190000Z
 DTEND:20261227T230000Z
 SUMMARY:Open Swim
@@ -1703,7 +1602,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:d032911c6898eff7@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261227T201500Z
 DTEND:20261227T223000Z
 SUMMARY:Open Skate
@@ -1723,7 +1622,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:c83df6726491bef2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261227T233000Z
 DTEND:20261228T030000Z
 SUMMARY:Holiday Nights
@@ -1736,7 +1635,7 @@ DESCRIPTION:Where: Greenfield Village\, Dearborn Michigan\nCost: Not liste
 END:VEVENT
 BEGIN:VEVENT
 UID:e4a5f31670083500@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261228T170000Z
 DTEND:20261228T190000Z
 SUMMARY:Open Skate
@@ -1756,7 +1655,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:35ea7744c1360899@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261228T173000Z
 DTEND:20261228T210000Z
 SUMMARY:Open Swim
@@ -1769,7 +1668,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:a1c0285cc848cd36@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261228T191500Z
 DTEND:20261228T201500Z
 SUMMARY:Drop-in Hockey
@@ -1789,7 +1688,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:e4a5f31670083500@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261228T203000Z
 DTEND:20261228T220000Z
 SUMMARY:Open Skate
@@ -1809,7 +1708,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b348a08507bd2145@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261228T233000Z
 DTEND:20261229T030000Z
 SUMMARY:Holiday Nights
@@ -1822,7 +1721,7 @@ DESCRIPTION:Where: Greenfield Village\, Dearborn Michigan\nCost: Not liste
 END:VEVENT
 BEGIN:VEVENT
 UID:35ea7744c1360899@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261229T003000Z
 DTEND:20261229T020000Z
 SUMMARY:Open Swim
@@ -1835,7 +1734,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:a95a9a15d17b6f64@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261229T020000Z
 DTEND:20261229T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -1855,7 +1754,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:87516e4ad48eda0d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261229T150000Z
 DTEND:20261229T170000Z
 SUMMARY:Indoor Nature Play Pop Up
@@ -1870,7 +1769,7 @@ DESCRIPTION:Where: 1800 N Dixboro Rd\, Ann Arbor\, MI 48105\nDrive: about
 END:VEVENT
 BEGIN:VEVENT
 UID:a18ed2208b7637f8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261229T150000Z
 DTEND:20261229T163000Z
 SUMMARY:Toddler Time at Veterans Memorial Park
@@ -1892,7 +1791,7 @@ CATEGORIES:Parks and Recreation
 END:VEVENT
 BEGIN:VEVENT
 UID:149f5ecbf3145472@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261229T170000Z
 DTEND:20261229T190000Z
 SUMMARY:Open Skate
@@ -1912,7 +1811,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:f6ac47614e52f6b9@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261229T173000Z
 DTEND:20261229T210000Z
 SUMMARY:Open Swim
@@ -1925,7 +1824,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:0adee3a469442401@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261229T180000Z
 DTEND:20261229T193000Z
 SUMMARY:Paws & Pages
@@ -1938,7 +1837,7 @@ DESCRIPTION:Where: Northfield Township Area Library\, Whitmore Lake Michig
 END:VEVENT
 BEGIN:VEVENT
 UID:149f5ecbf3145472@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261229T221500Z
 DTEND:20261229T231500Z
 SUMMARY:Open Skate
@@ -1958,7 +1857,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1f77cfd811abf4ab@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261230T120000Z
 DTEND:20261230T200000Z
 SUMMARY:Ann Arbor Farmers Market
@@ -1973,7 +1872,7 @@ DESCRIPTION:Where: 315 Detroit St\, Ann Arbor\, MI 48104\nCost: Not listed
 END:VEVENT
 BEGIN:VEVENT
 UID:4d97ab8e56786830@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261230T140000Z
 DTEND:20261230T200000Z
 SUMMARY:Larcher Bakery
@@ -1985,7 +1884,7 @@ DESCRIPTION:Where: the Farmer's Market\nCost: Not listed\nSignup: Drop in\
 END:VEVENT
 BEGIN:VEVENT
 UID:ba4e68b30c3564ea@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261230T140000Z
 DTEND:20261230T160000Z
 SUMMARY:Winter Break Nerf Wars
@@ -1998,7 +1897,7 @@ DESCRIPTION:Where: A2 Fieldhouse\, Ann Arbor Michigan\nCost: Not listed\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:415e54b09f1f286c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261230T170000Z
 DTEND:20261230T173000Z
 SUMMARY:Chime Concert: Kerrytown Market & Shops
@@ -2020,7 +1919,7 @@ CATEGORIES:Free\,Observer Editor
 END:VEVENT
 BEGIN:VEVENT
 UID:9ff771164c4438fa@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261230T170000Z
 DTEND:20261230T190000Z
 SUMMARY:Open Skate
@@ -2040,7 +1939,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9db5d23f4022f3da@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261230T173000Z
 DTEND:20261230T210000Z
 SUMMARY:Open Swim
@@ -2053,7 +1952,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:ba4e68b30c3564ea@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261230T180000Z
 DTEND:20261230T200000Z
 SUMMARY:Winter Break Nerf Wars
@@ -2066,7 +1965,7 @@ DESCRIPTION:Where: A2 Fieldhouse\, Ann Arbor Michigan\nCost: Not listed\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:2d746e60ef20d5a2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261230T190000Z
 DTEND:20261230T203000Z
 SUMMARY:Games and Snacks
@@ -2086,7 +1985,7 @@ URL:https://dexter.lib.mi.us/events/games-and-snacks/
 END:VEVENT
 BEGIN:VEVENT
 UID:9db5d23f4022f3da@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261231T003000Z
 DTEND:20261231T020000Z
 SUMMARY:Open Swim
@@ -2099,7 +1998,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:64ab37f8b4cb4957@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261231T170000Z
 DTEND:20261231T190000Z
 SUMMARY:Open Skate
@@ -2119,7 +2018,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:c97beb52c3e6048a@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20261231T173000Z
 DTEND:20261231T210000Z
 SUMMARY:Open Swim
@@ -2131,8 +2030,23 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
  o.
 END:VEVENT
 BEGIN:VEVENT
+UID:126a72824aeea7ae@kid-events-in-ann-arbor
+DTSTAMP:20261218T112330Z
+DTSTART:20261231T220000Z
+DTEND:20270101T020000Z
+SUMMARY:New Years Eve Celtic Style
+LOCATION:Washtenaw Farm Council Fairgrounds\, Ann Arbor Michigan\, 5055 An
+ n Arbor Saline Rd\, Ann Arbor\, MI 48103
+GEO:42.2019;-83.7527
+DESCRIPTION:Where: 5055 Ann Arbor Saline Rd\, Ann Arbor\, MI 48103\nDrive:
+  about 14 minutes from downtown Ann Arbor\nCost: Not listed\nSignup: Drop
+  in\, no signup needed\nOutdoors\, dress for the weather\nListed by: Ann 
+ Arbor with Kids\nFound on: https://kideventsinannarbor.com/?event=126a728
+ 24aeea7ae\n\nDouble check the time with the organizer before you go.
+END:VEVENT
+BEGIN:VEVENT
 UID:76f646763e470a53@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270101T031500Z
 DTEND:20270101T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -2152,7 +2066,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:557099f66eb08e8c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270101T170000Z
 DTEND:20270101T190000Z
 SUMMARY:Open Skate
@@ -2172,7 +2086,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e33bba6d72ca6907@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270101T173000Z
 DTEND:20270101T210000Z
 SUMMARY:Open Swim
@@ -2185,7 +2099,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:ebb330c39de2d884@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270101T180000Z
 DTEND:20270101T200000Z
 SUMMARY:First Day Hike
@@ -2198,7 +2112,7 @@ DESCRIPTION:Where: Island Lake Recreation Area\, Brighton Michigan\nCost:
 END:VEVENT
 BEGIN:VEVENT
 UID:f40280705f61ea71@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270101T203000Z
 DTEND:20270101T220000Z
 SUMMARY:Drop-in Hockey
@@ -2218,7 +2132,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:557099f66eb08e8c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270102T000000Z
 DTEND:20270102T014500Z
 SUMMARY:Open Skate
@@ -2238,7 +2152,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e33bba6d72ca6907@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270102T003000Z
 DTEND:20270102T020000Z
 SUMMARY:Open Swim
@@ -2251,7 +2165,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:fd81915991129784@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270102T130000Z
 DTEND:20270102T200000Z
 SUMMARY:Ann Arbor Farmers Market
@@ -2266,7 +2180,7 @@ DESCRIPTION:Where: 315 Detroit St\, Ann Arbor\, MI 48104\nCost: Not listed
 END:VEVENT
 BEGIN:VEVENT
 UID:686e642c2ee4c668@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270102T140000Z
 DTEND:20270102T153000Z
 SUMMARY:Lillie parkrun
@@ -2278,7 +2192,7 @@ DESCRIPTION:Where: Lillie Park\, Ann Arbor MI\nCost: Not listed\nSignup: D
 END:VEVENT
 BEGIN:VEVENT
 UID:5679ce5e6ff3882e@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270102T183000Z
 DTEND:20270102T193000Z
 SUMMARY:Drop-in Hockey
@@ -2298,7 +2212,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:46ce10fd2892ccb2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270102T190000Z
 DTEND:20270102T230000Z
 SUMMARY:Open Swim
@@ -2311,7 +2225,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:c6c0f1e696b8df6f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270102T194500Z
 DTEND:20270102T213000Z
 SUMMARY:Open Skate
@@ -2331,7 +2245,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:c6c0f1e696b8df6f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270103T003000Z
 DTEND:20270103T014500Z
 SUMMARY:Open Skate
@@ -2351,7 +2265,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:f3c985eec44403c5@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270103T140000Z
 DTEND:20270103T150000Z
 SUMMARY:Drop-in Hockey
@@ -2371,7 +2285,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:bbbe26c59222f889@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270103T190000Z
 DTEND:20270103T230000Z
 SUMMARY:Open Swim
@@ -2384,7 +2298,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:64c967cfb975885c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270103T201500Z
 DTEND:20270103T223000Z
 SUMMARY:Open Skate
@@ -2404,7 +2318,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:2d83f3e799049abf@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270104T170000Z
 DTEND:20270104T190000Z
 SUMMARY:Open Skate
@@ -2424,7 +2338,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:63a3dda9f19dcc0c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270104T173000Z
 DTEND:20270104T210000Z
 SUMMARY:Open Swim
@@ -2437,7 +2351,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:8c1e9cbf2184117b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270104T191500Z
 DTEND:20270104T201500Z
 SUMMARY:Drop-in Hockey
@@ -2457,7 +2371,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:2d83f3e799049abf@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270104T203000Z
 DTEND:20270104T220000Z
 SUMMARY:Open Skate
@@ -2477,7 +2391,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:63a3dda9f19dcc0c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270105T003000Z
 DTEND:20270105T020000Z
 SUMMARY:Open Swim
@@ -2490,7 +2404,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:db28d59fd41d8218@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270105T020000Z
 DTEND:20270105T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -2510,7 +2424,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:070b127e30eee903@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270105T150000Z
 DTEND:20270105T170000Z
 SUMMARY:Indoor Nature Play Pop Up
@@ -2525,7 +2439,7 @@ DESCRIPTION:Where: 1800 N Dixboro Rd\, Ann Arbor\, MI 48105\nDrive: about
 END:VEVENT
 BEGIN:VEVENT
 UID:4f38cf854c270271@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270105T150000Z
 DTEND:20270105T163000Z
 SUMMARY:Toddler Time at Veterans Memorial Park
@@ -2547,7 +2461,7 @@ CATEGORIES:Parks and Recreation
 END:VEVENT
 BEGIN:VEVENT
 UID:dff465f7ed730b93@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270105T170000Z
 DTEND:20270105T190000Z
 SUMMARY:Open Skate
@@ -2567,7 +2481,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6c674c0ff20e0627@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270105T173000Z
 DTEND:20270105T210000Z
 SUMMARY:Open Swim
@@ -2580,7 +2494,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:dff465f7ed730b93@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270105T221500Z
 DTEND:20270105T231500Z
 SUMMARY:Open Skate
@@ -2600,7 +2514,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1afb2cabe7e4db4f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270106T170000Z
 DTEND:20270106T190000Z
 SUMMARY:Open Skate
@@ -2620,7 +2534,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4666f89c0664848c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270106T173000Z
 DTEND:20270106T210000Z
 SUMMARY:Open Swim
@@ -2633,7 +2547,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:00e2d667890fbc37@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270106T210000Z
 DTEND:20270106T223000Z
 SUMMARY:Indoor Nature Play Pop Up
@@ -2648,7 +2562,7 @@ DESCRIPTION:Where: 1800 N Dixboro Rd\, Ann Arbor\, MI 48105\nDrive: about
 END:VEVENT
 BEGIN:VEVENT
 UID:b7ab4dedcc6f523f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270106T233000Z
 DTEND:20270107T003000Z
 SUMMARY:Chess Club
@@ -2665,7 +2579,7 @@ URL:https://dexter.lib.mi.us/events/chess-club-45/
 END:VEVENT
 BEGIN:VEVENT
 UID:4666f89c0664848c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270107T003000Z
 DTEND:20270107T020000Z
 SUMMARY:Open Swim
@@ -2678,7 +2592,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:0961996c43e6b01a@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270107T170000Z
 DTEND:20270107T190000Z
 SUMMARY:Open Skate
@@ -2698,7 +2612,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:77f015a137141169@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270107T173000Z
 DTEND:20270107T210000Z
 SUMMARY:Open Swim
@@ -2711,7 +2625,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:ca2e128f6e652e5c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270108T031500Z
 DTEND:20270108T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -2731,7 +2645,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:09c56a898d0aaa71@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270108T150000Z
 DTEND:20270108T170000Z
 SUMMARY:Indoor Nature Play Pop Up
@@ -2746,7 +2660,7 @@ DESCRIPTION:Where: 1800 N Dixboro Rd\, Ann Arbor\, MI 48105\nDrive: about
 END:VEVENT
 BEGIN:VEVENT
 UID:6755c7959d987eef@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270108T170000Z
 DTEND:20270108T190000Z
 SUMMARY:Open Skate
@@ -2766,7 +2680,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a7b56ea6083e1e0b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270108T173000Z
 DTEND:20270108T210000Z
 SUMMARY:Open Swim
@@ -2779,7 +2693,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:cd9680f2bfe35bf1@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270108T203000Z
 DTEND:20270108T220000Z
 SUMMARY:Drop-in Hockey
@@ -2799,7 +2713,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:afa1a9ecdbe7aebf@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270109T000000Z
 DTEND:20270109T014500Z
 SUMMARY:Friday Night Themed Skate: Broadway (musicals like Wicked\, Hairsp
@@ -2820,7 +2734,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6755c7959d987eef@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270109T000000Z
 DTEND:20270109T014500Z
 SUMMARY:Open Skate
@@ -2840,7 +2754,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a7b56ea6083e1e0b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270109T003000Z
 DTEND:20270109T020000Z
 SUMMARY:Open Swim
@@ -2853,7 +2767,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:534844f6da27656d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270109T130000Z
 DTEND:20270109T200000Z
 SUMMARY:Ann Arbor Farmers Market
@@ -2868,7 +2782,7 @@ DESCRIPTION:Where: 315 Detroit St\, Ann Arbor\, MI 48104\nCost: Not listed
 END:VEVENT
 BEGIN:VEVENT
 UID:2f37577a2cd29d4f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270109T140000Z
 DTEND:20270109T153000Z
 SUMMARY:Lillie parkrun
@@ -2880,7 +2794,7 @@ DESCRIPTION:Where: Lillie Park\, Ann Arbor MI\nCost: Not listed\nSignup: D
 END:VEVENT
 BEGIN:VEVENT
 UID:87d076bc76be4bc2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270109T183000Z
 DTEND:20270109T193000Z
 SUMMARY:Drop-in Hockey
@@ -2900,7 +2814,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:292370de01554ab4@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270109T190000Z
 DTEND:20270109T230000Z
 SUMMARY:Open Swim
@@ -2913,7 +2827,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:c39b431aa6435eeb@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270109T193000Z
 DTEND:20270109T213000Z
 SUMMARY:Family Folk Dance
@@ -2926,7 +2840,7 @@ DESCRIPTION:Where: Pittsfield Union Grange\, Ann Arbor Michigan\nCost: Not
 END:VEVENT
 BEGIN:VEVENT
 UID:1585ab396d4cbb50@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270109T194500Z
 DTEND:20270109T213000Z
 SUMMARY:Open Skate
@@ -2946,7 +2860,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1585ab396d4cbb50@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270110T003000Z
 DTEND:20270110T014500Z
 SUMMARY:Open Skate
@@ -2966,7 +2880,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:83d855c4df2ee146@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270110T140000Z
 DTEND:20270110T150000Z
 SUMMARY:Drop-in Hockey
@@ -2986,7 +2900,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:3f328831c53bdfb0@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270110T190000Z
 DTEND:20270110T230000Z
 SUMMARY:Open Swim
@@ -2999,7 +2913,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:0b092f7c724c8f24@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270110T201500Z
 DTEND:20270110T223000Z
 SUMMARY:Open Skate
@@ -3019,7 +2933,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0ce98ac79752f58f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270111T170000Z
 DTEND:20270111T190000Z
 SUMMARY:Open Skate
@@ -3039,7 +2953,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0fd54962c86679a8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270111T173000Z
 DTEND:20270111T210000Z
 SUMMARY:Open Swim
@@ -3052,7 +2966,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:e4a196b81476cdf0@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270111T191500Z
 DTEND:20270111T201500Z
 SUMMARY:Drop-in Hockey
@@ -3072,7 +2986,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:0ce98ac79752f58f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270111T203000Z
 DTEND:20270111T220000Z
 SUMMARY:Open Skate
@@ -3092,7 +3006,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0fd54962c86679a8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270112T003000Z
 DTEND:20270112T020000Z
 SUMMARY:Open Swim
@@ -3105,7 +3019,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:24622e0262bafe2d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -3125,7 +3039,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:6fe2d6a71e250419@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270112T150000Z
 DTEND:20270112T163000Z
 SUMMARY:Toddler Time at Veterans Memorial Park
@@ -3147,7 +3061,7 @@ CATEGORIES:Parks and Recreation
 END:VEVENT
 BEGIN:VEVENT
 UID:e6bf9757d634d996@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270112T170000Z
 DTEND:20270112T190000Z
 SUMMARY:Open Skate
@@ -3167,7 +3081,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:53b677ab79175ffe@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270112T173000Z
 DTEND:20270112T210000Z
 SUMMARY:Open Swim
@@ -3180,7 +3094,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:e6bf9757d634d996@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270112T221500Z
 DTEND:20270112T231500Z
 SUMMARY:Open Skate
@@ -3200,7 +3114,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:aa213aafd8715127@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270113T170000Z
 DTEND:20270113T190000Z
 SUMMARY:Open Skate
@@ -3220,7 +3134,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:32a874388121adc1@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270113T173000Z
 DTEND:20270113T210000Z
 SUMMARY:Open Swim
@@ -3233,7 +3147,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:f8df5dee138ac7f6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270113T210000Z
 DTEND:20270113T223000Z
 SUMMARY:Indoor Nature Play Pop Up
@@ -3248,7 +3162,7 @@ DESCRIPTION:Where: 1800 N Dixboro Rd\, Ann Arbor\, MI 48105\nDrive: about
 END:VEVENT
 BEGIN:VEVENT
 UID:32a874388121adc1@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270114T003000Z
 DTEND:20270114T020000Z
 SUMMARY:Open Swim
@@ -3261,7 +3175,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:4433ace50fdf78ba@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270114T170000Z
 DTEND:20270114T190000Z
 SUMMARY:Open Skate
@@ -3281,7 +3195,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:93a7a1594baa1527@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270114T173000Z
 DTEND:20270114T210000Z
 SUMMARY:Open Swim
@@ -3294,7 +3208,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:ea03eab2c254fa8f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270115T031500Z
 DTEND:20270115T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -3314,7 +3228,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:8aa149d47dea374b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270115T170000Z
 DTEND:20270115T190000Z
 SUMMARY:Open Skate
@@ -3334,7 +3248,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a409dfb19be35367@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270115T173000Z
 DTEND:20270115T210000Z
 SUMMARY:Open Swim
@@ -3347,7 +3261,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:621a94db2cd1a2ac@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270115T203000Z
 DTEND:20270115T220000Z
 SUMMARY:Drop-in Hockey
@@ -3367,7 +3281,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:8aa149d47dea374b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270116T000000Z
 DTEND:20270116T014500Z
 SUMMARY:Open Skate
@@ -3387,7 +3301,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a409dfb19be35367@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270116T003000Z
 DTEND:20270116T020000Z
 SUMMARY:Open Swim
@@ -3400,7 +3314,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:eaabc51cf46dd987@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270116T130000Z
 DTEND:20270116T200000Z
 SUMMARY:Ann Arbor Farmers Market
@@ -3415,7 +3329,7 @@ DESCRIPTION:Where: 315 Detroit St\, Ann Arbor\, MI 48104\nCost: Not listed
 END:VEVENT
 BEGIN:VEVENT
 UID:4a3571ee775e70ce@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270116T140000Z
 DTEND:20270116T153000Z
 SUMMARY:Lillie parkrun
@@ -3427,7 +3341,7 @@ DESCRIPTION:Where: Lillie Park\, Ann Arbor MI\nCost: Not listed\nSignup: D
 END:VEVENT
 BEGIN:VEVENT
 UID:bcaf9c6eaedf0163@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270116T183000Z
 DTEND:20270116T193000Z
 SUMMARY:Drop-in Hockey
@@ -3447,7 +3361,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:ea0b189de7a0a790@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270116T190000Z
 DTEND:20270116T230000Z
 SUMMARY:Open Swim
@@ -3460,7 +3374,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:63f55aafa2bba8e8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270116T194500Z
 DTEND:20270116T213000Z
 SUMMARY:Open Skate
@@ -3480,7 +3394,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:63f55aafa2bba8e8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270117T003000Z
 DTEND:20270117T014500Z
 SUMMARY:Open Skate
@@ -3500,7 +3414,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0f43b0bbacde445b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270117T140000Z
 DTEND:20270117T150000Z
 SUMMARY:Drop-in Hockey
@@ -3520,7 +3434,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:66c00841d2d666c2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270117T190000Z
 DTEND:20270117T230000Z
 SUMMARY:Open Swim
@@ -3533,7 +3447,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:4e93a9dfeeeb1269@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270117T201500Z
 DTEND:20270117T223000Z
 SUMMARY:Open Skate
@@ -3553,7 +3467,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:34f7c90534763e75@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270118T170000Z
 DTEND:20270118T190000Z
 SUMMARY:Open Skate
@@ -3573,7 +3487,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a3c3410e3215da86@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270118T173000Z
 DTEND:20270118T210000Z
 SUMMARY:Open Swim
@@ -3586,7 +3500,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:1d18f437fcf6626d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270118T190000Z
 DTEND:20270118T203000Z
 SUMMARY:Book Bedazzling
@@ -3604,7 +3518,7 @@ URL:https://dexter.lib.mi.us/events/book-bedazzling/
 END:VEVENT
 BEGIN:VEVENT
 UID:8f9844a235f8282d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270118T191500Z
 DTEND:20270118T201500Z
 SUMMARY:Drop-in Hockey
@@ -3624,7 +3538,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:34f7c90534763e75@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270118T203000Z
 DTEND:20270118T220000Z
 SUMMARY:Open Skate
@@ -3644,7 +3558,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a3c3410e3215da86@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270119T003000Z
 DTEND:20270119T020000Z
 SUMMARY:Open Swim
@@ -3657,7 +3571,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:682ad749b6b31bb0@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270119T020000Z
 DTEND:20270119T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -3677,7 +3591,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:ce5d12e882c01eb9@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270119T150000Z
 DTEND:20270119T163000Z
 SUMMARY:Toddler Time at Veterans Memorial Park
@@ -3699,7 +3613,7 @@ CATEGORIES:Parks and Recreation
 END:VEVENT
 BEGIN:VEVENT
 UID:62043f1dd9579009@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270119T170000Z
 DTEND:20270119T190000Z
 SUMMARY:Open Skate
@@ -3719,7 +3633,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:3d60389386b60afe@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270119T173000Z
 DTEND:20270119T210000Z
 SUMMARY:Open Swim
@@ -3732,7 +3646,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:62043f1dd9579009@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270119T221500Z
 DTEND:20270119T231500Z
 SUMMARY:Open Skate
@@ -3752,7 +3666,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:84e4150082d09c97@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270120T170000Z
 DTEND:20270120T190000Z
 SUMMARY:Open Skate
@@ -3772,7 +3686,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ccd578e129c5c2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270120T173000Z
 DTEND:20270120T210000Z
 SUMMARY:Open Swim
@@ -3785,7 +3699,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ccd578e129c5c2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270121T003000Z
 DTEND:20270121T020000Z
 SUMMARY:Open Swim
@@ -3798,7 +3712,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:0d5d7cb89cbe78c5@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270121T170000Z
 DTEND:20270121T190000Z
 SUMMARY:Open Skate
@@ -3818,7 +3732,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:254e0306035f0eae@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270121T173000Z
 DTEND:20270121T210000Z
 SUMMARY:Open Swim
@@ -3831,7 +3745,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:7fbe6547665e46ed@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270122T031500Z
 DTEND:20270122T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -3851,7 +3765,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:99c7141a84e8b896@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270122T170000Z
 DTEND:20270122T190000Z
 SUMMARY:Open Skate
@@ -3871,7 +3785,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9be1851743c0b9cb@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270122T173000Z
 DTEND:20270122T210000Z
 SUMMARY:Open Swim
@@ -3884,7 +3798,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:3d17bd574763f054@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270122T203000Z
 DTEND:20270122T220000Z
 SUMMARY:Drop-in Hockey
@@ -3904,7 +3818,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:99c7141a84e8b896@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270123T000000Z
 DTEND:20270123T014500Z
 SUMMARY:Open Skate
@@ -3924,7 +3838,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9be1851743c0b9cb@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270123T003000Z
 DTEND:20270123T020000Z
 SUMMARY:Open Swim
@@ -3937,7 +3851,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:3dbf6818aed30716@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270123T130000Z
 DTEND:20270123T200000Z
 SUMMARY:Ann Arbor Farmers Market
@@ -3952,7 +3866,7 @@ DESCRIPTION:Where: 315 Detroit St\, Ann Arbor\, MI 48104\nCost: Not listed
 END:VEVENT
 BEGIN:VEVENT
 UID:35ae1e033cd79923@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270123T140000Z
 DTEND:20270123T153000Z
 SUMMARY:Lillie parkrun
@@ -3964,7 +3878,7 @@ DESCRIPTION:Where: Lillie Park\, Ann Arbor MI\nCost: Not listed\nSignup: D
 END:VEVENT
 BEGIN:VEVENT
 UID:5518e4f97466430d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270123T150000Z
 DTEND:20270123T160000Z
 SUMMARY:Wild For Woodpeckers
@@ -3979,7 +3893,7 @@ DESCRIPTION:Where: 8801 N Territorial Rd\, Dexter\, MI 48130\nDrive: about
 END:VEVENT
 BEGIN:VEVENT
 UID:39035fe3c9492480@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270123T183000Z
 DTEND:20270123T193000Z
 SUMMARY:Drop-in Hockey
@@ -3998,27 +3912,8 @@ URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
 CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
-UID:87527bbcd56c1c71@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20270123T190000Z
-DTEND:20270123T203000Z
-SUMMARY:Animals in Winter at Rolling Hills
-LOCATION:7660 Stony Creek Rd\, 7660 Stony Creek Rd\, Ypsilanti\, MI\, 4819
- 7-6611
-GEO:42.1763099;-83.6509471
-DESCRIPTION:Learn how animals thrive in the winter as we explore forest an
- d meadow. This family-friendly\, slow-paced stroll is perfect for curious
-  kids and adults. We will scan the trees\, listen for winter bird songs a
- nd search for animal tracks and signs.\n\nWhere: 7660 Stony Creek Rd\, Yp
- silanti\, MI\, 48197-6611\nDrive: about 20 minutes from downtown Ann Arbo
- r\nAges: all ages\nCost: Not listed\nSignup: Drop in\, no signup needed\n
- Outdoors\, dress for the weather\nListed by: Washtenaw County Parks\nFoun
- d on: https://kideventsinannarbor.com/?event=87527bbcd56c1c71\n\nDouble c
- heck the time with the organizer before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:6742d8efb8b421d6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270123T190000Z
 DTEND:20270123T230000Z
 SUMMARY:Open Swim
@@ -4031,7 +3926,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:8e51a2dd4696a71e@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270123T194500Z
 DTEND:20270123T213000Z
 SUMMARY:Open Skate
@@ -4051,7 +3946,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:8e51a2dd4696a71e@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270124T003000Z
 DTEND:20270124T014500Z
 SUMMARY:Open Skate
@@ -4071,7 +3966,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ae213c68cb76bb3b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270124T140000Z
 DTEND:20270124T150000Z
 SUMMARY:Drop-in Hockey
@@ -4091,7 +3986,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:a102096c243451ad@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270124T190000Z
 DTEND:20270124T230000Z
 SUMMARY:Open Swim
@@ -4104,7 +3999,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:90001cca8466db85@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270124T201500Z
 DTEND:20270124T223000Z
 SUMMARY:Open Skate
@@ -4124,7 +4019,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a3b3e4bd3fb0fca6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270125T170000Z
 DTEND:20270125T190000Z
 SUMMARY:Open Skate
@@ -4144,7 +4039,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:f745405b8a6614f8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270125T173000Z
 DTEND:20270125T210000Z
 SUMMARY:Open Swim
@@ -4157,7 +4052,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:73a4e0f02b23742c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270125T191500Z
 DTEND:20270125T201500Z
 SUMMARY:Drop-in Hockey
@@ -4177,7 +4072,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:a3b3e4bd3fb0fca6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270125T203000Z
 DTEND:20270125T220000Z
 SUMMARY:Open Skate
@@ -4197,7 +4092,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:f745405b8a6614f8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270126T003000Z
 DTEND:20270126T020000Z
 SUMMARY:Open Swim
@@ -4210,7 +4105,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:a932d27df6d8ba81@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270126T020000Z
 DTEND:20270126T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -4230,7 +4125,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:82953d9865c1482b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270126T150000Z
 DTEND:20270126T163000Z
 SUMMARY:Toddler Time at Veterans Memorial Park
@@ -4252,7 +4147,7 @@ CATEGORIES:Parks and Recreation
 END:VEVENT
 BEGIN:VEVENT
 UID:b42c0e836d141faa@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270126T170000Z
 DTEND:20270126T190000Z
 SUMMARY:Open Skate
@@ -4272,7 +4167,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1b4bd21be3d142b7@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270126T173000Z
 DTEND:20270126T210000Z
 SUMMARY:Open Swim
@@ -4285,7 +4180,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:b42c0e836d141faa@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270126T221500Z
 DTEND:20270126T231500Z
 SUMMARY:Open Skate
@@ -4305,7 +4200,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe9698a30ebaa2c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270127T170000Z
 DTEND:20270127T190000Z
 SUMMARY:Open Skate
@@ -4325,7 +4220,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:30039c40ae4f3e6c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270127T173000Z
 DTEND:20270127T210000Z
 SUMMARY:Open Swim
@@ -4338,7 +4233,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:30039c40ae4f3e6c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270128T003000Z
 DTEND:20270128T020000Z
 SUMMARY:Open Swim
@@ -4351,7 +4246,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:9cee779b5e0e3952@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270128T170000Z
 DTEND:20270128T190000Z
 SUMMARY:Open Skate
@@ -4371,7 +4266,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:d2d9b589ad81dc3e@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270128T173000Z
 DTEND:20270128T210000Z
 SUMMARY:Open Swim
@@ -4384,7 +4279,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:80692d77e6917d0f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270129T031500Z
 DTEND:20270129T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -4404,7 +4299,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:e73b0cebf8169083@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270129T170000Z
 DTEND:20270129T190000Z
 SUMMARY:Open Skate
@@ -4424,7 +4319,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a4d6c4080de01b1a@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270129T173000Z
 DTEND:20270129T210000Z
 SUMMARY:Open Swim
@@ -4437,7 +4332,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:a93d9744f1af52a9@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270129T203000Z
 DTEND:20270129T220000Z
 SUMMARY:Drop-in Hockey
@@ -4457,7 +4352,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:010e47ad909d0d8e@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270130T000000Z
 DTEND:20270130T014500Z
 SUMMARY:Friday Night Themed Skate: 80s night
@@ -4477,7 +4372,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e73b0cebf8169083@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270130T000000Z
 DTEND:20270130T014500Z
 SUMMARY:Open Skate
@@ -4497,7 +4392,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a4d6c4080de01b1a@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270130T003000Z
 DTEND:20270130T020000Z
 SUMMARY:Open Swim
@@ -4509,28 +4404,8 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
  o.
 END:VEVENT
 BEGIN:VEVENT
-UID:b8934ef9a03a516a@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20270130T120000Z
-DTEND:20270130T200000Z
-SUMMARY:Ice Fishing Derby at Independence Lake
-LOCATION:3200 Jennings Rd\, 3200 Jennings Rd\, Whitmore Lake\, MI\, 48189-
- 9510
-GEO:42.4075596;-83.79621589999999
-DESCRIPTION:Join us for a fun-filled day of fishing! For adult division Fi
- rst Place longest Northern Pike\, Second/Third Place for Pan fish. For ch
- ild division\, the longest fish will win a prize. Bring your own bait and
-  equipment. A Fishing license is required per DNR regulations.\n\nWhere: 
- 3200 Jennings Rd\, Whitmore Lake\, MI\, 48189-9510\nDrive: about 20 minut
- es from downtown Ann Arbor\nCost: $20 for adults\, $15 for kids 12 and un
- der\nSignup: Drop in\, no signup needed\nOutdoors\, dress for the weather
- \nListed by: Washtenaw County Parks\nFound on: https://kideventsinannarbo
- r.com/?event=b8934ef9a03a516a\n\nDouble check the time with the organizer
-  before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:04993cb54e97f59b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270130T130000Z
 DTEND:20270130T200000Z
 SUMMARY:Ann Arbor Farmers Market
@@ -4545,7 +4420,7 @@ DESCRIPTION:Where: 315 Detroit St\, Ann Arbor\, MI 48104\nCost: Not listed
 END:VEVENT
 BEGIN:VEVENT
 UID:7607b0f2862da731@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270130T140000Z
 DTEND:20270130T153000Z
 SUMMARY:Lillie parkrun
@@ -4557,7 +4432,7 @@ DESCRIPTION:Where: Lillie Park\, Ann Arbor MI\nCost: Not listed\nSignup: D
 END:VEVENT
 BEGIN:VEVENT
 UID:435aa874c2542a49@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270130T183000Z
 DTEND:20270130T193000Z
 SUMMARY:Drop-in Hockey
@@ -4577,7 +4452,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:b58736e4488c2a0e@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270130T190000Z
 DTEND:20270130T230000Z
 SUMMARY:Open Swim
@@ -4590,7 +4465,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:cf1bf552648c6e03@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270130T194500Z
 DTEND:20270130T213000Z
 SUMMARY:Open Skate
@@ -4610,7 +4485,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:cf1bf552648c6e03@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270131T003000Z
 DTEND:20270131T014500Z
 SUMMARY:Open Skate
@@ -4630,7 +4505,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:eded4a797c955697@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270131T140000Z
 DTEND:20270131T150000Z
 SUMMARY:Drop-in Hockey
@@ -4650,7 +4525,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:20edd94363a36f16@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270131T190000Z
 DTEND:20270131T230000Z
 SUMMARY:Open Swim
@@ -4663,7 +4538,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:84195938876d8c95@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270131T201500Z
 DTEND:20270131T223000Z
 SUMMARY:Open Skate
@@ -4683,7 +4558,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b856f56c52700288@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270201T170000Z
 DTEND:20270201T190000Z
 SUMMARY:Open Skate
@@ -4703,7 +4578,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:c5cddff2d00e6a3d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270201T173000Z
 DTEND:20270201T210000Z
 SUMMARY:Open Swim
@@ -4716,7 +4591,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:d18bd8cb1183571d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270201T191500Z
 DTEND:20270201T201500Z
 SUMMARY:Drop-in Hockey
@@ -4736,7 +4611,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:b856f56c52700288@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270201T203000Z
 DTEND:20270201T220000Z
 SUMMARY:Open Skate
@@ -4756,7 +4631,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:c5cddff2d00e6a3d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270202T003000Z
 DTEND:20270202T020000Z
 SUMMARY:Open Swim
@@ -4769,7 +4644,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:390c11dd957639c8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -4789,7 +4664,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:ee64a163a403f081@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270202T170000Z
 DTEND:20270202T190000Z
 SUMMARY:Open Skate
@@ -4809,7 +4684,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:81eed247f3940aea@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270202T173000Z
 DTEND:20270202T210000Z
 SUMMARY:Open Swim
@@ -4822,7 +4697,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:ee64a163a403f081@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270202T221500Z
 DTEND:20270202T231500Z
 SUMMARY:Open Skate
@@ -4842,7 +4717,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:286065b9fe3a8bdf@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270203T170000Z
 DTEND:20270203T190000Z
 SUMMARY:Open Skate
@@ -4862,7 +4737,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:21a213e63cd59b93@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270203T173000Z
 DTEND:20270203T210000Z
 SUMMARY:Open Swim
@@ -4875,7 +4750,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:0a0bfb76484459f4@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270203T233000Z
 DTEND:20270204T003000Z
 SUMMARY:Chess Club
@@ -4892,7 +4767,7 @@ URL:https://dexter.lib.mi.us/events/chess-club-46/
 END:VEVENT
 BEGIN:VEVENT
 UID:21a213e63cd59b93@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270204T003000Z
 DTEND:20270204T020000Z
 SUMMARY:Open Swim
@@ -4905,7 +4780,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:9ed4f092c5634889@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270204T170000Z
 DTEND:20270204T190000Z
 SUMMARY:Open Skate
@@ -4925,7 +4800,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:a9b1c831c37ba955@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270204T173000Z
 DTEND:20270204T210000Z
 SUMMARY:Open Swim
@@ -4938,7 +4813,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:d6dbd320d4eafbae@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270205T031500Z
 DTEND:20270205T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -4958,7 +4833,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:1dbc8c9aac26fd2f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270205T170000Z
 DTEND:20270205T190000Z
 SUMMARY:Open Skate
@@ -4978,7 +4853,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:2a38cc05984f8b96@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270205T173000Z
 DTEND:20270205T210000Z
 SUMMARY:Open Swim
@@ -4991,7 +4866,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:37d6abb2f92248c2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270205T203000Z
 DTEND:20270205T220000Z
 SUMMARY:Drop-in Hockey
@@ -5011,7 +4886,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:59845ba4573d65e6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270206T000000Z
 DTEND:20270206T014500Z
 SUMMARY:Friday Night Themed Skate: Rave in the Rink (EDM\, upbeat pop)
@@ -5031,7 +4906,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1dbc8c9aac26fd2f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270206T000000Z
 DTEND:20270206T014500Z
 SUMMARY:Open Skate
@@ -5051,7 +4926,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:2a38cc05984f8b96@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270206T003000Z
 DTEND:20270206T020000Z
 SUMMARY:Open Swim
@@ -5064,7 +4939,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:8a9df0707177b556@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270206T130000Z
 DTEND:20270206T200000Z
 SUMMARY:Ann Arbor Farmers Market
@@ -5079,7 +4954,7 @@ DESCRIPTION:Where: 315 Detroit St\, Ann Arbor\, MI 48104\nCost: Not listed
 END:VEVENT
 BEGIN:VEVENT
 UID:95ec3d95f8a773bc@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270206T140000Z
 DTEND:20270206T153000Z
 SUMMARY:Lillie parkrun
@@ -5091,7 +4966,7 @@ DESCRIPTION:Where: Lillie Park\, Ann Arbor MI\nCost: Not listed\nSignup: D
 END:VEVENT
 BEGIN:VEVENT
 UID:c0abb5cc8f22be33@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270206T183000Z
 DTEND:20270206T193000Z
 SUMMARY:Drop-in Hockey
@@ -5111,7 +4986,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:d75f59b06e8b2734@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270206T190000Z
 DTEND:20270206T230000Z
 SUMMARY:Open Swim
@@ -5124,7 +4999,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:0ffafdda5e6ac4b5@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270206T194500Z
 DTEND:20270206T213000Z
 SUMMARY:Open Skate
@@ -5144,7 +5019,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0ffafdda5e6ac4b5@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270207T003000Z
 DTEND:20270207T014500Z
 SUMMARY:Open Skate
@@ -5164,7 +5039,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:123d4d671b09f1d8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270207T140000Z
 DTEND:20270207T150000Z
 SUMMARY:Drop-in Hockey
@@ -5184,7 +5059,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:2ebe7cba410e9234@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270207T190000Z
 DTEND:20270207T230000Z
 SUMMARY:Open Swim
@@ -5197,7 +5072,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:472cc1ee3eb24ad1@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270207T201500Z
 DTEND:20270207T223000Z
 SUMMARY:Open Skate
@@ -5217,7 +5092,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:794ff616a38e7df3@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270208T170000Z
 DTEND:20270208T190000Z
 SUMMARY:Open Skate
@@ -5237,7 +5112,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:03ee1d250411238c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270208T173000Z
 DTEND:20270208T210000Z
 SUMMARY:Open Swim
@@ -5250,7 +5125,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:0045189bd542d62f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270208T191500Z
 DTEND:20270208T201500Z
 SUMMARY:Drop-in Hockey
@@ -5270,7 +5145,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:794ff616a38e7df3@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270208T203000Z
 DTEND:20270208T220000Z
 SUMMARY:Open Skate
@@ -5290,7 +5165,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:03ee1d250411238c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270209T003000Z
 DTEND:20270209T020000Z
 SUMMARY:Open Swim
@@ -5303,7 +5178,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:8ddc987dcae68bee@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270209T020000Z
 DTEND:20270209T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -5323,7 +5198,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:37ecb4250b73e24d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270209T170000Z
 DTEND:20270209T190000Z
 SUMMARY:Open Skate
@@ -5343,7 +5218,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:f057e8021b139e63@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270209T173000Z
 DTEND:20270209T210000Z
 SUMMARY:Open Swim
@@ -5356,7 +5231,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:37ecb4250b73e24d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270209T221500Z
 DTEND:20270209T231500Z
 SUMMARY:Open Skate
@@ -5376,7 +5251,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:735b04b0c8955ad9@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270210T170000Z
 DTEND:20270210T190000Z
 SUMMARY:Open Skate
@@ -5396,7 +5271,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:f10ab96c05e8ce23@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270210T173000Z
 DTEND:20270210T210000Z
 SUMMARY:Open Swim
@@ -5409,7 +5284,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:f10ab96c05e8ce23@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270211T003000Z
 DTEND:20270211T020000Z
 SUMMARY:Open Swim
@@ -5422,7 +5297,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:0eb8ee79a3e28281@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270211T170000Z
 DTEND:20270211T190000Z
 SUMMARY:Open Skate
@@ -5442,7 +5317,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:23919faa0fe9e311@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270211T173000Z
 DTEND:20270211T210000Z
 SUMMARY:Open Swim
@@ -5455,7 +5330,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:b48ed8263feff380@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270212T031500Z
 DTEND:20270212T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -5475,7 +5350,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:d9174ae91aff96c3@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270212T170000Z
 DTEND:20270212T190000Z
 SUMMARY:Open Skate
@@ -5495,7 +5370,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:fccb0127668eec64@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270212T173000Z
 DTEND:20270212T210000Z
 SUMMARY:Open Swim
@@ -5508,7 +5383,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:6a084aa7b01fecfd@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270212T203000Z
 DTEND:20270212T220000Z
 SUMMARY:Drop-in Hockey
@@ -5528,7 +5403,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:be5496be4083a719@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270213T000000Z
 DTEND:20270213T014500Z
 SUMMARY:Friday Night Themed Skate: Pop Divas Night
@@ -5548,7 +5423,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:d9174ae91aff96c3@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270213T000000Z
 DTEND:20270213T014500Z
 SUMMARY:Open Skate
@@ -5568,7 +5443,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:fccb0127668eec64@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270213T003000Z
 DTEND:20270213T020000Z
 SUMMARY:Open Swim
@@ -5581,7 +5456,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:0e62b0963801cd06@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270213T130000Z
 DTEND:20270213T200000Z
 SUMMARY:Ann Arbor Farmers Market
@@ -5596,7 +5471,7 @@ DESCRIPTION:Where: 315 Detroit St\, Ann Arbor\, MI 48104\nCost: Not listed
 END:VEVENT
 BEGIN:VEVENT
 UID:239144d65ef18470@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270213T140000Z
 DTEND:20270213T153000Z
 SUMMARY:Lillie parkrun
@@ -5608,7 +5483,7 @@ DESCRIPTION:Where: Lillie Park\, Ann Arbor MI\nCost: Not listed\nSignup: D
 END:VEVENT
 BEGIN:VEVENT
 UID:3420ff9ef2487e2d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270213T183000Z
 DTEND:20270213T193000Z
 SUMMARY:Drop-in Hockey
@@ -5628,7 +5503,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:44b3102eb308f1d2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270213T190000Z
 DTEND:20270213T230000Z
 SUMMARY:Open Swim
@@ -5641,7 +5516,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:bbc9d4c6ff6fad49@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270213T194500Z
 DTEND:20270213T213000Z
 SUMMARY:Open Skate
@@ -5660,24 +5535,8 @@ URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
 CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
-UID:cf720825c9912d45@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20270213T233000Z
-DTEND:20270214T013000Z
-SUMMARY:Glowball Dance at Meri Lou Recreation Center
-LOCATION:2960 Washtenaw Ave\, 2960 Washtenaw Ave\, Ann Arbor\, MI\, 48104
-GEO:42.2573201;-83.7018938
-DESCRIPTION:Wear your neon for a night of music\, dancing\, games\, and cr
- afts! All ages welcome\; children 3 and under are free. Volunteers needed
- \, email parks-volunteering@washtenaw.org.\n\nWhere: 2960 Washtenaw Ave\,
-  Ann Arbor\, MI\, 48104\nAges: all ages\nCost: $10 Per person\nSignup: Dr
- op in\, no signup needed\nOutdoors\, dress for the weather\nListed by: Wa
- shtenaw County Parks\nFound on: https://kideventsinannarbor.com/?event=cf
- 720825c9912d45\n\nDouble check the time with the organizer before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:bbc9d4c6ff6fad49@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270214T003000Z
 DTEND:20270214T014500Z
 SUMMARY:Open Skate
@@ -5697,7 +5556,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:755ab48b9ee0d29c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270214T140000Z
 DTEND:20270214T150000Z
 SUMMARY:Drop-in Hockey
@@ -5717,7 +5576,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:ab4087f196fbadf7@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270214T190000Z
 DTEND:20270214T230000Z
 SUMMARY:Open Swim
@@ -5730,7 +5589,7 @@ DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
 END:VEVENT
 BEGIN:VEVENT
 UID:c6715899e0c1aff9@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270214T201500Z
 DTEND:20270214T223000Z
 SUMMARY:Open Skate
@@ -5750,7 +5609,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:b8810ce07d4ea1a5@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270215T170000Z
 DTEND:20270215T190000Z
 SUMMARY:Open Skate
@@ -5769,8 +5628,21 @@ URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
 CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
+UID:be609014790e012e@kid-events-in-ann-arbor
+DTSTAMP:20261218T112330Z
+DTSTART:20270215T173000Z
+DTEND:20270215T210000Z
+SUMMARY:Open Swim
+LOCATION:Mack Pool\, Ann Arbor Michigan\, Ann Arbor\, MI
+DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
+ p: Drop in\, no signup needed\nOutdoors\, dress for the weather\nListed b
+ y: Ann Arbor with Kids\nFound on: https://kideventsinannarbor.com/?event=
+ be609014790e012e\n\nDouble check the time with the organizer before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
 UID:117be49190569c43@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270215T191500Z
 DTEND:20270215T201500Z
 SUMMARY:Drop-in Hockey
@@ -5790,7 +5662,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:b8810ce07d4ea1a5@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270215T203000Z
 DTEND:20270215T220000Z
 SUMMARY:Open Skate
@@ -5809,8 +5681,21 @@ URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
 CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
+UID:be609014790e012e@kid-events-in-ann-arbor
+DTSTAMP:20261218T112330Z
+DTSTART:20270216T003000Z
+DTEND:20270216T020000Z
+SUMMARY:Open Swim
+LOCATION:Mack Pool\, Ann Arbor Michigan\, Ann Arbor\, MI
+DESCRIPTION:Where: Mack Pool\, Ann Arbor Michigan\nCost: Not listed\nSignu
+ p: Drop in\, no signup needed\nOutdoors\, dress for the weather\nListed b
+ y: Ann Arbor with Kids\nFound on: https://kideventsinannarbor.com/?event=
+ be609014790e012e\n\nDouble check the time with the organizer before you g
+ o.
+END:VEVENT
+BEGIN:VEVENT
 UID:480f6f3cc5d9078a@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270216T020000Z
 DTEND:20270216T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -5830,7 +5715,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:5899344ef1219fc9@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270216T170000Z
 DTEND:20270216T190000Z
 SUMMARY:Open Skate
@@ -5850,7 +5735,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:5899344ef1219fc9@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270216T221500Z
 DTEND:20270216T231500Z
 SUMMARY:Open Skate
@@ -5870,7 +5755,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:fa4ba0e7339eb761@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270217T170000Z
 DTEND:20270217T190000Z
 SUMMARY:Open Skate
@@ -5890,7 +5775,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:cd6619202791e19c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270218T170000Z
 DTEND:20270218T190000Z
 SUMMARY:Open Skate
@@ -5910,7 +5795,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:718f4d0636922bea@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270219T031500Z
 DTEND:20270219T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -5930,7 +5815,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:9f1d57565aba8d07@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270219T170000Z
 DTEND:20270219T190000Z
 SUMMARY:Open Skate
@@ -5950,7 +5835,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:980309493c8a1a6b@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270219T203000Z
 DTEND:20270219T220000Z
 SUMMARY:Drop-in Hockey
@@ -5970,7 +5855,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:f24f7ffbaff07fdc@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270220T000000Z
 DTEND:20270220T014500Z
 SUMMARY:Friday Night Themed Skate: Latin Night
@@ -5990,7 +5875,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:9f1d57565aba8d07@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270220T000000Z
 DTEND:20270220T014500Z
 SUMMARY:Open Skate
@@ -6010,7 +5895,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:99d04acaa5a94c68@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270220T183000Z
 DTEND:20270220T193000Z
 SUMMARY:Drop-in Hockey
@@ -6030,7 +5915,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:07ce76126aa54488@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270220T194500Z
 DTEND:20270220T213000Z
 SUMMARY:Open Skate
@@ -6050,7 +5935,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:07ce76126aa54488@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270221T003000Z
 DTEND:20270221T014500Z
 SUMMARY:Open Skate
@@ -6070,7 +5955,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:20c56329989a91b8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270221T140000Z
 DTEND:20270221T150000Z
 SUMMARY:Drop-in Hockey
@@ -6090,7 +5975,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:4da6c525d5c59016@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270221T201500Z
 DTEND:20270221T223000Z
 SUMMARY:Open Skate
@@ -6110,7 +5995,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:e0dcfc1a01b9fbc7@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270222T170000Z
 DTEND:20270222T190000Z
 SUMMARY:Open Skate
@@ -6130,7 +6015,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:060d397be1ac771c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270222T191500Z
 DTEND:20270222T201500Z
 SUMMARY:Drop-in Hockey
@@ -6150,7 +6035,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:e0dcfc1a01b9fbc7@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270222T203000Z
 DTEND:20270222T220000Z
 SUMMARY:Open Skate
@@ -6170,7 +6055,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:fe06e3edc487070d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270223T020000Z
 DTEND:20270223T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -6190,7 +6075,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:4a433db2a75fa15d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270223T170000Z
 DTEND:20270223T190000Z
 SUMMARY:Open Skate
@@ -6210,7 +6095,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:4a433db2a75fa15d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270223T221500Z
 DTEND:20270223T231500Z
 SUMMARY:Open Skate
@@ -6230,7 +6115,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:374395902b336716@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270224T170000Z
 DTEND:20270224T190000Z
 SUMMARY:Open Skate
@@ -6250,7 +6135,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:908097daa9cb02ea@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270225T170000Z
 DTEND:20270225T190000Z
 SUMMARY:Open Skate
@@ -6270,7 +6155,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ad428aa9e0f04c14@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270226T031500Z
 DTEND:20270226T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -6290,7 +6175,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:ede1d1a33d6db845@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270226T170000Z
 DTEND:20270226T190000Z
 SUMMARY:Open Skate
@@ -6310,7 +6195,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:c007213e0ed49415@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270226T203000Z
 DTEND:20270226T220000Z
 SUMMARY:Drop-in Hockey
@@ -6330,7 +6215,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:42af2464e1879d1f@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270227T000000Z
 DTEND:20270227T014500Z
 SUMMARY:Friday Night Themed Skate: Movie Soundtrack Night
@@ -6350,7 +6235,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ede1d1a33d6db845@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270227T000000Z
 DTEND:20270227T014500Z
 SUMMARY:Open Skate
@@ -6370,7 +6255,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:48043473e87c2f71@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270227T183000Z
 DTEND:20270227T193000Z
 SUMMARY:Drop-in Hockey
@@ -6390,7 +6275,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:02f01e4348b85619@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270227T194500Z
 DTEND:20270227T213000Z
 SUMMARY:Open Skate
@@ -6409,25 +6294,8 @@ URL:https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-ice-a
 CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
-UID:d4fc462f504269ff@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
-DTSTART:20270227T200000Z
-DTEND:20270228T010000Z
-SUMMARY:Ice Carving Festival at County Farm Park
-LOCATION:2230 Platt Rd\, 2230 Platt Rd\, Ann Arbor\, MI\, 48104-5114
-GEO:42.2554084;-83.7017345
-DESCRIPTION:Celebrate winter with us at a new time and a new way! This yea
- r\, we&rsquo\;re putting a spin on this family favorite as we&rsquo\;re m
- ixing fire and ice. See the beauty of professionally carved ice in the da
- ylight and stay as we light up the night!\n\nWhere: 2230 Platt Rd\, Ann A
- rbor\, MI\, 48104-5114\nCost: Free\nSignup: Drop in\, no signup needed\nO
- utdoors\, dress for the weather\nListed by: Washtenaw County Parks\nFound
-  on: https://kideventsinannarbor.com/?event=d4fc462f504269ff\n\nDouble ch
- eck the time with the organizer before you go.
-END:VEVENT
-BEGIN:VEVENT
 UID:02f01e4348b85619@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270228T003000Z
 DTEND:20270228T014500Z
 SUMMARY:Open Skate
@@ -6447,7 +6315,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1771d0475c58418d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270228T140000Z
 DTEND:20270228T150000Z
 SUMMARY:Drop-in Hockey
@@ -6467,7 +6335,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:459379bc311946e1@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270228T201500Z
 DTEND:20270228T223000Z
 SUMMARY:Open Skate
@@ -6487,7 +6355,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:49c297aa2e948bfb@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270301T170000Z
 DTEND:20270301T190000Z
 SUMMARY:Open Skate
@@ -6507,7 +6375,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:97bd0f665ee0487c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270301T191500Z
 DTEND:20270301T201500Z
 SUMMARY:Drop-in Hockey
@@ -6527,7 +6395,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:49c297aa2e948bfb@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270301T203000Z
 DTEND:20270301T220000Z
 SUMMARY:Open Skate
@@ -6547,7 +6415,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:77f20da999f95de3@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270302T020000Z
 DTEND:20270302T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -6567,7 +6435,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:96653f5a1ad055f2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270302T170000Z
 DTEND:20270302T190000Z
 SUMMARY:Open Skate
@@ -6587,7 +6455,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:96653f5a1ad055f2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270302T221500Z
 DTEND:20270302T231500Z
 SUMMARY:Open Skate
@@ -6607,7 +6475,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:7309d051046675f2@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270303T170000Z
 DTEND:20270303T190000Z
 SUMMARY:Open Skate
@@ -6627,7 +6495,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6c3c5af431c4f5b7@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270303T233000Z
 DTEND:20270304T003000Z
 SUMMARY:Chess Club
@@ -6644,7 +6512,7 @@ URL:https://dexter.lib.mi.us/events/chess-club-47/
 END:VEVENT
 BEGIN:VEVENT
 UID:fc3fece3b3a0035c@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270304T170000Z
 DTEND:20270304T190000Z
 SUMMARY:Open Skate
@@ -6664,7 +6532,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:0369546192b1ecd7@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270305T031500Z
 DTEND:20270305T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -6684,7 +6552,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:0538e09e149c93d3@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270305T170000Z
 DTEND:20270305T190000Z
 SUMMARY:Open Skate
@@ -6704,7 +6572,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:6808663095dcc29d@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270305T203000Z
 DTEND:20270305T220000Z
 SUMMARY:Drop-in Hockey
@@ -6724,7 +6592,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:0538e09e149c93d3@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270306T000000Z
 DTEND:20270306T014500Z
 SUMMARY:Open Skate
@@ -6744,7 +6612,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:d3c461b08ae8c9d7@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270306T183000Z
 DTEND:20270306T193000Z
 SUMMARY:Drop-in Hockey
@@ -6764,7 +6632,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:8bb24adf6fa84a10@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270306T194500Z
 DTEND:20270306T213000Z
 SUMMARY:Open Skate
@@ -6784,7 +6652,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:8bb24adf6fa84a10@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270307T003000Z
 DTEND:20270307T014500Z
 SUMMARY:Open Skate
@@ -6804,7 +6672,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:58141b8758706b78@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270307T140000Z
 DTEND:20270307T150000Z
 SUMMARY:Drop-in Hockey
@@ -6824,7 +6692,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:2eddfa1528bfb246@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270307T201500Z
 DTEND:20270307T223000Z
 SUMMARY:Open Skate
@@ -6844,7 +6712,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:1580679aa964aae8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270308T170000Z
 DTEND:20270308T190000Z
 SUMMARY:Open Skate
@@ -6864,7 +6732,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:ebf4a64f185af110@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270308T191500Z
 DTEND:20270308T201500Z
 SUMMARY:Drop-in Hockey
@@ -6884,7 +6752,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:1580679aa964aae8@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270308T203000Z
 DTEND:20270308T220000Z
 SUMMARY:Open Skate
@@ -6904,7 +6772,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:03aef8147c0a1cc6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270309T020000Z
 DTEND:20270309T030000Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -6924,7 +6792,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:29790dba48cae344@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270309T170000Z
 DTEND:20270309T190000Z
 SUMMARY:Open Skate
@@ -6944,7 +6812,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:29790dba48cae344@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270309T221500Z
 DTEND:20270309T231500Z
 SUMMARY:Open Skate
@@ -6964,7 +6832,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:374f7fb240ef11d1@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270310T170000Z
 DTEND:20270310T190000Z
 SUMMARY:Open Skate
@@ -6984,7 +6852,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:f18e56622e1f24f0@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270311T170000Z
 DTEND:20270311T190000Z
 SUMMARY:Open Skate
@@ -7004,7 +6872,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:79908ced2a5a85c6@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270312T031500Z
 DTEND:20270312T041500Z
 SUMMARY:Drop-in Hockey (All Ages)
@@ -7024,7 +6892,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:349a17ad632bece5@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270312T170000Z
 DTEND:20270312T190000Z
 SUMMARY:Open Skate
@@ -7044,7 +6912,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:3e33eef331b185c1@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270312T203000Z
 DTEND:20270312T220000Z
 SUMMARY:Drop-in Hockey
@@ -7064,7 +6932,7 @@ CATEGORIES:Hockey
 END:VEVENT
 BEGIN:VEVENT
 UID:73c44265c7c424fe@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270313T000000Z
 DTEND:20270313T014500Z
 SUMMARY:Friday Night Themed Skate: Rock the rink (classic rock)
@@ -7084,7 +6952,7 @@ CATEGORIES:Ice Skating
 END:VEVENT
 BEGIN:VEVENT
 UID:349a17ad632bece5@kid-events-in-ann-arbor
-DTSTAMP:20261217T115557Z
+DTSTAMP:20261218T112330Z
 DTSTART:20270313T000000Z
 DTEND:20270313T014500Z
 SUMMARY:Open Skate
